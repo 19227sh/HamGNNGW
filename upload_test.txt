@@ -1,0 +1,6 @@
+GitHub upload test
+
+Repository: 19227sh/HamGNNGW
+Date: 2026-12-08 (Asia/Shanghai)
+Purpose: Verify that code can be uploaded from the local workspace through this chat.
+This file contains no research code, data, or credentials.
