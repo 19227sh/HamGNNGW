@@ -1,0 +1,12 @@
+{
+  "2": "fig02_training_loss/scripts/plot_fig02_final.py",
+  "3": "fig03_h2o_spectra/preview_support_m365_p300_current_parameters_20261207/generate_preview.py",
+  "4": "fig04_h2o_trace/build_combined_real_imag_trace20.py",
+  "5": "fig05_h2o_mix_spectrum_structure04/preview_support_m365_p300_current_parameters_20261207/generate_fig05_deltaE0p1.py",
+  "6": "fig06_qm9_ridge_spectra/recompute_uniform15_d0p1_support_m365_p300_20261207/recompute_uniform15.py",
+  "7": "fig07_qm9_structural_formula_spectra/final_deltaE0p1_alpha1000_poles_m365_p300/plot_final.py",
+  "8": "fig08_qm9_frequency_error/scripts/plot_fig08_a2_vs_fixed.py",
+  "9": "fig09_qm9_error_heatmap/scripts/plot_fig09_a2_vs_fixed.py",
+  "10": "c60/plot_fig10.py",
+  "11": "c60/plot_fig11.py"
+}

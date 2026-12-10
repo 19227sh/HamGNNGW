@@ -1,0 +1,27 @@
+{
+  "status": "PASS",
+  "cases": [
+    {
+      "normalized": false,
+      "max_coefficient_delta": 8.163407291946964e-09,
+      "solver_status": "Solved",
+      "weighted_residual_l2": 0.005305451927747574,
+      "objective": 5.265196775349608e-05,
+      "projected_kkt_residual": 1.2179025330556993e-09,
+      "alpha": 0.002,
+      "grid_normalized": false,
+      "imaginary_weight": 0.5
+    },
+    {
+      "normalized": true,
+      "max_coefficient_delta": 2.2340462967178396e-10,
+      "solver_status": "Solved",
+      "weighted_residual_l2": 0.015259722473501993,
+      "objective": 0.00043085017822447867,
+      "projected_kkt_residual": 2.2340462967178396e-10,
+      "alpha": 0.002,
+      "grid_normalized": true,
+      "imaginary_weight": 0.5
+    }
+  ]
+}

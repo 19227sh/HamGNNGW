@@ -1,0 +1,238 @@
+[
+  {
+    "source_relative": "common/causal_spectral_continuation.py",
+    "sha256": "0c97fa35119097f03f4d418a80ffb8fb2bcdeeabf9d4581cc812a79e2daa149f"
+  },
+  {
+    "source_relative": "common/plot_style.py",
+    "sha256": "f0d6151657d31f1ea8db14d840404caae35ccbd44e6013790570636aa2972329"
+  },
+  {
+    "source_relative": "fig02_training_loss/scripts/plot_fig02_final.py",
+    "sha256": "3a0314099809d43f041e60258578f88c9537a18fc7a985a1a6a2d0cfc4ebc3ac"
+  },
+  {
+    "source_relative": "fig03_h2o_spectra/scripts/build_fig03_source_from_oriental.py",
+    "sha256": "34383d8db147fc3f83deb3bdd2be17d46c715c413f9f4255a4c7b5fe7c210f6e"
+  },
+  {
+    "source_relative": "fig03_h2o_spectra/scripts/check_delta_e_convergence.py",
+    "sha256": "9f4cc9b1cbdb0be27882c176b4386ae48c919e6ab677fcfd500373b2c9a0df21"
+  },
+  {
+    "source_relative": "fig03_h2o_spectra/scripts/plot_fig03_final.py",
+    "sha256": "04ace9eb3dddd6bcc8c1ea7afcd3e567a3db9f4bb10962ea4b332f0d6f24400d"
+  },
+  {
+    "source_relative": "fig03_h2o_spectra/scripts/plot_fig03_paper_font.py",
+    "sha256": "fe15f44ea4e85bc6580e01335afed66a3ce5b6ec219cc13897e2d2e923b355b3"
+  },
+  {
+    "source_relative": "fig03_h2o_spectra/scripts/rebuild_fig03_source.py",
+    "sha256": "ec5531f5f3e99230f029bfc2da2201e804d79a6429b50d832b8f38014d801608"
+  },
+  {
+    "source_relative": "fig03_h2o_spectra/preview_deltaE0p1_poles_m500_p800/compare_alpha10_full.py",
+    "sha256": "d1bdb4ceb3a453072e5a41ed1aa1d0ff6c3e9e062d83bf4bdb96ae58adadb9b3"
+  },
+  {
+    "source_relative": "fig03_h2o_spectra/preview_deltaE0p1_poles_m500_p800/diagnose_right_peak.py",
+    "sha256": "acfbc1805f9ec40a0d75bd7a006938843b92c95cf701f35cbf9b414e60b054b1"
+  },
+  {
+    "source_relative": "fig03_h2o_spectra/preview_deltaE0p1_poles_m500_p800/efficient_continuation.py",
+    "sha256": "f5a7a62657ad091ad0227c2deb6ac976dfbca704ab7bdd0a955e5c519b03ada4"
+  },
+  {
+    "source_relative": "fig03_h2o_spectra/preview_deltaE0p1_poles_m500_p800/generate_fig03_preview.py",
+    "sha256": "a898ae4465990da54c87793507bd43dfcee1206ab5cc17cb8af5c7970f396858"
+  },
+  {
+    "source_relative": "fig03_h2o_spectra/preview_deltaE0p1_poles_m500_p800/interior_continuation.py",
+    "sha256": "c87ea8024c8300864fc8cd39b28b1ddf77359509b7e068b1898f3f8bdb73d4b6"
+  },
+  {
+    "source_relative": "fig03_h2o_spectra/preview_deltaE0p1_poles_m500_p800/precompute_prediction.py",
+    "sha256": "3f5f46a14bd6716f068350ae2274efeade4cb8f3776e4683dbc0376e72be0496"
+  },
+  {
+    "source_relative": "fig03_h2o_spectra/preview_deltaE0p1_poles_m500_p800/robust_batched.py",
+    "sha256": "78e9174477b299f395d6bbae44ac507d9e245beb67e512512fabd0c5c9ba6ff1"
+  },
+  {
+    "source_relative": "fig03_h2o_spectra/preview_deltaE0p1_poles_m500_p800/robust_nnls.py",
+    "sha256": "1994bcb71864d55b94699cbe521f3310b76e4888e5165e1a89f3080181054956"
+  },
+  {
+    "source_relative": "fig03_h2o_spectra/preview_deltaE0p1_poles_m500_p800/test_batched.py",
+    "sha256": "61eee5ee9663c06b48680c4b3ee68c75c1ca645738a5a5b6e2ed5b7ac26e182a"
+  },
+  {
+    "source_relative": "fig03_h2o_spectra/preview_deltaE0p1_poles_m500_p800/test_interior.py",
+    "sha256": "30b79820486e0186a7a4557d839f7bf7247b8339b0142780fefed005d389bea4"
+  },
+  {
+    "source_relative": "fig03_h2o_spectra/preview_deltaE0p1_poles_m500_p800/test_osqp.py",
+    "sha256": "5a7ef057de14f084d017dbdf3649eb68188307b1a889861d9f518b1edcd4f489"
+  },
+  {
+    "source_relative": "fig03_h2o_spectra/preview_deltaE0p1_poles_m500_p800/verify_preview.py",
+    "sha256": "f159505a15a4a8efbfe7444a5a2da5398ad7cbd2ddae10ffb1cebe1f99dd8831"
+  },
+  {
+    "source_relative": "fig03_h2o_spectra/preview_support_m365_p300_current_parameters_20261207/generate_preview.py",
+    "sha256": "a9ec430a21dd7401c23275ba69959db908bd09c5014a9953d9bb9df01b869673"
+  },
+  {
+    "source_relative": "fig04_h2o_trace/build_combined_real_imag_trace20.py",
+    "sha256": "d3b179a1f9e31fac5721a0b90c52d5f1281e50d6974e86162a06b2d8f147062b"
+  },
+  {
+    "source_relative": "fig05_h2o_mix_spectrum_structure04/scripts/causal_spectral_continuation.py",
+    "sha256": "8dc38413d3f631f70e28f8d9093dc801fa878777ffc5f70e72aaeae01d13e305"
+  },
+  {
+    "source_relative": "fig05_h2o_mix_spectrum_structure04/scripts/generate_fig05_delta_e2_preview.py",
+    "sha256": "ca186c2742b8884331630813a9e3a6295b5de5b09559d8320ad1c677b936ede8"
+  },
+  {
+    "source_relative": "fig05_h2o_mix_spectrum_structure04/scripts/generate_fig05_spectrum.py",
+    "sha256": "a52f612ff4c9020a9467d4c8ac9c9d4837ef2635f47f21cc363a33308c77c491"
+  },
+  {
+    "source_relative": "fig05_h2o_mix_spectrum_structure04/scripts/plot_style.py",
+    "sha256": "f0d6151657d31f1ea8db14d840404caae35ccbd44e6013790570636aa2972329"
+  },
+  {
+    "source_relative": "fig05_h2o_mix_spectrum_structure04/delta_e_regularization_scan/grid_scaled_continuation.py",
+    "sha256": "f90ebf4eb3775b83591337f3e16161fcae39b9d6c3b62fd188ad4eb1b6f3d0b6"
+  },
+  {
+    "source_relative": "fig05_h2o_mix_spectrum_structure04/delta_e_regularization_scan/plot_selected_scan_spectra.py",
+    "sha256": "7f99396b9b1fcc8d4790986b79fe7cf9179dfee5e429c283165c56c898108776"
+  },
+  {
+    "source_relative": "fig05_h2o_mix_spectrum_structure04/delta_e_regularization_scan/scan_fig05_regularization.py",
+    "sha256": "67fd8ea5bc80bdcf0299812582a50b36b6515e9299a41b6481c7a66bc26f7380"
+  },
+  {
+    "source_relative": "fig05_h2o_mix_spectrum_structure04/delta_e_regularization_scan/full_state_scan/plot_fig05_alpha1e-3_preview.py",
+    "sha256": "77040e7e6146964ed6233923ff146f80690c86c73e92318a0af3d9c7328caae6"
+  },
+  {
+    "source_relative": "fig05_h2o_mix_spectrum_structure04/delta_e_regularization_scan/full_state_scan/scan_full_state_fig05.py",
+    "sha256": "c2b1c81ef5209375e9066804bba8e95e934b938572c35784afe64aacf3de1d54"
+  },
+  {
+    "source_relative": "fig05_h2o_mix_spectrum_structure04/delta_e_regularization_scan/qp_energy_validation/validate_qp_energy.py",
+    "sha256": "95a5db51140ef5527697502f1515522bcd1612f3d8a69579cee435a69e9366b1"
+  },
+  {
+    "source_relative": "fig05_h2o_mix_spectrum_structure04/delta_e_regularization_scan/spectral_error_validation/validate_joint_metrics.py",
+    "sha256": "b029f86550501442fed88c044fa8c06f851c716986468960c04adc1ca77fdd9d"
+  },
+  {
+    "source_relative": "fig05_h2o_mix_spectrum_structure04/preview_support_m365_p300_current_parameters_20261207/efficient_continuation.py",
+    "sha256": "761ddfdd08fb5bf1828d1ace52057ca43a3539771e0481864a043f9d382ee13e"
+  },
+  {
+    "source_relative": "fig05_h2o_mix_spectrum_structure04/preview_support_m365_p300_current_parameters_20261207/generate_fig05_deltaE0p1.py",
+    "sha256": "d757f6140084e564321738bcfda96d5f97b8a123736f415762ec4352a3ddfa96"
+  },
+  {
+    "source_relative": "fig05_h2o_mix_spectrum_structure04/preview_support_m365_p300_current_parameters_20261207/interior_continuation.py",
+    "sha256": "38e36deed9617f399c9945cb7893c3bda35ac34dfd42edc9947c5b5ef4485564"
+  },
+  {
+    "source_relative": "fig05_h2o_mix_spectrum_structure04/preview_support_m365_p300_current_parameters_20261207/precompute_predictions.py",
+    "sha256": "edc1feb45f72584ebe0f31e4c211472f883e758d3ccebc6aec3e3a3e096f65ff"
+  },
+  {
+    "source_relative": "fig05_h2o_mix_structure04/scripts/generate_fig05_variant.py",
+    "sha256": "64ed8df7c3e56ca3b4f8727d655c8a479b0624e1b5e429033395379df6fa0768"
+  },
+  {
+    "source_relative": "fig05_h2o_mix_structure04/scripts/vendor/compare_n4_spectrum_lambda_1e8.py",
+    "sha256": "e9693bf658e0b8cdcdddba5b58519a3629a0ff4f626e6bdfcdfa61788115bf27"
+  },
+  {
+    "source_relative": "fig05_h2o_mix_structure04/scripts/vendor/plot_style.py",
+    "sha256": "f0d6151657d31f1ea8db14d840404caae35ccbd44e6013790570636aa2972329"
+  },
+  {
+    "source_relative": "fig05_h2o_mix_structure04/scripts/vendor/rebuild_same_source_ac.py",
+    "sha256": "1b033c29d2ebd008b451134352e78558069ece5f8a590c328bbbdd36a94a7d68"
+  },
+  {
+    "source_relative": "fig05_h2o_mix_structure04/scripts/vendor/utils.py",
+    "sha256": "24c660ac20af807b8ce05b6fa30f0dfdb5a1bb4d7ddeedfb70d724ac78717383"
+  },
+  {
+    "source_relative": "fig05_h2o_mix_structure04/scripts/vendor/utilsaims.py",
+    "sha256": "e2d929afa6ecb108c74df80baa8217dd4000b1bc8b6d9ad0792c9788e2ffafba"
+  },
+  {
+    "source_relative": "fig05_h2o_mix_structure04/scripts/vendor/utils_min.py",
+    "sha256": "13f5f86c68e65e547aa65911d2d0cd63ee0583a7ab78b683738801e7ff48a83b"
+  },
+  {
+    "source_relative": "fig06_qm9_ridge_spectra/scripts/plot_figure6_causal_frontier_with_a2.py",
+    "sha256": "14702b5757a3433131040d4cdb5d0a59d2795193ce6965a4d45fbe9eebbc1b9d"
+  },
+  {
+    "source_relative": "fig06_qm9_ridge_spectra/scripts/plot_figure6_optimal_params_preview.py",
+    "sha256": "c5071f9460b4d351ef23d66c8e5d64db06a906470477cdbc90786295adb9644d"
+  },
+  {
+    "source_relative": "fig06_qm9_ridge_spectra/scripts/utilsaims.py",
+    "sha256": "e2d929afa6ecb108c74df80baa8217dd4000b1bc8b6d9ad0792c9788e2ffafba"
+  },
+  {
+    "source_relative": "fig06_qm9_ridge_spectra/recompute_d0p1_support_m365_p300/recompute_frontier.py",
+    "sha256": "029b28ea784678089530d22ce4627e840b588fdb7993586be369c1920124fed3"
+  },
+  {
+    "source_relative": "fig06_qm9_ridge_spectra/recompute_uniform15_d0p1_support_m365_p300_20261207/recompute_uniform15.py",
+    "sha256": "378716772c9b389f0673a3c12654d7901984ab8bcf49d313a78c0b047425ac78"
+  },
+  {
+    "source_relative": "fig07_qm9_structural_formula_spectra/scripts/causal_nonnegative.py",
+    "sha256": "8d0c4835830e9527e58ccdde95a42d44ec6fecc0af293afaf5a0f5c0d4773c1f"
+  },
+  {
+    "source_relative": "fig07_qm9_structural_formula_spectra/scripts/diagnose_lambda_scan.py",
+    "sha256": "3a8ec1bf94e48150e4299c9dfa576c51ff6a5c2020daf0d5694c2fc99603a97d"
+  },
+  {
+    "source_relative": "fig07_qm9_structural_formula_spectra/scripts/plot_figure7_causal_with_a2.py",
+    "sha256": "569b22bea16fb9906b16e156e1c255b3d9891b96b1be295b967e40733ad52b92"
+  },
+  {
+    "source_relative": "fig07_qm9_structural_formula_spectra/scripts/static_reader.py",
+    "sha256": "89b226d4c17d0f934f6d22d964e8e532f6aa29ed063ceff29f77b8cda31c4f5b"
+  },
+  {
+    "source_relative": "fig07_qm9_structural_formula_spectra/preview_deltaE0p1_alpha10_poles_m365_p300/generate_fig07_alpha10_preview.py",
+    "sha256": "24ecb79ef23913314ccee0f4c64df18332a436f743cdefdce97c93b4d4e10abb"
+  },
+  {
+    "source_relative": "fig07_qm9_structural_formula_spectra/alpha_scan_d0p1_poles_m365_p300/analyze_target_stability.py",
+    "sha256": "0dbb3c9a621f21c39669fb5a4c7b3893c8f16e7e8dc80d456e7da30c3297cc85"
+  },
+  {
+    "source_relative": "fig07_qm9_structural_formula_spectra/alpha_scan_d0p1_poles_m365_p300/test_larger_alpha.py",
+    "sha256": "c722ced3f11a02cdfe9dafd6ab86b9e338c4c8336baa0b99c04bb741d944fc2c"
+  },
+  {
+    "source_relative": "fig07_qm9_structural_formula_spectra/final_deltaE0p1_alpha1000_poles_m365_p300/plot_final.py",
+    "sha256": "c76d0ff4c142dd962dfde689b567310fec2d506b9f7a02aac1b8f517648db304"
+  },
+  {
+    "source_relative": "fig08_qm9_frequency_error/scripts/plot_fig08_a2_vs_fixed.py",
+    "sha256": "899fd856342e41d16fca8fbb62bf10d31d55e40613f973ae32f6100f58f7e228"
+  },
+  {
+    "source_relative": "fig09_qm9_error_heatmap/scripts/plot_fig09_a2_vs_fixed.py",
+    "sha256": "1adea562bdac6249254098346e0df77c00d7f6718ea0f40b88f72d08de3f2d6a"
+  }
+]

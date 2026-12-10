@@ -1,0 +1,7 @@
+numpy<2
+scipy
+matplotlib
+pandas
+threadpoolctl
+clarabel==0.11.1
+PyMuPDF

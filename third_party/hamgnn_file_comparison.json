@@ -1,0 +1,1142 @@
+{
+  "recorded_on": "2026-12-10",
+  "upstream": "https://github.com/QuantumLab-ZY/HamGNN",
+  "revision": "89b4860e28b8bf7ea7ea08f677e5fc4987aeb394",
+  "scope": "Core package Python files before adding provenance notices; comparison normalizes CRLF only. This is not comparison against the original individual toolbox upstream revisions.",
+  "files": [
+    {
+      "path": "HamGNN_v_2_1/__init__.py",
+      "comparison": "unchanged",
+      "sha256_before_notice": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "upstream_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "HamGNN_v_2_1/config/__init__.py",
+      "comparison": "unchanged",
+      "sha256_before_notice": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "upstream_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "HamGNN_v_2_1/config/config_parsing.py",
+      "comparison": "modified",
+      "sha256_before_notice": "201f465adb8be711a8b0b3662ff34a76e7066b083cdf420a6eedcbc3ef329ff7",
+      "upstream_sha256": "05fc3a254f97976dcd3675efce897da0f39e78998542e51c756e24f5a2eb5989"
+    },
+    {
+      "path": "HamGNN_v_2_1/data/__init__.py",
+      "comparison": "unchanged",
+      "sha256_before_notice": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "upstream_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "HamGNN_v_2_1/data/graph_data.py",
+      "comparison": "modified",
+      "sha256_before_notice": "e3d1ff46087e3e5ac5b8139f013f52dda9af158b1ada1ea191f1251a9e401b64",
+      "upstream_sha256": "4daf4ec8fbc89ece216d62d65ae3363d593045b0f5e89f5a3fec272d5d7c5374"
+    },
+    {
+      "path": "HamGNN_v_2_1/data/joint_data.py",
+      "comparison": "added",
+      "sha256_before_notice": "dedf7751895b0fbef3f16d691450e2eb2495eb1a38afb0e4270c6c68855157ec",
+      "upstream_sha256": null
+    },
+    {
+      "path": "HamGNN_v_2_1/main.py",
+      "comparison": "modified",
+      "sha256_before_notice": "5aa38eafa6d9d979f777fcbfcdf8e9e6268faf3adc1967592adf8c70203ec2e8",
+      "upstream_sha256": "86b53dea11ec257f3f2cea2077de8047d627b311a20a12c23bf856a98dde7536"
+    },
+    {
+      "path": "HamGNN_v_2_1/models/__init__.py",
+      "comparison": "unchanged",
+      "sha256_before_notice": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "upstream_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "HamGNN_v_2_1/models/base_model.py",
+      "comparison": "unchanged",
+      "sha256_before_notice": "7b9e64ef77046f3fca0d76040b7c7e9bf0c5e893d4ae723da41440f0e0bb7726",
+      "upstream_sha256": "e803ddbc7f612b72e9296f39aa628e152fa94dd8c9ea4b7bedef75b59ce7669d"
+    },
+    {
+      "path": "HamGNN_v_2_1/models/hamgnn_conv.py",
+      "comparison": "modified",
+      "sha256_before_notice": "2c5ad166f6cd0a6d4955c9384a1029a3aad8e11499361888d606ea7745bfb00d",
+      "upstream_sha256": "75cdaa4b995df6bb75b5fb92304616235782b87c5e9f51a79422357ac00da116"
+    },
+    {
+      "path": "HamGNN_v_2_1/models/hamgnn_output.py",
+      "comparison": "modified",
+      "sha256_before_notice": "610e2efb648c1bedce023cce479304ac57c4ad856a486772683e876c9b9295c1",
+      "upstream_sha256": "58bef6789459939418ad5b269bad3c1cc2dfeca70c25c7fe4708fc91342aae2f"
+    },
+    {
+      "path": "HamGNN_v_2_1/models/hamgnn_transformer.py",
+      "comparison": "unchanged",
+      "sha256_before_notice": "2cfee9a563228b1d72bba6940ad47a54c1906c6a222c837789d35c35af36d68a",
+      "upstream_sha256": "b3b718833d9bc610b9e70ab1a9a7ae729c567c339261312218e487b4ea7d1b43"
+    },
+    {
+      "path": "HamGNN_v_2_1/models/joint_frequency_output.py",
+      "comparison": "added",
+      "sha256_before_notice": "efef2274d5b68b140c66403d9b0ed46d80440cf036af4071740e217685959166",
+      "upstream_sha256": null
+    },
+    {
+      "path": "HamGNN_v_2_1/models/Model.py",
+      "comparison": "modified",
+      "sha256_before_notice": "9d42d30da818978f9c3241628c57d07a035e30e83453a6bf9331afec6f63b0e3",
+      "upstream_sha256": "754be70bdbd9cc4b3a7f6618f65dd44a703046fdbf673758bef2595e12830d7e"
+    },
+    {
+      "path": "HamGNN_v_2_1/nn/__init__.py",
+      "comparison": "unchanged",
+      "sha256_before_notice": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "upstream_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "HamGNN_v_2_1/nn/attention.py",
+      "comparison": "unchanged",
+      "sha256_before_notice": "f364393a51db609e6002858053ae1a4803a12d5e369d4da703fd1190c59b3c0f",
+      "upstream_sha256": "cca08267f546f592a7d0ab7bf0bd35da242226023e4565c12e5d7111fe724455"
+    },
+    {
+      "path": "HamGNN_v_2_1/nn/attention_utils.py",
+      "comparison": "unchanged",
+      "sha256_before_notice": "8fd80da4f6a16765d3b0eda8c6a31a9ef7e39f631db9a955818c4849e88d12b7",
+      "upstream_sha256": "bdd05f5ac90aa0e43807eea3ba183d744486dd52302871107e9ca35775508bf9"
+    },
+    {
+      "path": "HamGNN_v_2_1/nn/convolution.py",
+      "comparison": "unchanged",
+      "sha256_before_notice": "a01d4c07013b0666cab73d0cf0b797a50e5f0293acdc4bb0a2955ff34a7195c6",
+      "upstream_sha256": "098133300aeb344edc4e7012dc524e2b0ba9fd331e0c4c747c92c9bbc5b143f2"
+    },
+    {
+      "path": "HamGNN_v_2_1/nn/electron_configurations.py",
+      "comparison": "unchanged",
+      "sha256_before_notice": "1e44346a71aeea521575d8677d99328798b434c4c74bb86481c833de16cb330d",
+      "upstream_sha256": "1e44346a71aeea521575d8677d99328798b434c4c74bb86481c833de16cb330d"
+    },
+    {
+      "path": "HamGNN_v_2_1/nn/embeddings.py",
+      "comparison": "modified",
+      "sha256_before_notice": "f91523709ea41eaf8dab5d1b84d4f6af1a52d3008ed52d271d4c7a69b72fe4ab",
+      "upstream_sha256": "4112a4520ae2aad6f05fbb9b1463530ede4d302115a8cf0834869025cd6e671b"
+    },
+    {
+      "path": "HamGNN_v_2_1/nn/interaction_blocks.py",
+      "comparison": "unchanged",
+      "sha256_before_notice": "668666a59d1f7fa5956e97f4d02a40fc5b7ff5d99b9d5e62e526265d87b5234d",
+      "upstream_sha256": "4a7083a22e83cfd39500f6d66456efed626e6bbf255126b381e658c2e402b9ce"
+    },
+    {
+      "path": "HamGNN_v_2_1/nn/message_passing.py",
+      "comparison": "unchanged",
+      "sha256_before_notice": "ddfb1245d4cb845fcba3dd63fd27c7ab10a5e514d67598a35f264572aaf33af7",
+      "upstream_sha256": "a007d98154a4273ad2a31fd620551d65963867beffb5590f4ce73524881afd3c"
+    },
+    {
+      "path": "HamGNN_v_2_1/nn/rescale.py",
+      "comparison": "added",
+      "sha256_before_notice": "e072f0ad1bd8b180016eac634f1a620bb556f2b46757e41c2fc457cf3e82be9d",
+      "upstream_sha256": null
+    },
+    {
+      "path": "HamGNN_v_2_1/nn/tensor_decomposition.py",
+      "comparison": "unchanged",
+      "sha256_before_notice": "5a4ac49eb012004cdc46ea271d54b6d2b0a0673fb75d2beb55fce032f23f5465",
+      "upstream_sha256": "33472de915a0e38268985b5a47a6c2ce986ebdbf509f04331cd07b5b0649c0a9"
+    },
+    {
+      "path": "HamGNN_v_2_1/nn/tensor_products.py",
+      "comparison": "unchanged",
+      "sha256_before_notice": "0af389d0c37b1d4ed3a8afc60442ce5596be268268ad87b60a1ab76995fe43e7",
+      "upstream_sha256": "3671128cc8b265c1e5322c47f6903c639a5839751b6bba3b5b62c662283a8620"
+    },
+    {
+      "path": "HamGNN_v_2_1/physics/__init__.py",
+      "comparison": "unchanged",
+      "sha256_before_notice": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+      "upstream_sha256": "7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6"
+    },
+    {
+      "path": "HamGNN_v_2_1/physics/Clebsch_Gordan_coefficients.py",
+      "comparison": "unchanged",
+      "sha256_before_notice": "d5ca318dd4b158dc08ed6fffcc5523e60ea117b0aea5abe5ddf4cf7a6a8221a3",
+      "upstream_sha256": "086fcab3bcd5a7cc4cb6734aa8415042e45ea20004059857444a41d9e3754630"
+    },
+    {
+      "path": "HamGNN_v_2_1/physics/kpoints.py",
+      "comparison": "unchanged",
+      "sha256_before_notice": "54fdced89d3b6040998db1a7d414d4555be250ad43e0e52e4d0d4367ce848310",
+      "upstream_sha256": "7f30f692b21b0f6c1bca7cd06261ed7395b3d2c1cd0a8f24fe0a4c97b027768c"
+    },
+    {
+      "path": "HamGNN_v_2_1/physics/matrix_operations.py",
+      "comparison": "unchanged",
+      "sha256_before_notice": "89a86d6c0c9744d29e4e55db681561b5eb6d6db49c90d33072bc3ce06d8f4333",
+      "upstream_sha256": "ef69b3c03c9ad57c9e6b0d3cc17eeaf7a4e3f2880ed3dac21707b817b17ac16e"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/__init__.py",
+      "comparison": "unchanged",
+      "sha256_before_notice": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "upstream_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/allegro/__init__.py",
+      "comparison": "unchanged",
+      "sha256_before_notice": "e15c9cf735708370e1ad6d070bd09bf19d680eba3566ee5dc8808677a514a3ed",
+      "upstream_sha256": "e15c9cf735708370e1ad6d070bd09bf19d680eba3566ee5dc8808677a514a3ed"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/allegro/_keys.py",
+      "comparison": "unchanged",
+      "sha256_before_notice": "aa8315ec75e54a6609fc15e9349a1bde22ea8a14461b03fc799a1288027e76b2",
+      "upstream_sha256": "aa8315ec75e54a6609fc15e9349a1bde22ea8a14461b03fc799a1288027e76b2"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/allegro/_version.py",
+      "comparison": "unchanged",
+      "sha256_before_notice": "6dfa16ff9aa288e2a078befa7f537ba2816405d2e6de63b963cea760576db96e",
+      "upstream_sha256": "6dfa16ff9aa288e2a078befa7f537ba2816405d2e6de63b963cea760576db96e"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/allegro/model/__init__.py",
+      "comparison": "unchanged",
+      "sha256_before_notice": "b1fea4bc9945a5dc6837db0c20cefbcddde9699d06c30fc0a2ef9b08f29c49a1",
+      "upstream_sha256": "b1fea4bc9945a5dc6837db0c20cefbcddde9699d06c30fc0a2ef9b08f29c49a1"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/allegro/model/_allegro.py",
+      "comparison": "unchanged",
+      "sha256_before_notice": "ace2ea7bde5f9938fc48ec854428ee5ff43be3d9c93f97537e455ee3b101d308",
+      "upstream_sha256": "ace2ea7bde5f9938fc48ec854428ee5ff43be3d9c93f97537e455ee3b101d308"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/allegro/nn/__init__.py",
+      "comparison": "unchanged",
+      "sha256_before_notice": "eb76cd3b7c81f1b08263121cd418091febded014413d651c928b54414f9baf2d",
+      "upstream_sha256": "eb76cd3b7c81f1b08263121cd418091febded014413d651c928b54414f9baf2d"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/allegro/nn/_allegro.py",
+      "comparison": "unchanged",
+      "sha256_before_notice": "20cfacd1e5bb81fea34cda7090eba0af5521fb1c7bd74092ef1afd4c0c5d91fa",
+      "upstream_sha256": "20cfacd1e5bb81fea34cda7090eba0af5521fb1c7bd74092ef1afd4c0c5d91fa"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/allegro/nn/_edgewise.py",
+      "comparison": "unchanged",
+      "sha256_before_notice": "856fc2cb2c3d53c9ad217d224920cbc07491e9d9f724621f4db3f4015b4fe666",
+      "upstream_sha256": "856fc2cb2c3d53c9ad217d224920cbc07491e9d9f724621f4db3f4015b4fe666"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/allegro/nn/_fc.py",
+      "comparison": "unchanged",
+      "sha256_before_notice": "f08141dd459b3845cdc61a2c21a8183331e5f133af96d29f834a8bff370ee30d",
+      "upstream_sha256": "f08141dd459b3845cdc61a2c21a8183331e5f133af96d29f834a8bff370ee30d"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/allegro/nn/_norm_basis.py",
+      "comparison": "unchanged",
+      "sha256_before_notice": "e618a4b09a9e846cea2c91eac6f6bedbccb4589aae7178b7c867ec40a17d80ed",
+      "upstream_sha256": "e618a4b09a9e846cea2c91eac6f6bedbccb4589aae7178b7c867ec40a17d80ed"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/allegro/nn/_strided/__init__.py",
+      "comparison": "unchanged",
+      "sha256_before_notice": "4a87506dddf7d1c06fb5af29698517df6d0cd393580908eb0da4ecebd1f87918",
+      "upstream_sha256": "4a87506dddf7d1c06fb5af29698517df6d0cd393580908eb0da4ecebd1f87918"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/allegro/nn/_strided/_channels.py",
+      "comparison": "unchanged",
+      "sha256_before_notice": "8a9efaaabf11610ad50a2bad4b2f3a42494ac685d9381d35d01c51c5db887bf1",
+      "upstream_sha256": "8a9efaaabf11610ad50a2bad4b2f3a42494ac685d9381d35d01c51c5db887bf1"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/allegro/nn/_strided/_contract.py",
+      "comparison": "unchanged",
+      "sha256_before_notice": "ba58fea704eb62d432e6a65b8a353027372e288007908fa60cebe9ddc7f37e75",
+      "upstream_sha256": "ba58fea704eb62d432e6a65b8a353027372e288007908fa60cebe9ddc7f37e75"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/allegro/nn/_strided/_layout.py",
+      "comparison": "unchanged",
+      "sha256_before_notice": "bb3e46bf04aaa64c4bc7b330764ce77b3bdb8b521e168d5aa0267a882d9fe954",
+      "upstream_sha256": "bb3e46bf04aaa64c4bc7b330764ce77b3bdb8b521e168d5aa0267a882d9fe954"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/allegro/nn/_strided/_linear.py",
+      "comparison": "unchanged",
+      "sha256_before_notice": "92c57c2c9c7f2703fa0e6a5456b83b93c0b2648f6689b422d221cee92574de20",
+      "upstream_sha256": "92c57c2c9c7f2703fa0e6a5456b83b93c0b2648f6689b422d221cee92574de20"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/allegro/nn/_strided/_spmm.py",
+      "comparison": "unchanged",
+      "sha256_before_notice": "92d3440c9f5db6f7d1ca3d55592ad3a7d4bff51186a26b57cb1d4b55fbe59fa7",
+      "upstream_sha256": "92d3440c9f5db6f7d1ca3d55592ad3a7d4bff51186a26b57cb1d4b55fbe59fa7"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/allegro/nn/cutoffs.py",
+      "comparison": "unchanged",
+      "sha256_before_notice": "61921a62d6c1e311e8e7f8eefcdcb8807329af874d37f016a7bf9ec5293bc3e3",
+      "upstream_sha256": "61921a62d6c1e311e8e7f8eefcdcb8807329af874d37f016a7bf9ec5293bc3e3"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/efficient_kan/__init__.py",
+      "comparison": "unchanged",
+      "sha256_before_notice": "e81e3412890b8f96accb33fac42babf4a39b97c4ed2bc5f074f4377658d87835",
+      "upstream_sha256": "e81e3412890b8f96accb33fac42babf4a39b97c4ed2bc5f074f4377658d87835"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/efficient_kan/kan.py",
+      "comparison": "unchanged",
+      "sha256_before_notice": "c2b984359fe483640fcc2313570bbbd2128eede99bdbf0fa586ec8e0e1a1ecb7",
+      "upstream_sha256": "c2b984359fe483640fcc2313570bbbd2128eede99bdbf0fa586ec8e0e1a1ecb7"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/fastkan/__init__.py",
+      "comparison": "unchanged",
+      "sha256_before_notice": "5da40281a7ef80cea10863eac487305bf71214a9ab50c4058adfc5b1a47469c3",
+      "upstream_sha256": "5da40281a7ef80cea10863eac487305bf71214a9ab50c4058adfc5b1a47469c3"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/fastkan/fastkan.py",
+      "comparison": "unchanged",
+      "sha256_before_notice": "3f2080b7baea947ea123be5d009fc4ce4267729e32a5d63ea2eed887ec3f3405",
+      "upstream_sha256": "3f2080b7baea947ea123be5d009fc4ce4267729e32a5d63ea2eed887ec3f3405"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/kan/__init__.py",
+      "comparison": "unchanged",
+      "sha256_before_notice": "94f8cc7d2bf7270e9f452704310903719d5080ddb4423a969ac2cc3caf5d3115",
+      "upstream_sha256": "94f8cc7d2bf7270e9f452704310903719d5080ddb4423a969ac2cc3caf5d3115"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/kan/compiler.py",
+      "comparison": "unchanged",
+      "sha256_before_notice": "83863df7f79e53615689a366a7bb3afae01359907180d1d185d8dc7c9f6ec6c6",
+      "upstream_sha256": "83863df7f79e53615689a366a7bb3afae01359907180d1d185d8dc7c9f6ec6c6"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/kan/experiment.py",
+      "comparison": "unchanged",
+      "sha256_before_notice": "a88692e8afb8a0e9f88ba357ee3c38757d4e0feee02f7a5166aa7c96a08d10fc",
+      "upstream_sha256": "a88692e8afb8a0e9f88ba357ee3c38757d4e0feee02f7a5166aa7c96a08d10fc"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/kan/feynman.py",
+      "comparison": "unchanged",
+      "sha256_before_notice": "122b1febd2b8f6ce02e9494f122e4b9cd2bfa794d42502c12b1329fac5b46bdc",
+      "upstream_sha256": "122b1febd2b8f6ce02e9494f122e4b9cd2bfa794d42502c12b1329fac5b46bdc"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/kan/hypothesis.py",
+      "comparison": "unchanged",
+      "sha256_before_notice": "e202e44d20b6be32634105181047fe065e1dcef00f942b1a6e6062d41a348dbf",
+      "upstream_sha256": "e202e44d20b6be32634105181047fe065e1dcef00f942b1a6e6062d41a348dbf"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/kan/KANLayer.py",
+      "comparison": "unchanged",
+      "sha256_before_notice": "56a0af5e84dbc8c0ba3c47ece82dc81b186eee204897ec7ea38fe101347bdae8",
+      "upstream_sha256": "56a0af5e84dbc8c0ba3c47ece82dc81b186eee204897ec7ea38fe101347bdae8"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/kan/LBFGS.py",
+      "comparison": "unchanged",
+      "sha256_before_notice": "536e273fa037aed68050628744021f3baaf167fdeba94ba7904257b259576bae",
+      "upstream_sha256": "536e273fa037aed68050628744021f3baaf167fdeba94ba7904257b259576bae"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/kan/MLP.py",
+      "comparison": "unchanged",
+      "sha256_before_notice": "af22f34ae06bb069521d12f09d0642363f91bbd0705c96281cd900c17d7837ae",
+      "upstream_sha256": "af22f34ae06bb069521d12f09d0642363f91bbd0705c96281cd900c17d7837ae"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/kan/MultKAN.py",
+      "comparison": "unchanged",
+      "sha256_before_notice": "137237106b711974055893a80b70e18d707b5730796c805985a1f0f00ae09616",
+      "upstream_sha256": "137237106b711974055893a80b70e18d707b5730796c805985a1f0f00ae09616"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/kan/spline.py",
+      "comparison": "unchanged",
+      "sha256_before_notice": "79501f82d3790821f27d293af951be83bb38f4969660eb300b15a873c0261c2b",
+      "upstream_sha256": "79501f82d3790821f27d293af951be83bb38f4969660eb300b15a873c0261c2b"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/kan/Symbolic_KANLayer.py",
+      "comparison": "unchanged",
+      "sha256_before_notice": "5a12730b920c2295c8fcaeda61a98ead64caeee724c5576c33d378a0b64c3b72",
+      "upstream_sha256": "5a12730b920c2295c8fcaeda61a98ead64caeee724c5576c33d378a0b64c3b72"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/kan/utils.py",
+      "comparison": "unchanged",
+      "sha256_before_notice": "37adfac3f1d6d87fedf8b3a689c8c7cc3e199d782fd72b87f85787ac8d8a22c9",
+      "upstream_sha256": "37adfac3f1d6d87fedf8b3a689c8c7cc3e199d782fd72b87f85787ac8d8a22c9"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/mace/__init__.py",
+      "comparison": "unchanged",
+      "sha256_before_notice": "7b74b411c0c6265588a7685d752163bedeb7de37de6785bb57201e2e97d35953",
+      "upstream_sha256": "7b74b411c0c6265588a7685d752163bedeb7de37de6785bb57201e2e97d35953"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/mace/__version__.py",
+      "comparison": "unchanged",
+      "sha256_before_notice": "f0a7026135c7f7d0b6fa008bb8f20b26fb53f587ed45626c6abb48c7a4d0d996",
+      "upstream_sha256": "f0a7026135c7f7d0b6fa008bb8f20b26fb53f587ed45626c6abb48c7a4d0d996"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/mace/calculators/__init__.py",
+      "comparison": "unchanged",
+      "sha256_before_notice": "b8b0e86047e81228a0a4248973b607e6aa595925c728779f8e89b0f9267a1d0e",
+      "upstream_sha256": "b8b0e86047e81228a0a4248973b607e6aa595925c728779f8e89b0f9267a1d0e"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/mace/calculators/foundations_models.py",
+      "comparison": "unchanged",
+      "sha256_before_notice": "a72f3eb3f2dcad7f9de26a41a6f0c52f656f5e7fe5e73a39177cec1d176a1ac5",
+      "upstream_sha256": "a72f3eb3f2dcad7f9de26a41a6f0c52f656f5e7fe5e73a39177cec1d176a1ac5"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/mace/calculators/lammps_mace.py",
+      "comparison": "unchanged",
+      "sha256_before_notice": "55939c63fee237ac21da86ad3cc47d4f3f41e9d8f61f63b2dcd78a52fd21223a",
+      "upstream_sha256": "55939c63fee237ac21da86ad3cc47d4f3f41e9d8f61f63b2dcd78a52fd21223a"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/mace/calculators/mace.py",
+      "comparison": "unchanged",
+      "sha256_before_notice": "4ae040fa8eae7d717650c6477b114d199db48c29f08e92e139fc4036caf5683b",
+      "upstream_sha256": "4ae040fa8eae7d717650c6477b114d199db48c29f08e92e139fc4036caf5683b"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/mace/cli/__init__.py",
+      "comparison": "unchanged",
+      "sha256_before_notice": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "upstream_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/mace/cli/active_learning_md.py",
+      "comparison": "unchanged",
+      "sha256_before_notice": "a8221f93fb268c8097321bea01c3bdf148e9042bd3241a20fabff69e86dbd689",
+      "upstream_sha256": "a8221f93fb268c8097321bea01c3bdf148e9042bd3241a20fabff69e86dbd689"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/mace/cli/create_lammps_model.py",
+      "comparison": "unchanged",
+      "sha256_before_notice": "f3e53c5f23a4bec8956595a4869e98528894be83ee74a4a2c5a66542ed05cc79",
+      "upstream_sha256": "f3e53c5f23a4bec8956595a4869e98528894be83ee74a4a2c5a66542ed05cc79"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/mace/cli/eval_configs.py",
+      "comparison": "unchanged",
+      "sha256_before_notice": "c3441f9edfe8570140c67da62c68a09172bd7a007b9df0ccdea72c95202d3778",
+      "upstream_sha256": "c3441f9edfe8570140c67da62c68a09172bd7a007b9df0ccdea72c95202d3778"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/mace/cli/plot_train.py",
+      "comparison": "unchanged",
+      "sha256_before_notice": "3751a591e29de0375098bbf1143385c314b45cd7498b36f94f2ffe33824e8888",
+      "upstream_sha256": "3751a591e29de0375098bbf1143385c314b45cd7498b36f94f2ffe33824e8888"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/mace/cli/run_train.py",
+      "comparison": "unchanged",
+      "sha256_before_notice": "474b7a9e4aad1aa57a6b18cb679907d303b58cc555bd1f4f8506642aae6e8a61",
+      "upstream_sha256": "474b7a9e4aad1aa57a6b18cb679907d303b58cc555bd1f4f8506642aae6e8a61"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/mace/data/__init__.py",
+      "comparison": "unchanged",
+      "sha256_before_notice": "43d9677d67a8dce5ee8422eb9b13ba5cdfb566a6a9d535266191c74297671345",
+      "upstream_sha256": "43d9677d67a8dce5ee8422eb9b13ba5cdfb566a6a9d535266191c74297671345"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/mace/data/atomic_data.py",
+      "comparison": "unchanged",
+      "sha256_before_notice": "573fd13085a0c437be66a1ed78c9599121acbaa93b7aa518d71845cdc7014c40",
+      "upstream_sha256": "573fd13085a0c437be66a1ed78c9599121acbaa93b7aa518d71845cdc7014c40"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/mace/data/neighborhood.py",
+      "comparison": "unchanged",
+      "sha256_before_notice": "315e28411f0d38e692481b937c0b619949bf7cc4501b3ec0adf0faa0ed6aade1",
+      "upstream_sha256": "315e28411f0d38e692481b937c0b619949bf7cc4501b3ec0adf0faa0ed6aade1"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/mace/data/utils.py",
+      "comparison": "unchanged",
+      "sha256_before_notice": "a8494cd3cb60384b3e79da6d7450b5231daaa99336ed424eb110945342b1e7af",
+      "upstream_sha256": "a8494cd3cb60384b3e79da6d7450b5231daaa99336ed424eb110945342b1e7af"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/mace/modules/__init__.py",
+      "comparison": "unchanged",
+      "sha256_before_notice": "1b8a3c8dbb47121ad8242317d4ea81823ecef5e7ae7d69cc40dbf14bed43bdd0",
+      "upstream_sha256": "1b8a3c8dbb47121ad8242317d4ea81823ecef5e7ae7d69cc40dbf14bed43bdd0"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/mace/modules/blocks.py",
+      "comparison": "unchanged",
+      "sha256_before_notice": "c4f9531d1f0629e16d8bc4723bf8219e318967cd8b334012a9b48dbf6c408810",
+      "upstream_sha256": "c4f9531d1f0629e16d8bc4723bf8219e318967cd8b334012a9b48dbf6c408810"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/mace/modules/irreps_tools.py",
+      "comparison": "unchanged",
+      "sha256_before_notice": "ae2153607deb36928e3c498224c278b2baa13c0abdc782a342529cad8b27bf91",
+      "upstream_sha256": "ae2153607deb36928e3c498224c278b2baa13c0abdc782a342529cad8b27bf91"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/mace/modules/loss.py",
+      "comparison": "unchanged",
+      "sha256_before_notice": "7895d2b678cad434114f778e72b057d11ddaa44f1429a3d6f8f4478b564ef4c7",
+      "upstream_sha256": "7895d2b678cad434114f778e72b057d11ddaa44f1429a3d6f8f4478b564ef4c7"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/mace/modules/models.py",
+      "comparison": "unchanged",
+      "sha256_before_notice": "63318a89ae3228f41874d5250b267494181bb8d7d4ebd36acf6f2da08146ca7d",
+      "upstream_sha256": "63318a89ae3228f41874d5250b267494181bb8d7d4ebd36acf6f2da08146ca7d"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/mace/modules/radial.py",
+      "comparison": "unchanged",
+      "sha256_before_notice": "f1e3d13b6b46d8b822207a5dc25eada5e309abb671e2846b7a582e62aab61805",
+      "upstream_sha256": "f1e3d13b6b46d8b822207a5dc25eada5e309abb671e2846b7a582e62aab61805"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/mace/modules/symmetric_contraction.py",
+      "comparison": "unchanged",
+      "sha256_before_notice": "69c55758f905c01b97188ef6d982b2ef8638906838e760cf2dc63a4736050411",
+      "upstream_sha256": "69c55758f905c01b97188ef6d982b2ef8638906838e760cf2dc63a4736050411"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/mace/modules/utils.py",
+      "comparison": "unchanged",
+      "sha256_before_notice": "6e9165eec693c872da29e2a345f3d75ba6bc194e83c72c3b0ab47a779b9b3344",
+      "upstream_sha256": "6e9165eec693c872da29e2a345f3d75ba6bc194e83c72c3b0ab47a779b9b3344"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/mace/tools/__init__.py",
+      "comparison": "unchanged",
+      "sha256_before_notice": "3d12087058d059e3b5893ec0a0e8fd2602823eea838caa6b3f9a156c269ded9b",
+      "upstream_sha256": "3d12087058d059e3b5893ec0a0e8fd2602823eea838caa6b3f9a156c269ded9b"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/mace/tools/arg_parser.py",
+      "comparison": "unchanged",
+      "sha256_before_notice": "fade5d5cbbbb9d3cf231bddb5f5d77762da7620b3d4d9f741c854f181f83a433",
+      "upstream_sha256": "fade5d5cbbbb9d3cf231bddb5f5d77762da7620b3d4d9f741c854f181f83a433"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/mace/tools/cg.py",
+      "comparison": "unchanged",
+      "sha256_before_notice": "3b66509d7bd34050208973df9ad41ad9c37d0a25b08dd2352c8c344700326077",
+      "upstream_sha256": "3b66509d7bd34050208973df9ad41ad9c37d0a25b08dd2352c8c344700326077"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/mace/tools/checkpoint.py",
+      "comparison": "unchanged",
+      "sha256_before_notice": "288dca326afa08b4db958c6bd182e2ed93f0897d9b24de7b81469a99eb97cc62",
+      "upstream_sha256": "288dca326afa08b4db958c6bd182e2ed93f0897d9b24de7b81469a99eb97cc62"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/mace/tools/scatter.py",
+      "comparison": "unchanged",
+      "sha256_before_notice": "c9613ed28d1939ab75ce867b053abaacb6371ab7cf1787f68a2ca2eb2bdc7db6",
+      "upstream_sha256": "c9613ed28d1939ab75ce867b053abaacb6371ab7cf1787f68a2ca2eb2bdc7db6"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/mace/tools/scripts_utils.py",
+      "comparison": "unchanged",
+      "sha256_before_notice": "bc01e2b933bd6798ecde1afdffc28f36f468bc0a654ea19308544a967e22e0c6",
+      "upstream_sha256": "bc01e2b933bd6798ecde1afdffc28f36f468bc0a654ea19308544a967e22e0c6"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/mace/tools/torch_geometric/__init__.py",
+      "comparison": "unchanged",
+      "sha256_before_notice": "5cf343de32ffd4368a9ca1b71b9ce59efbc15d21a1ff41a0d52730a03693dab4",
+      "upstream_sha256": "5cf343de32ffd4368a9ca1b71b9ce59efbc15d21a1ff41a0d52730a03693dab4"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/mace/tools/torch_geometric/batch.py",
+      "comparison": "unchanged",
+      "sha256_before_notice": "9b46e1f48b9d6d89d6c60a4f2a30625ab628f7f370038a300d83f5708a9c5b8f",
+      "upstream_sha256": "9b46e1f48b9d6d89d6c60a4f2a30625ab628f7f370038a300d83f5708a9c5b8f"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/mace/tools/torch_geometric/data.py",
+      "comparison": "unchanged",
+      "sha256_before_notice": "3aa772752b59fdcde668a50a5a563d8424aad358e6f15b9fbfff6055fe7c6d21",
+      "upstream_sha256": "3aa772752b59fdcde668a50a5a563d8424aad358e6f15b9fbfff6055fe7c6d21"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/mace/tools/torch_geometric/dataloader.py",
+      "comparison": "unchanged",
+      "sha256_before_notice": "5729d20b7d9101bba6e6fb9b5d7d2be27612a2473d09abb2ae79290e866b8129",
+      "upstream_sha256": "5729d20b7d9101bba6e6fb9b5d7d2be27612a2473d09abb2ae79290e866b8129"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/mace/tools/torch_geometric/dataset.py",
+      "comparison": "unchanged",
+      "sha256_before_notice": "5a07e987b3237269eae4c9b591a3ba9aeaed9b2cc7c5e828e1ddf9ec0518dd05",
+      "upstream_sha256": "5a07e987b3237269eae4c9b591a3ba9aeaed9b2cc7c5e828e1ddf9ec0518dd05"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/mace/tools/torch_geometric/utils.py",
+      "comparison": "unchanged",
+      "sha256_before_notice": "7b2c3f529777faf1346bccfbedd8b8decbca9f0c8561772c6be0630a9e6fa726",
+      "upstream_sha256": "7b2c3f529777faf1346bccfbedd8b8decbca9f0c8561772c6be0630a9e6fa726"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/mace/tools/torch_tools.py",
+      "comparison": "unchanged",
+      "sha256_before_notice": "3af74721116479976c0f1e982dad6c023f548f59bda2b41534fc277203570659",
+      "upstream_sha256": "3af74721116479976c0f1e982dad6c023f548f59bda2b41534fc277203570659"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/mace/tools/train.py",
+      "comparison": "unchanged",
+      "sha256_before_notice": "12de41643ca9020c86bb68d9b095762f3edb434ee9bad22179698b0e3c3838f7",
+      "upstream_sha256": "12de41643ca9020c86bb68d9b095762f3edb434ee9bad22179698b0e3c3838f7"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/mace/tools/utils.py",
+      "comparison": "unchanged",
+      "sha256_before_notice": "fc326a85036b1c99e2f2d342dd1e6ce0bc1ef5ed3f719cfe7ba1ca42b5c16445",
+      "upstream_sha256": "fc326a85036b1c99e2f2d342dd1e6ce0bc1ef5ed3f719cfe7ba1ca42b5c16445"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/nequip/__init__.py",
+      "comparison": "unchanged",
+      "sha256_before_notice": "dba59d83d477fc3c1d7bb46ec81b2b5ef40b46e58b02f79e9cbbd8c96688a2ae",
+      "upstream_sha256": "dba59d83d477fc3c1d7bb46ec81b2b5ef40b46e58b02f79e9cbbd8c96688a2ae"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/nequip/_version.py",
+      "comparison": "unchanged",
+      "sha256_before_notice": "eb7264f3db7a0153f5c4c2d7c9abaf4e78ab032410b731daf7c3dcdbb6d50f9d",
+      "upstream_sha256": "eb7264f3db7a0153f5c4c2d7c9abaf4e78ab032410b731daf7c3dcdbb6d50f9d"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/nequip/ase/__init__.py",
+      "comparison": "unchanged",
+      "sha256_before_notice": "812b39c130cdf501248e41154b06deb64909a66774ea6d8ec4ed7bf8d6edc0bc",
+      "upstream_sha256": "812b39c130cdf501248e41154b06deb64909a66774ea6d8ec4ed7bf8d6edc0bc"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/nequip/ase/nequip_calculator.py",
+      "comparison": "unchanged",
+      "sha256_before_notice": "a5bc53dbf78819b29ed650651b624a4ea516077e8243ba8528a0408d6968a03e",
+      "upstream_sha256": "a5bc53dbf78819b29ed650651b624a4ea516077e8243ba8528a0408d6968a03e"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/nequip/ase/nosehoover.py",
+      "comparison": "unchanged",
+      "sha256_before_notice": "62f74fb2759e1b3b209dcf765cc1b396391e741d15923044ab2944439a219945",
+      "upstream_sha256": "62f74fb2759e1b3b209dcf765cc1b396391e741d15923044ab2944439a219945"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/nequip/data/__init__.py",
+      "comparison": "unchanged",
+      "sha256_before_notice": "4cc90fc04435d7ef9ce7dbe181fc3445914bd97f60c681c066a5baa7695503aa",
+      "upstream_sha256": "4cc90fc04435d7ef9ce7dbe181fc3445914bd97f60c681c066a5baa7695503aa"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/nequip/data/_build.py",
+      "comparison": "unchanged",
+      "sha256_before_notice": "ce98df3d163d929b3cedd1f376c41d58cf8f9050d126d0a52bedf46cd4974444",
+      "upstream_sha256": "ce98df3d163d929b3cedd1f376c41d58cf8f9050d126d0a52bedf46cd4974444"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/nequip/data/_keys.py",
+      "comparison": "modified",
+      "sha256_before_notice": "8713f92b5b61fa877f10872e01802340b01c026b3d7c3213e428de96f63e23f2",
+      "upstream_sha256": "c7db30ac2f1cdbea9522050367111a0c63cf89297c3fb09d691e2936d72c1a7b"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/nequip/data/_util.py",
+      "comparison": "unchanged",
+      "sha256_before_notice": "8e65a17f9d21909303ed57073b4c633294ae72d6db769814700e3f37d7468deb",
+      "upstream_sha256": "8e65a17f9d21909303ed57073b4c633294ae72d6db769814700e3f37d7468deb"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/nequip/data/AtomicData.py",
+      "comparison": "unchanged",
+      "sha256_before_notice": "4b6aab249961bdfe570049a810c6e5e93f90e75a599fc8ed67dc4c7c63cf24ca",
+      "upstream_sha256": "4b6aab249961bdfe570049a810c6e5e93f90e75a599fc8ed67dc4c7c63cf24ca"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/nequip/data/AtomicDataDict.py",
+      "comparison": "unchanged",
+      "sha256_before_notice": "a323203295ee8300cba461d5380795d8c66d552df346c1aa9c4c7d97c1e51fc2",
+      "upstream_sha256": "a323203295ee8300cba461d5380795d8c66d552df346c1aa9c4c7d97c1e51fc2"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/nequip/data/dataloader.py",
+      "comparison": "unchanged",
+      "sha256_before_notice": "870b5f22959131443846762073d75721b580541e8fa1b4407546c59f3f3ea00e",
+      "upstream_sha256": "870b5f22959131443846762073d75721b580541e8fa1b4407546c59f3f3ea00e"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/nequip/data/dataset.py",
+      "comparison": "unchanged",
+      "sha256_before_notice": "946cbf126bd7baa2924583362083633a1d5b283f630aa09f59eb7bff3fac2f78",
+      "upstream_sha256": "946cbf126bd7baa2924583362083633a1d5b283f630aa09f59eb7bff3fac2f78"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/nequip/data/transforms.py",
+      "comparison": "unchanged",
+      "sha256_before_notice": "d0d0860db1f7835c3159711ba9cc611bf6ecf9cbf11153ac9e1773e09d34a34d",
+      "upstream_sha256": "d0d0860db1f7835c3159711ba9cc611bf6ecf9cbf11153ac9e1773e09d34a34d"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/nequip/model/__init__.py",
+      "comparison": "unchanged",
+      "sha256_before_notice": "23e039725a697ac72dda7135c4c71685a8752f774678fe171a0f64dd80956066",
+      "upstream_sha256": "23e039725a697ac72dda7135c4c71685a8752f774678fe171a0f64dd80956066"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/nequip/model/_build.py",
+      "comparison": "unchanged",
+      "sha256_before_notice": "09e81babb1c925cbb99a91e7062b7469c836f6b0addf4999073a9cd7459c87a1",
+      "upstream_sha256": "09e81babb1c925cbb99a91e7062b7469c836f6b0addf4999073a9cd7459c87a1"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/nequip/model/_eng.py",
+      "comparison": "unchanged",
+      "sha256_before_notice": "534b1b6c2f6198d1eab33ce4cdf0a8c7dbb632981fdf67208da824e62ef53d82",
+      "upstream_sha256": "534b1b6c2f6198d1eab33ce4cdf0a8c7dbb632981fdf67208da824e62ef53d82"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/nequip/model/_grads.py",
+      "comparison": "unchanged",
+      "sha256_before_notice": "ae6846dc2cfadfbb26655bcddb43134e56024ac6797eefe51efd9d1ca7e64abc",
+      "upstream_sha256": "ae6846dc2cfadfbb26655bcddb43134e56024ac6797eefe51efd9d1ca7e64abc"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/nequip/model/_scaling.py",
+      "comparison": "unchanged",
+      "sha256_before_notice": "645a98d31b9907ddcff9b1e49293b21a618b9441e37405d1aabc634d41e037ae",
+      "upstream_sha256": "645a98d31b9907ddcff9b1e49293b21a618b9441e37405d1aabc634d41e037ae"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/nequip/model/_weight_init.py",
+      "comparison": "unchanged",
+      "sha256_before_notice": "881d0119100d6c02bd693614a43b35bbc2b22d3f160b7f1a1e59382c659243de",
+      "upstream_sha256": "881d0119100d6c02bd693614a43b35bbc2b22d3f160b7f1a1e59382c659243de"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/nequip/model/builder_utils.py",
+      "comparison": "unchanged",
+      "sha256_before_notice": "1910534edb516993127911944dc546fe5f7b93be057282abf440e22656ca53af",
+      "upstream_sha256": "1910534edb516993127911944dc546fe5f7b93be057282abf440e22656ca53af"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/nequip/nn/__init__.py",
+      "comparison": "unchanged",
+      "sha256_before_notice": "99d00af7dfd1a09e009981e01972c143b57bd9c4eb926419e28f2b23888c8e60",
+      "upstream_sha256": "99d00af7dfd1a09e009981e01972c143b57bd9c4eb926419e28f2b23888c8e60"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/nequip/nn/_atomwise.py",
+      "comparison": "unchanged",
+      "sha256_before_notice": "3ad2ab7d1130f0cc5eb92984822e4f271a3dde4060d457d275995a0d250496be",
+      "upstream_sha256": "3ad2ab7d1130f0cc5eb92984822e4f271a3dde4060d457d275995a0d250496be"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/nequip/nn/_concat.py",
+      "comparison": "unchanged",
+      "sha256_before_notice": "0db0a0884dc6e48b6d2413ccfa3f44655c87b10cea43d659b209e9987f51f453",
+      "upstream_sha256": "0db0a0884dc6e48b6d2413ccfa3f44655c87b10cea43d659b209e9987f51f453"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/nequip/nn/_convnetlayer.py",
+      "comparison": "unchanged",
+      "sha256_before_notice": "92998834214696fbb73bf163f061102ac82c2fb9c256478efd2dc7d20546dbe0",
+      "upstream_sha256": "92998834214696fbb73bf163f061102ac82c2fb9c256478efd2dc7d20546dbe0"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/nequip/nn/_grad_output.py",
+      "comparison": "unchanged",
+      "sha256_before_notice": "c20454fcdb0b8627af38cab8af8781d62c28de459bf80776b8c840dcee84213b",
+      "upstream_sha256": "c20454fcdb0b8627af38cab8af8781d62c28de459bf80776b8c840dcee84213b"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/nequip/nn/_graph_mixin.py",
+      "comparison": "unchanged",
+      "sha256_before_notice": "a297fd9c687081999330fe48e2eb63e73bc7378ad23006bb87b9523875afc1ac",
+      "upstream_sha256": "a297fd9c687081999330fe48e2eb63e73bc7378ad23006bb87b9523875afc1ac"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/nequip/nn/_interaction_block.py",
+      "comparison": "unchanged",
+      "sha256_before_notice": "391dd93eb233e3085aef628f7209a3854ac4c96462dedbe30c8b3e420612485f",
+      "upstream_sha256": "391dd93eb233e3085aef628f7209a3854ac4c96462dedbe30c8b3e420612485f"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/nequip/nn/_rescale.py",
+      "comparison": "unchanged",
+      "sha256_before_notice": "328c7a74a7042f33ad18cc7a6c0535921027c295396ecbd12e09eaf30ba1f2b9",
+      "upstream_sha256": "328c7a74a7042f33ad18cc7a6c0535921027c295396ecbd12e09eaf30ba1f2b9"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/nequip/nn/_util.py",
+      "comparison": "unchanged",
+      "sha256_before_notice": "0c9c679b61e742fa88907c437576b6f2e29fb9bee1ba430c62741db9f4440cbc",
+      "upstream_sha256": "0c9c679b61e742fa88907c437576b6f2e29fb9bee1ba430c62741db9f4440cbc"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/nequip/nn/cutoffs.py",
+      "comparison": "unchanged",
+      "sha256_before_notice": "122c813a9ae4e9700be7bc508ad631eb539ac7dd502f4f159615910f642e4782",
+      "upstream_sha256": "122c813a9ae4e9700be7bc508ad631eb539ac7dd502f4f159615910f642e4782"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/nequip/nn/embedding/__init__.py",
+      "comparison": "unchanged",
+      "sha256_before_notice": "de3d2a253bebb1e6467d8a89169bd2f2902e60bd8af5ac5c8726eb21dd31d1ed",
+      "upstream_sha256": "de3d2a253bebb1e6467d8a89169bd2f2902e60bd8af5ac5c8726eb21dd31d1ed"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/nequip/nn/embedding/_edge.py",
+      "comparison": "unchanged",
+      "sha256_before_notice": "87f2447a6efd421b25e3a35e54d3a64bb654bd95f7d493f408673e96237e68f6",
+      "upstream_sha256": "87f2447a6efd421b25e3a35e54d3a64bb654bd95f7d493f408673e96237e68f6"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/nequip/nn/embedding/_embedding_block.py",
+      "comparison": "unchanged",
+      "sha256_before_notice": "e0655aea0a5cbf4aa8173e0a28c5a07a518cb630a45f55d8a2bf1d6485a4a627",
+      "upstream_sha256": "e0655aea0a5cbf4aa8173e0a28c5a07a518cb630a45f55d8a2bf1d6485a4a627"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/nequip/nn/embedding/_one_hot.py",
+      "comparison": "unchanged",
+      "sha256_before_notice": "b334f68ef11a9e25e5a9d639edfd0b141e96ab7a86d81f0f7dce1b387f5273dc",
+      "upstream_sha256": "b334f68ef11a9e25e5a9d639edfd0b141e96ab7a86d81f0f7dce1b387f5273dc"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/nequip/nn/nonlinearities.py",
+      "comparison": "unchanged",
+      "sha256_before_notice": "c9559a26a464e05dd5b7c76558c63a1e3c6a268dbf678d14fbaa0c54c4bd351d",
+      "upstream_sha256": "c9559a26a464e05dd5b7c76558c63a1e3c6a268dbf678d14fbaa0c54c4bd351d"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/nequip/nn/radial_basis.py",
+      "comparison": "unchanged",
+      "sha256_before_notice": "99e1fc8581a04d6230dc68cf7f90aad7dc9143a2b737d120afd483d9232270cc",
+      "upstream_sha256": "99e1fc8581a04d6230dc68cf7f90aad7dc9143a2b737d120afd483d9232270cc"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/nequip/scripts/__init__.py",
+      "comparison": "unchanged",
+      "sha256_before_notice": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "upstream_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/nequip/scripts/_logger.py",
+      "comparison": "unchanged",
+      "sha256_before_notice": "8a160aca10a4781e4923718d9f0c17d202e823a95445c6d15a66be750076659a",
+      "upstream_sha256": "8a160aca10a4781e4923718d9f0c17d202e823a95445c6d15a66be750076659a"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/nequip/scripts/benchmark.py",
+      "comparison": "unchanged",
+      "sha256_before_notice": "fcab37a7ad14f0f86f9c25505fa7349456c552f8b287527927cbd3fa58952cdd",
+      "upstream_sha256": "fcab37a7ad14f0f86f9c25505fa7349456c552f8b287527927cbd3fa58952cdd"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/nequip/scripts/deploy.py",
+      "comparison": "unchanged",
+      "sha256_before_notice": "b47ca063fe2d72d221c9cd2729c391ed3d0b8eadd029dc49d60a3e82efbc063c",
+      "upstream_sha256": "b47ca063fe2d72d221c9cd2729c391ed3d0b8eadd029dc49d60a3e82efbc063c"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/nequip/scripts/evaluate.py",
+      "comparison": "unchanged",
+      "sha256_before_notice": "1679a2297942762cb7b1c2ec6bf83476997efe6f84ce5c5224687d2f3091c11f",
+      "upstream_sha256": "1679a2297942762cb7b1c2ec6bf83476997efe6f84ce5c5224687d2f3091c11f"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/nequip/scripts/run_md.py",
+      "comparison": "unchanged",
+      "sha256_before_notice": "2361cc52eaa66aa841fe69be88e49dcf85fe55dbac6cbbd74293c3f8b9fd74ed",
+      "upstream_sha256": "2361cc52eaa66aa841fe69be88e49dcf85fe55dbac6cbbd74293c3f8b9fd74ed"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/nequip/scripts/train.py",
+      "comparison": "unchanged",
+      "sha256_before_notice": "4bea9f46b58da242906d3db21cdd0e085713b00c0da46c2bf63c95bf07b9e387",
+      "upstream_sha256": "4bea9f46b58da242906d3db21cdd0e085713b00c0da46c2bf63c95bf07b9e387"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/nequip/train/__init__.py",
+      "comparison": "unchanged",
+      "sha256_before_notice": "ec0df9b0e20d8283ae97f1822404354b33fb69a1f379bbb45605b603051ef6c0",
+      "upstream_sha256": "ec0df9b0e20d8283ae97f1822404354b33fb69a1f379bbb45605b603051ef6c0"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/nequip/train/_key.py",
+      "comparison": "unchanged",
+      "sha256_before_notice": "0866c6fb528d95137de73becf95ca84fffeb0739e9a55c373de969062ff6e509",
+      "upstream_sha256": "0866c6fb528d95137de73becf95ca84fffeb0739e9a55c373de969062ff6e509"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/nequip/train/_loss.py",
+      "comparison": "unchanged",
+      "sha256_before_notice": "073b3fdb31a915113044d14ba579a828737b7cb542df7b156bf43b56e74392bf",
+      "upstream_sha256": "073b3fdb31a915113044d14ba579a828737b7cb542df7b156bf43b56e74392bf"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/nequip/train/early_stopping.py",
+      "comparison": "unchanged",
+      "sha256_before_notice": "157d5b8d460ad89db2824e0a968fc78bdc2d1459ea72241e0232f25825be1415",
+      "upstream_sha256": "157d5b8d460ad89db2824e0a968fc78bdc2d1459ea72241e0232f25825be1415"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/nequip/train/loss.py",
+      "comparison": "unchanged",
+      "sha256_before_notice": "da635b476b9218c1772897e89deeb2e5cbd4d42c4454b9f06791e777f0c64287",
+      "upstream_sha256": "da635b476b9218c1772897e89deeb2e5cbd4d42c4454b9f06791e777f0c64287"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/nequip/train/metrics.py",
+      "comparison": "unchanged",
+      "sha256_before_notice": "45bd2b225debf903abe31e103ee3868531078cab2022217058466f5b5df9f3bd",
+      "upstream_sha256": "45bd2b225debf903abe31e103ee3868531078cab2022217058466f5b5df9f3bd"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/nequip/train/trainer.py",
+      "comparison": "unchanged",
+      "sha256_before_notice": "0ff3c9fe09642ef7e1afbcc7f919d4bc556bd67d4ec7f0182a841e5516752fcd",
+      "upstream_sha256": "0ff3c9fe09642ef7e1afbcc7f919d4bc556bd67d4ec7f0182a841e5516752fcd"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/nequip/train/trainer_wandb.py",
+      "comparison": "unchanged",
+      "sha256_before_notice": "6b5e1f66878291a9b58ee6fc2b79298c7e9eb8f08d7eb380d96691b46aa55ae0",
+      "upstream_sha256": "6b5e1f66878291a9b58ee6fc2b79298c7e9eb8f08d7eb380d96691b46aa55ae0"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/nequip/utils/__init__.py",
+      "comparison": "unchanged",
+      "sha256_before_notice": "54d54427af76354a801d241232af6bcf18e3631bbd3c4f560b4acb400799de44",
+      "upstream_sha256": "54d54427af76354a801d241232af6bcf18e3631bbd3c4f560b4acb400799de44"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/nequip/utils/auto_init.py",
+      "comparison": "unchanged",
+      "sha256_before_notice": "05a4e8772d0112b8de040d31961046c6250334f636601de62fc00048caf128f6",
+      "upstream_sha256": "05a4e8772d0112b8de040d31961046c6250334f636601de62fc00048caf128f6"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/nequip/utils/batch_ops.py",
+      "comparison": "unchanged",
+      "sha256_before_notice": "1c3a180dc15c8d21fee21829996522deb1028749bfe2179c45e4467e44f99006",
+      "upstream_sha256": "1c3a180dc15c8d21fee21829996522deb1028749bfe2179c45e4467e44f99006"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/nequip/utils/config.py",
+      "comparison": "unchanged",
+      "sha256_before_notice": "e22a26f2e8caf99c405862e68140fe4fcd875783f0d29615cd888cd4fe508ba4",
+      "upstream_sha256": "e22a26f2e8caf99c405862e68140fe4fcd875783f0d29615cd888cd4fe508ba4"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/nequip/utils/git.py",
+      "comparison": "unchanged",
+      "sha256_before_notice": "4f22ebe065818055b82f486bae8d2c75ab7c269212754ac704e2e3620f4f81bc",
+      "upstream_sha256": "4f22ebe065818055b82f486bae8d2c75ab7c269212754ac704e2e3620f4f81bc"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/nequip/utils/misc.py",
+      "comparison": "unchanged",
+      "sha256_before_notice": "9ec13f47abcd4c9fb99537809975aa1cb551d2705ea7c607e644625d480bd217",
+      "upstream_sha256": "9ec13f47abcd4c9fb99537809975aa1cb551d2705ea7c607e644625d480bd217"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/nequip/utils/modules.py",
+      "comparison": "unchanged",
+      "sha256_before_notice": "74509f13125d84bbe88b2684e7ab7caad7ceeca733c4fe46a64837a0344ac4a4",
+      "upstream_sha256": "74509f13125d84bbe88b2684e7ab7caad7ceeca733c4fe46a64837a0344ac4a4"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/nequip/utils/output.py",
+      "comparison": "unchanged",
+      "sha256_before_notice": "723ec83e92caaf890b8351ee16f3734954a3514e5c126e0298787be8b22e7d07",
+      "upstream_sha256": "723ec83e92caaf890b8351ee16f3734954a3514e5c126e0298787be8b22e7d07"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/nequip/utils/regressor.py",
+      "comparison": "unchanged",
+      "sha256_before_notice": "87deaede58bd6dacd37aa5933301a97e71924fe79b2cca1027fd4c9ba396b6d9",
+      "upstream_sha256": "87deaede58bd6dacd37aa5933301a97e71924fe79b2cca1027fd4c9ba396b6d9"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/nequip/utils/savenload.py",
+      "comparison": "unchanged",
+      "sha256_before_notice": "e176d66a56838a5cf81515849665fcbc40c8979aa3685824869312d08cd1a026",
+      "upstream_sha256": "e176d66a56838a5cf81515849665fcbc40c8979aa3685824869312d08cd1a026"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/nequip/utils/test.py",
+      "comparison": "unchanged",
+      "sha256_before_notice": "c681d2c18be616ed054e7439f20e8f683f6fa7d2639273c8d26bc2eb21e39892",
+      "upstream_sha256": "c681d2c18be616ed054e7439f20e8f683f6fa7d2639273c8d26bc2eb21e39892"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/nequip/utils/torch_geometric/__init__.py",
+      "comparison": "unchanged",
+      "sha256_before_notice": "ec157dd7f532f355fb69bd39e4be14cb2f48f92e41a0a4e6a5b78ecac9cbc94e",
+      "upstream_sha256": "ec157dd7f532f355fb69bd39e4be14cb2f48f92e41a0a4e6a5b78ecac9cbc94e"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/nequip/utils/torch_geometric/batch.py",
+      "comparison": "unchanged",
+      "sha256_before_notice": "6127565c297d448eb4aa2a66b593ebd487459eae4945fce370ecd14be7b43aa2",
+      "upstream_sha256": "6127565c297d448eb4aa2a66b593ebd487459eae4945fce370ecd14be7b43aa2"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/nequip/utils/torch_geometric/data.py",
+      "comparison": "unchanged",
+      "sha256_before_notice": "b32e27fbfd609b135400b90e3bd191b54b3ca9b1fd1c1ad0d471a9dbc7b6686b",
+      "upstream_sha256": "b32e27fbfd609b135400b90e3bd191b54b3ca9b1fd1c1ad0d471a9dbc7b6686b"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/nequip/utils/torch_geometric/dataset.py",
+      "comparison": "unchanged",
+      "sha256_before_notice": "0574d90cf604e84a9f6d216ff52b63e458759a780d737b18374b75cd9bbdd528",
+      "upstream_sha256": "0574d90cf604e84a9f6d216ff52b63e458759a780d737b18374b75cd9bbdd528"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/nequip/utils/torch_geometric/utils.py",
+      "comparison": "unchanged",
+      "sha256_before_notice": "c43eb6b75e56dfe01cf9b501fda33387cd094a1088acce5adf3cfdd6db696a58",
+      "upstream_sha256": "c43eb6b75e56dfe01cf9b501fda33387cd094a1088acce5adf3cfdd6db696a58"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/nequip/utils/tp_utils.py",
+      "comparison": "unchanged",
+      "sha256_before_notice": "7c9a2bd3d03d2904d4d5556a0a98244dd3fba1a6deecc4ce7bc98a0483fde9d4",
+      "upstream_sha256": "7c9a2bd3d03d2904d4d5556a0a98244dd3fba1a6deecc4ce7bc98a0483fde9d4"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/nequip/utils/versions.py",
+      "comparison": "unchanged",
+      "sha256_before_notice": "4a1e9c429ce4ed33d1e4027cd14a788e4ab3e9dab83ca81220086e9b243542b4",
+      "upstream_sha256": "4a1e9c429ce4ed33d1e4027cd14a788e4ab3e9dab83ca81220086e9b243542b4"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/nequip/utils/wandb.py",
+      "comparison": "unchanged",
+      "sha256_before_notice": "7610bafad50c354cb833bca3718c55fad85059ad501510c5dbfc47d7e9503179",
+      "upstream_sha256": "7610bafad50c354cb833bca3718c55fad85059ad501510c5dbfc47d7e9503179"
+    },
+    {
+      "path": "HamGNN_v_2_1/utils/__init__.py",
+      "comparison": "unchanged",
+      "sha256_before_notice": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+      "upstream_sha256": "7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6"
+    },
+    {
+      "path": "HamGNN_v_2_1/utils/activation.py",
+      "comparison": "unchanged",
+      "sha256_before_notice": "62b1a38e943b1097272a7c40f619e16ab703f260da5d7957df1a8b4912bd1903",
+      "upstream_sha256": "f0ce4a62b9537775f1c62ad14070164d8b8354d80f1f31bdbf4d550a20b4b631"
+    },
+    {
+      "path": "HamGNN_v_2_1/utils/basis_functions.py",
+      "comparison": "unchanged",
+      "sha256_before_notice": "4776eb923e57b4360b7b8d7ac5202fd4693fe386d7f75f85950fdeae1b8b652c",
+      "upstream_sha256": "0b938cb9a715ef06f27844ed0a04f604c952c5a0536939e7ad7cecee3fa23905"
+    },
+    {
+      "path": "HamGNN_v_2_1/utils/constants.py",
+      "comparison": "unchanged",
+      "sha256_before_notice": "efa689b6f7d45ee479be1c58bea635d52468cab30ab382920bd1c6d81d8b52fc",
+      "upstream_sha256": "e97dea1ba3e686608b9fd9baf8af86d04fab74dc20cf436957cce0262ce00b57"
+    },
+    {
+      "path": "HamGNN_v_2_1/utils/cutoff_functions.py",
+      "comparison": "unchanged",
+      "sha256_before_notice": "d6123b453fd52e70e901c8bcd016e718a5b212633eba291177131a97d9b68494",
+      "upstream_sha256": "6ede9740d580de2a4dbf942b91b0a1fd37f73d985ecd5bfbbbf0dda9f0fd6ef3"
+    },
+    {
+      "path": "HamGNN_v_2_1/utils/frequency_basis.py",
+      "comparison": "added",
+      "sha256_before_notice": "ac64ebd3d5e349f376228445d1055280918fb8d29b5d78e914c9315907623614",
+      "upstream_sha256": null
+    },
+    {
+      "path": "HamGNN_v_2_1/utils/hparam.py",
+      "comparison": "unchanged",
+      "sha256_before_notice": "819ebcde6f389b0af315eacdf2a0aa5c1d9821fa43efb13631f57482e4fbbd67",
+      "upstream_sha256": "09159f697327079b1a5233ff73a8bf0a81534e43752cc4354ae10a18fc8225d0"
+    },
+    {
+      "path": "HamGNN_v_2_1/utils/irreps_utils.py",
+      "comparison": "unchanged",
+      "sha256_before_notice": "e3769c9590e26acdde2b6c35d93d3d17d4a171786215734298e932cbfe0a19be",
+      "upstream_sha256": "53059e4b6fe8e20999fe21abc49f38773ee19e35a8700419e4cf4c32876f10b3"
+    },
+    {
+      "path": "HamGNN_v_2_1/utils/losses.py",
+      "comparison": "modified",
+      "sha256_before_notice": "ce3c23b87177c05cba2321cd9c4308866f7a0d61bd39542cb265e024eec8f4f3",
+      "upstream_sha256": "3dfc2391d0caa3e38cbc82540eb4c63dcbcb17dcb8defcdd446ccfab18c2d66a"
+    },
+    {
+      "path": "HamGNN_v_2_1/utils/macro.py",
+      "comparison": "unchanged",
+      "sha256_before_notice": "db3321d8752aac8f900dd8b0cb95f1e709c398edaaa8cad864a215f38e62ad0c",
+      "upstream_sha256": "4bc9caa19f02ded261ca522062bd0e8aafaae33898ce3b38fac59103f1cf21f1"
+    },
+    {
+      "path": "HamGNN_v_2_1/utils/math_utils.py",
+      "comparison": "unchanged",
+      "sha256_before_notice": "533cbe6b74a8203288b0ff1051c0c0d379b22bdcf77390d9cd0dc604849eb019",
+      "upstream_sha256": "8fc84c154fde2c8f03cd58d444357ea62939a106c3118c213c09686c9ad7be48"
+    },
+    {
+      "path": "HamGNN_v_2_1/utils/mlp.py",
+      "comparison": "unchanged",
+      "sha256_before_notice": "494b7894cd929803238776cf5cbb1b6bdd5c177f0584ec56dde8228447bc8e87",
+      "upstream_sha256": "a9e11acc288586bb07318a61cedef18c01401658bfee06515a6212b581ec39b7"
+    },
+    {
+      "path": "HamGNN_v_2_1/utils/regression_layers.py",
+      "comparison": "unchanged",
+      "sha256_before_notice": "ce824b57d12a72b231ba87ddb865f1557c59f2aecb0255c8ac6ae97b75efe0a0",
+      "upstream_sha256": "3e57ab6b6ad0f2ed64f537500bd1e79f4a455a79ca5c0fe5694ff352a11c0492"
+    },
+    {
+      "path": "HamGNN_v_2_1/utils/triplets.py",
+      "comparison": "unchanged",
+      "sha256_before_notice": "5a57a7a75c987b107e8cb92a73ed37d141fc248f1ec806e423d5dca481f34e8b",
+      "upstream_sha256": "d647552178faccd55f5d34f25fa0f30e574f23c76c9cce166adf66f7c0fac77f"
+    },
+    {
+      "path": "HamGNN_v_2_1/utils/visualization.py",
+      "comparison": "unchanged",
+      "sha256_before_notice": "20782d3f113e5e84a43c03141604e340b5610bee445eb2ac3692cc6e131ebb55",
+      "upstream_sha256": "c549b6edaf9d686085851153c1794679b5b1e291a50cdff3be58c5108785e76a"
+    },
+    {
+      "path": "HamGNN_v_2_1/version.py",
+      "comparison": "unchanged",
+      "sha256_before_notice": "239cb227cabd535ee5e1d5b69e0df3768b79709cf3c9a74dbefc37736e355747",
+      "upstream_sha256": "239cb227cabd535ee5e1d5b69e0df3768b79709cf3c9a74dbefc37736e355747"
+    }
+  ]
+}

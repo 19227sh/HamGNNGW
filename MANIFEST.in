@@ -1,0 +1,8 @@
+include LICENSE CITATION.cff README.md LICENSES_AND_ATTRIBUTION.md THIRD_PARTY_NOTICES.md
+recursive-include third_party *.txt *.md *.json
+recursive-include requirements *.txt
+recursive-include validation/fixtures *.npz *.json
+recursive-include scripts *.py
+recursive-include config_examples *.yaml *.json *.md *.csv *.npz
+recursive-include paper_postprocess *.py *.json *.md *.csv
+recursive-include docs *.md

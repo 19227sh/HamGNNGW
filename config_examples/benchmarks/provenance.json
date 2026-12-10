@@ -1,0 +1,17 @@
+[
+  {
+    "template": "config_examples/benchmarks/water.yaml",
+    "source_sha256": "f4fd30dc02d1ca79b4f4b93dbdd6349a43a81272faf609af23715d25db3db920",
+    "adaptation": "relative paths, separate H/SE schema, CPU default, no checkpoint restart; original model/epoch settings preserved"
+  },
+  {
+    "template": "config_examples/benchmarks/qm9_basis48.yaml",
+    "source_sha256": "53ce04323863fdf086c890081119f0801418b8aa45f0bbb9a2d3d3cfda90e1de",
+    "adaptation": "relative paths, separate H/SE schema, CPU default, no checkpoint restart; original model/epoch settings preserved"
+  },
+  {
+    "template": "config_examples/benchmarks/c60.yaml",
+    "source_sha256": "48b72a879def86d32b5b55be754a7645132ed286c0e1946651d6ae22a217c935",
+    "adaptation": "relative paths, separate H/SE schema, CPU default, no checkpoint restart; original model/epoch settings preserved"
+  }
+]

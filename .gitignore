@@ -1,0 +1,66 @@
+# Python caches and editor/build artifacts
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+/build/
+/dist/
+*.egg-info/
+
+# Native compilation artifacts
+*.o
+*.mod
+*.so
+*.a
+
+# Machine-specific training and calculation outputs
+*.log
+*.out
+*.err
+*.ckpt
+*.pt
+*.pth
+lightning_logs/
+tensorboard/
+
+# Large generated graph archives and full research datasets
+/datasets/**/graph_data*.npz
+/datasets/**/real_tot*/
+/datasets/**/imag_tot*/
+/datasets/**/real_tot*
+/datasets/**/imag_tot*
+
+# Smoke-test trainer outputs (keep validation/smoke_report.json)
+/validation/trainer/
+/validation/**/prediction_*.npy
+/validation/**/target_*.npy
+
+# Build, notebook, environment, native outputs
+.ipynb_checkpoints/
+build/
+dist/
+*.egg-info/
+*.o
+*.mod
+*.so
+*.a
+.venv/
+.env
+.env.*
+*.pem
+*.key
+# Separate research data and new output directories
+/paper_postprocess/**/data/
+/paper_postprocess/**/state_cache/
+/paper_postprocess/**/results/
+/paper_postprocess/**/final/
+/paper_postprocess/**/*.npz
+/paper_postprocess/**/*.npy
+/paper_postprocess/**/*.pdf
+/paper_postprocess/**/*.png
+/validation/release_audit.json
+/release_export/

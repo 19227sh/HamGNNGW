@@ -1,0 +1,164 @@
+[
+  {
+    "component": "mace",
+    "upstream": "ACEsuit/mace",
+    "ref": "master",
+    "source": "https://raw.githubusercontent.com/ACEsuit/mace/master/LICENSE.md",
+    "sha256": "42137790f854ae2b9d29a0a72a4da3f6fb9a21d820b3f276f23b0575af72e86e",
+    "scope": "upstream license text; exact vendored revision not yet established",
+    "included_paths": [
+      "HamGNN_v_2_1/toolbox/mace/"
+    ],
+    "license_file": "third_party/licenses/mace.txt",
+    "license_identifier": "MIT",
+    "ref_purpose": "License retrieval reference only; not an assertion of the incorporated source revision.",
+    "local_lineage": "Present in HamGNN source commit 89b4860e28b8bf7ea7ea08f677e5fc4987aeb394",
+    "changes_against_hamgnn": "No source differences in included Python files (CRLF normalized)."
+  },
+  {
+    "component": "nequip",
+    "upstream": "mir-group/nequip",
+    "ref": "v0.6.1",
+    "source": "https://raw.githubusercontent.com/mir-group/nequip/v0.6.1/LICENSE",
+    "sha256": "a2dc1aec975a32a0125b383959dffc595ba623e95572a90004edcfd833d21d7e",
+    "scope": "upstream license text; exact vendored revision not yet established",
+    "included_paths": [
+      "HamGNN_v_2_1/toolbox/nequip/"
+    ],
+    "license_file": "third_party/licenses/nequip.txt",
+    "license_identifier": "MIT",
+    "ref_purpose": "License retrieval reference only; not an assertion of the incorporated source revision.",
+    "local_lineage": "Present in HamGNN source commit 89b4860e28b8bf7ea7ea08f677e5fc4987aeb394",
+    "changes_against_hamgnn": "Modified data/_keys.py"
+  },
+  {
+    "component": "allegro",
+    "upstream": "mir-group/allegro",
+    "ref": "v0.3.0",
+    "source": "https://raw.githubusercontent.com/mir-group/allegro/v0.3.0/LICENSE",
+    "sha256": "434411f4476372721547fa0f312c30b68944f0737a3af7086d74429cd62b0fac",
+    "scope": "upstream license text; exact vendored revision not yet established",
+    "included_paths": [
+      "HamGNN_v_2_1/toolbox/allegro/"
+    ],
+    "license_file": "third_party/licenses/allegro.txt",
+    "license_identifier": "MIT",
+    "ref_purpose": "License retrieval reference only; not an assertion of the incorporated source revision.",
+    "local_lineage": "Present in HamGNN source commit 89b4860e28b8bf7ea7ea08f677e5fc4987aeb394",
+    "changes_against_hamgnn": "No source differences in included Python files (CRLF normalized)."
+  },
+  {
+    "component": "kan",
+    "upstream": "KindXiaoming/pykan",
+    "ref": "master",
+    "source": "https://raw.githubusercontent.com/KindXiaoming/pykan/master/LICENSE",
+    "sha256": "0495c35b21781aba2ab67a781a2f69b87e1a2e0ec0d880b73291e60be712c707",
+    "scope": "upstream license text; exact vendored revision not yet established",
+    "included_paths": [
+      "HamGNN_v_2_1/toolbox/kan/"
+    ],
+    "license_file": "third_party/licenses/kan.txt",
+    "license_identifier": "MIT",
+    "ref_purpose": "License retrieval reference only; not an assertion of the incorporated source revision.",
+    "local_lineage": "Present in HamGNN source commit 89b4860e28b8bf7ea7ea08f677e5fc4987aeb394",
+    "changes_against_hamgnn": "No source differences in included Python files (CRLF normalized)."
+  },
+  {
+    "component": "efficient_kan",
+    "upstream": "Blealtan/efficient-kan",
+    "ref": "master",
+    "source": "https://raw.githubusercontent.com/Blealtan/efficient-kan/master/LICENSE",
+    "sha256": "09c34a5fa51d62153d52c2870d0a4491a1d84b980000863a8b9d055adf7e45fc",
+    "scope": "upstream license text; exact vendored revision not yet established",
+    "included_paths": [
+      "HamGNN_v_2_1/toolbox/efficient_kan/"
+    ],
+    "license_file": "third_party/licenses/efficient_kan.txt",
+    "license_identifier": "MIT",
+    "ref_purpose": "License retrieval reference only; not an assertion of the incorporated source revision.",
+    "local_lineage": "Present in HamGNN source commit 89b4860e28b8bf7ea7ea08f677e5fc4987aeb394",
+    "changes_against_hamgnn": "No source differences in included Python files (CRLF normalized)."
+  },
+  {
+    "component": "fastkan",
+    "upstream": "ZiyaoLi/fast-kan",
+    "ref": "master",
+    "source": "https://raw.githubusercontent.com/ZiyaoLi/fast-kan/master/LICENSE",
+    "sha256": "08ce1889b970514210c3df087c7b1464fc19f0d4680873a6bfbcdbe26fb5bad6",
+    "scope": "upstream license text; exact vendored revision not yet established",
+    "included_paths": [
+      "HamGNN_v_2_1/toolbox/fastkan/"
+    ],
+    "license_file": "third_party/licenses/fastkan.txt",
+    "license_identifier": "Apache-2.0",
+    "ref_purpose": "License retrieval reference only; not an assertion of the incorporated source revision.",
+    "local_lineage": "Present in HamGNN source commit 89b4860e28b8bf7ea7ea08f677e5fc4987aeb394",
+    "changes_against_hamgnn": "No source differences in included Python files (CRLF normalized)."
+  },
+  {
+    "component": "torch_geometric",
+    "source": "https://raw.githubusercontent.com/pyg-team/pytorch_geometric/2.0.1/LICENSE",
+    "sha256": "40a12f3a43b9f04a2355fcecef90cacb3f91c5c9897793ba0dd9c29404053249",
+    "license_file": "third_party/licenses/torch_geometric.txt",
+    "license_identifier": "MIT",
+    "included_paths": [
+      "HamGNN_v_2_1/toolbox/nequip/utils/torch_geometric/",
+      "HamGNN_v_2_1/toolbox/mace/tools/torch_geometric/"
+    ],
+    "scope": "Nested code origin identified by retained source comments. License retrieval reference does not establish exact incorporated revision.",
+    "local_lineage": "Present in HamGNN source commit 89b4860e28b8bf7ea7ea08f677e5fc4987aeb394",
+    "retrieved_on": "2026-12-10"
+  },
+  {
+    "component": "torch_scatter",
+    "source": "https://raw.githubusercontent.com/rusty1s/pytorch_scatter/2.1.2/LICENSE",
+    "sha256": "7cbd1d9075b9cb3daa771f52d10e1a6b9c4577851f055d002449932fee4d7486",
+    "license_file": "third_party/licenses/torch_scatter.txt",
+    "license_identifier": "MIT",
+    "included_paths": [
+      "HamGNN_v_2_1/toolbox/mace/tools/scatter.py"
+    ],
+    "scope": "Nested code origin identified by retained source comments. License retrieval reference does not establish exact incorporated revision.",
+    "local_lineage": "Present in HamGNN source commit 89b4860e28b8bf7ea7ea08f677e5fc4987aeb394",
+    "retrieved_on": "2026-12-10"
+  },
+  {
+    "component": "pytorch_runstats",
+    "source": "https://raw.githubusercontent.com/mir-group/pytorch_runstats/main/LICENSE",
+    "sha256": "9a222ecf5351b8648e0f5db83265b28191544079cd8ef9807d174210f5a5f655",
+    "license_file": "third_party/licenses/pytorch_runstats.txt",
+    "license_identifier": "MIT",
+    "included_paths": [
+      "HamGNN_v_2_1/toolbox/mace/tools/scatter.py"
+    ],
+    "scope": "Nested code origin identified by retained source comments. License retrieval reference does not establish exact incorporated revision.",
+    "local_lineage": "Present in HamGNN source commit 89b4860e28b8bf7ea7ea08f677e5fc4987aeb394",
+    "retrieved_on": "2026-12-10"
+  },
+  {
+    "component": "pytorch",
+    "source": "https://raw.githubusercontent.com/pytorch/pytorch/v2.5.1/LICENSE",
+    "sha256": "47a26beb94e3f6b333a3677fc85d546f1fdfd2f0b3686c26d2fb5b10e0134165",
+    "license_file": "third_party/licenses/pytorch.txt",
+    "license_identifier": "BSD-3-Clause (PyTorch portion; full upstream license retained)",
+    "included_paths": [
+      "HamGNN_v_2_1/toolbox/nequip/nn/_graph_mixin.py"
+    ],
+    "scope": "Nested code origin identified by retained source comments. License retrieval reference does not establish exact incorporated revision.",
+    "local_lineage": "Present in HamGNN source commit 89b4860e28b8bf7ea7ea08f677e5fc4987aeb394",
+    "retrieved_on": "2026-12-10"
+  },
+  {
+    "component": "torch_optim",
+    "source": "https://raw.githubusercontent.com/torch/optim/master/COPYRIGHT.txt",
+    "sha256": "4759a2d155d7831b4a33f13932cc93a4859228061bf2d93201fbdb6d245a0777",
+    "license_file": "third_party/licenses/torch_optim.txt",
+    "license_identifier": "BSD-3-Clause",
+    "included_paths": [
+      "HamGNN_v_2_1/toolbox/kan/LBFGS.py"
+    ],
+    "scope": "Nested code origin identified by retained source comments. License retrieval reference does not establish exact incorporated revision.",
+    "local_lineage": "Present in HamGNN source commit 89b4860e28b8bf7ea7ea08f677e5fc4987aeb394",
+    "retrieved_on": "2026-12-10"
+  }
+]

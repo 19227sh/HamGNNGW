@@ -1,0 +1,70 @@
+[
+  {
+    "name": "hamgnn_license",
+    "url": "https://raw.githubusercontent.com/QuantumLab-ZY/HamGNN/89b4860e28b8bf7ea7ea08f677e5fc4987aeb394/LICENSE",
+    "status": "retrieved",
+    "sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986"
+  },
+  {
+    "name": "hamgnn_setup",
+    "url": "https://raw.githubusercontent.com/QuantumLab-ZY/HamGNN/89b4860e28b8bf7ea7ea08f677e5fc4987aeb394/setup.py",
+    "status": "retrieved",
+    "sha256": "5889aa912edc1e6598fc2f810673e693f98598eb1117b4248f0a57013f5d5aba"
+  },
+  {
+    "name": "fastkan_tree",
+    "url": "https://api.github.com/repos/ZiyaoLi/fast-kan/git/trees/master?recursive=1",
+    "status": "retrieved",
+    "sha256": "a0d80affbec3978ed926ec333b350385825872bcb4cf9f04007a602cd589bdba",
+    "tree_sha": "17b65401c252334fffb5e63c9852dd8316d29e69",
+    "notice_paths": [
+      "LICENSE"
+    ]
+  },
+  {
+    "name": "torch_geometric",
+    "url": "https://raw.githubusercontent.com/pyg-team/pytorch_geometric/2.0.1/LICENSE",
+    "status": "retrieved",
+    "sha256": "40a12f3a43b9f04a2355fcecef90cacb3f91c5c9897793ba0dd9c29404053249"
+  },
+  {
+    "name": "torch_scatter",
+    "url": "https://raw.githubusercontent.com/rusty1s/pytorch_scatter/2.1.2/LICENSE",
+    "status": "retrieved",
+    "sha256": "7cbd1d9075b9cb3daa771f52d10e1a6b9c4577851f055d002449932fee4d7486"
+  },
+  {
+    "name": "pytorch_runstats",
+    "url": "https://raw.githubusercontent.com/mir-group/pytorch_runstats/main/LICENSE",
+    "status": "retrieved",
+    "sha256": "9a222ecf5351b8648e0f5db83265b28191544079cd8ef9807d174210f5a5f655"
+  },
+  {
+    "name": "pytorch",
+    "url": "https://raw.githubusercontent.com/pytorch/pytorch/v2.5.1/LICENSE",
+    "status": "retrieved",
+    "sha256": "47a26beb94e3f6b333a3677fc85d546f1fdfd2f0b3686c26d2fb5b10e0134165"
+  },
+  {
+    "name": "torch_optim",
+    "url": "https://raw.githubusercontent.com/torch/optim/master/LICENSE",
+    "status": "unavailable",
+    "error": "HTTP Error 404: Not Found"
+  },
+  {
+    "name": "torch_optim_tree",
+    "url": "https://api.github.com/repos/torch/optim/git/trees/master?recursive=1",
+    "status": "retrieved",
+    "sha256": "e0274ae78d9c9ccf9de94bdc18e3bc8e1401ea70158045445bcf74501e1e11cf",
+    "tree_sha": "a5ceed7c21a56d32a36706823e8436741b230d1c",
+    "notice_paths": [
+      "COPYRIGHT.txt"
+    ]
+  },
+  {
+    "name": "torch_optim_copyright",
+    "url": "https://raw.githubusercontent.com/torch/optim/master/COPYRIGHT.txt",
+    "status": "retrieved",
+    "sha256": "4759a2d155d7831b4a33f13932cc93a4859228061bf2d93201fbdb6d245a0777"
+  }
+]

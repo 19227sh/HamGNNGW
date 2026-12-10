@@ -1,0 +1,32 @@
+{
+  "run_utc": "2026-12-09T03:55:07.520145+00:00",
+  "status": "PASS",
+  "source_root": "/data/home/df_iopcas_shenwd/HamGNN/tot_code",
+  "graph_data": "/data/home/df_iopcas_shenwd/HamGNN/tot_code/validation/fixtures/water_joint_smoke.npz",
+  "python": "/data/home/df_iopcas_shenwd/miniconda3/envs/hamgnn_basis/bin/python",
+  "device": "cpu",
+  "threads": 1,
+  "hamiltonian": {
+    "graphs": 2,
+    "optimizer_steps": 2,
+    "losses": [
+      0.1537702977657318,
+      0.15375621616840363
+    ],
+    "frequency_change_max": 0.0,
+    "seconds": 12.100826093927026,
+    "parameters": 21516
+  },
+  "self_energy_joint": {
+    "graphs": 2,
+    "optimizer_steps": 2,
+    "losses": [
+      3.6269407272338867,
+      3.6205644607543945
+    ],
+    "frequency_change_max": 95.91416931152344,
+    "seconds": 8.429939764551818,
+    "parameters": 23184
+  },
+  "trainer": "one train, validation and test batch; checkpoint and predictions saved"
+}

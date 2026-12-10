@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: Please cite the archived software version when a DOI is available and cite
+  the associated research article.
+title: HamGNN H and self-energy research code
+version: 2.1.0
+type: software
+repository-code: https://github.com/19227sh/HamGNNGW
+license: GPL-3.0-only
+authors:
+- family-names: Shen
+  given-names: Wudong
+- family-names: Zhong
+  given-names: Yang
+preferred-citation:
+  type: article
+  title: Learning the self-energy through equivariant neural networks
+  authors:
+  - family-names: Shen
+    given-names: Wudong
+  - family-names: Zhong
+    given-names: Yang
+  - family-names: Zhang
+    given-names: Min-Ye
+  - family-names: Dong
+    given-names: Xinyang
+  - family-names: Weng
+    given-names: Hongming
+  - family-names: Xiang
+    given-names: Hongjun
+  - family-names: Ren
+    given-names: Xinguo

@@ -1,0 +1,20 @@
+{
+  "chemical_potential_eV": -5.277387549435621,
+  "state_indices_one_based": [
+    61,
+    487
+  ],
+  "pole_support_eV": [
+    -365,
+    300
+  ],
+  "pole_step_eV": 0.1,
+  "normalized_alpha": 0.01,
+  "gamma_eV": 0.5,
+  "eta_eV": 0.2,
+  "scope": "Replot the saved paper curves/tables; does not regenerate them from model checkpoints.",
+  "source_hashes": {
+    "structure091_spectra_absolute_minus30_50.csv": "b6a68da5547f604273a93a06870cd3141de201ba50bf73b7a4201debac44e01b",
+    "qp_errors_per_structure.csv": "30bad0fb0bc40609492424557896bd29698e64b2764348d80dec7083172ff4b9"
+  }
+}

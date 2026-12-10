@@ -1,0 +1,34 @@
+# Select the supervised object. Hamiltonian graphs omit frequency conditioning;
+# self-energy graphs carry SEon/SEoff and one imaginary frequency in data.w.
+setup:
+  training_target: self_energy # hamiltonian | self_energy
+
+representation_nets:
+  HamGNN_pre:
+    use_omega_embedding: false
+
+output_nets:
+  HamGNN_out:
+    freq_basis_enabled: true
+    freq_basis_joint_real_imag: true
+    freq_basis_include_static: false
+    add_H0: false
+    zero_point_shift: false
+
+losses_metrics:
+  losses:
+  - metric: mae
+    prediction: self_energy_real
+    target: self_energy_real
+    loss_weight: 27.211
+  - metric: mae
+    prediction: self_energy_imag
+    target: self_energy_imag
+    loss_weight: 27.211
+  metrics:
+  - metric: mae
+    prediction: self_energy_real
+    target: self_energy_real
+  - metric: mae
+    prediction: self_energy_imag
+    target: self_energy_imag

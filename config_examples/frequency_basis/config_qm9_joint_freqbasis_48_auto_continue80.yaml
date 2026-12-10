@@ -1,0 +1,129 @@
+# Updated H/SE schema; relative paths require separately supplied research data.
+dataset_params:
+  batch_size: 16
+  graph_data_path: data/qm9/graph_data_joint.npz
+  group_by_structure: true
+  num_workers: 0
+  shuffle_structure_batches: true
+  split_file: data/qm9/split_by_structure_80_10_10_seed42.npz
+  structure_batch_size: 16
+  test_ratio: 0.1
+  train_ratio: 0.8
+  val_ratio: 0.1
+losses_metrics:
+  losses:
+  - loss_weight: 27.211
+    metric: mae
+    prediction: self_energy_real
+    target: self_energy_real
+  - loss_weight: 27.211
+    metric: mae
+    prediction: self_energy_imag
+    target: self_energy_imag
+  metrics:
+  - metric: mae
+    prediction: self_energy_real
+    target: self_energy_real
+  - metric: mae
+    prediction: self_energy_imag
+    target: self_energy_imag
+optim_params:
+  gradient_clip_val: 0.0
+  lr: 0.01
+  lr_decay: 0.5
+  lr_patience: 5
+  max_epochs: 100
+  min_epochs: 100
+  stop_patience: 100
+output_nets:
+  output_module: HamGNN_out
+  HamGNN_out:
+    add_H0: false
+    band_num_control: 8
+    calculate_band_energy: false
+    collinear_spin: false
+    freq_basis_enabled: true
+    freq_basis_joint_real_imag: true
+    freq_basis_range_mode: auto
+    freq_basis_range_method: half_log_step
+    freq_basis_frequency_points:
+    - 0.0026638835897587806
+    - 0.014251179889982599
+    - 0.03601161833061885
+    - 0.06966929970120349
+    - 0.11809424760372969
+    - 0.18586316380173723
+    - 0.280272494869389
+    - 0.41323157590982645
+    - 0.6049876499625331
+    - 0.8919890627030798
+    - 1.345075564659377
+    - 2.116953239237238
+    - 3.5883811244292074
+    - 6.942203977193597
+    - 17.542407150142658
+    - 93.84794476797613
+    freq_basis_eps_max: 50.0
+    freq_basis_eps_min: 0.01
+    freq_basis_num: 48
+    freq_basis_output_derivative: false
+    freq_basis_include_static: false
+    freq_basis_spacing: log
+    freq_basis_type: spectral_real_kernel
+    ham_only: true
+    ham_type: openmx
+    hamiltonian_stats_path_imag: data/qm9/hamiltonian_e3_stats_qm9_tot16_imag.pt
+    hamiltonian_stats_path: data/qm9/hamiltonian_e3_stats_qm9_tot16_real.pt
+    k_path: null
+    minMagneticMoment: 0.5
+    nao_max: 14
+    nonlinearity_type: gate
+    normalize_hamiltonian: true
+    num_k: 1
+    soc_switch: false
+    spin_constrained: false
+    symmetrize: false
+    zero_point_shift: false
+profiler_params:
+  progress_bar_refresh_rat: 1
+  train_dir: runs/config_qm9_joint_freqbasis_48_auto_continue80
+representation_nets:
+  HamGNN_pre:
+    build_internal_graph: false
+    correlation: 2
+    cutoff: 26.0
+    cutoff_func: cos
+    edge_sh_normalization: component
+    edge_sh_normalize: true
+    irreps_edge_sh: 0e + 1o + 2e + 3o + 4e + 5o
+    irreps_node_features: 64x0e+64x0o+32x1o+16x1e+12x2o+25x2e+18x3o+9x3e+4x4o+9x4e+4x5o+4x5e+2x6e
+    num_frequency_branches: 16
+    num_hidden_features: 16
+    num_layers: 3
+    num_radial: 64
+    num_types: 96
+    radial_MLP:
+    - 64
+    - 64
+    radius_scale: 1.01
+    rbf_func: bessel
+    set_features: true
+    split_last_e3_layer: true
+    use_corr_prod: false
+    use_kan: false
+    use_omega_embedding: false
+setup:
+  GNN_Net: HamGNNpre
+  accelerator: null
+  checkpoint_path: data/qm9/checkpoints/epoch19_baseline_best.ckpt
+  frequency_head_hidden_dim: 64
+  frequency_head_use_residual: true
+  ignore_warnings: true
+  load_from_checkpoint: false
+  num_frequency_heads: 0
+  num_gpus: 1
+  precision: 32
+  property: hamiltonian
+  resume: true
+  stage: fit
+  training_target: self_energy

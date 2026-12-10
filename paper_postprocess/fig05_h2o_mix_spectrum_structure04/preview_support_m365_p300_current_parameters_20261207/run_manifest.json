@@ -1,0 +1,14 @@
+{
+  "protected_file_hashes": {
+    "C:\\Users\\19227\\Desktop\\abacus_H0_overleaf_main_clean\\main_clean.tex": "65fe1f2065d7af949c769faafc0f7a2af43e184bb77164e3804d8d8392d476d9",
+    "C:\\Users\\19227\\Desktop\\abacus_H0_overleaf_main_clean\\figure_sources_new\\article_new_figures\\fig03_h2o_spectra.pdf": "f892f3b8b48cc0e0c201eacef716f66f00fe6dad4de82070c5da221acb4690a7",
+    "C:\\Users\\19227\\Desktop\\abacus_H0_overleaf_main_clean\\figure_sources_new\\article_new_figures\\fig03_h2o_spectra.png": "d17d86d7bd6f1a7b4d6960f72bdaf2492580f7931defa741968fec0442249ae5",
+    "C:\\Users\\19227\\Desktop\\abacus_H0_overleaf_main_clean\\figure_sources_new\\article_new_figures\\fig05_h2o_dimer_n3_n4_structure4_relmu_nogap_ticks.pdf": "9ec1a7e34011677ebd340e78f0157a9c030e718b92dcbf5ab847bda480a3895d",
+    "C:\\Users\\19227\\Desktop\\abacus_H0_overleaf_main_clean\\figure_sources_new\\article_new_figures\\fig05_h2o_dimer_n3_n4_structure4_relmu_nogap_ticks.png": "bdd9c7865e38c8eebc040406575bdd9acaf37be4a510a2c343c64125f4d9a40b"
+  },
+  "new_fig3_directory": "C:\\Users\\19227\\Desktop\\abacus_H0_overleaf_main_clean\\figure_sources_new\\fig03_h2o_spectra\\preview_support_m365_p300_current_parameters_20261207",
+  "new_fig5_directory": "C:\\Users\\19227\\Desktop\\abacus_H0_overleaf_main_clean\\figure_sources_new\\fig05_h2o_mix_spectrum_structure04\\preview_support_m365_p300_current_parameters_20261207",
+  "only_requested_physical_change": "Pole support [-500,800] -> [-365,300] eV, preserving spacing 0.1 eV",
+  "figure3_regularizer": "10 * ||D2_unscaled R||^2, as in currently published figure",
+  "figure5_regularizer": "0.01 * ||D2_unscaled R / (0.1 eV)^2||^2, as in currently published figure"
+}

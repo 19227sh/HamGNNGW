@@ -1,0 +1,2078 @@
+{
+  "status": "PASS",
+  "file_count": 414,
+  "total_bytes": 6271934,
+  "problems": [],
+  "files": [
+    {
+      "path": ".gitattributes",
+      "bytes": 52,
+      "sha256": "f3390e18e84c4ccf1ffc8d582fc4728f826e37762198f8df1740bf79b18322d6"
+    },
+    {
+      "path": ".gitignore",
+      "bytes": 1218,
+      "sha256": "27539612a4ee8a9118283960d4e1b39e8f9cc3bcb755bf2b40bfeb1f6aa52375"
+    },
+    {
+      "path": ".readthedocs.yaml",
+      "bytes": 175,
+      "sha256": "9e5c538cfe299cfc1a3690301c389b53d6f173f2c0b307fa28ebd6235c31156a"
+    },
+    {
+      "path": "CITATION.cff",
+      "bytes": 833,
+      "sha256": "4f387e18da1ff61b3ac2c2acb83a29e645bd68502f76eee334e759e7093c8754"
+    },
+    {
+      "path": "HamGNN.yaml",
+      "bytes": 1770,
+      "sha256": "690434769a868d74184fa773b3e893563d43bd72684d03f20a202ce7c3a4d8c7"
+    },
+    {
+      "path": "HamGNN_v_2_1/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "HamGNN_v_2_1/config/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "HamGNN_v_2_1/config/config_parsing.py",
+      "bytes": 13819,
+      "sha256": "febe24e07fb79269e23c699220d3bf68f89f0320302f80bce0c2d437bf1838a2"
+    },
+    {
+      "path": "HamGNN_v_2_1/data/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "HamGNN_v_2_1/data/graph_data.py",
+      "bytes": 28113,
+      "sha256": "255650f02d51ff2397f12f6f181255b3fa4c8e7f87404df54ce48542d1078f09"
+    },
+    {
+      "path": "HamGNN_v_2_1/data/joint_data.py",
+      "bytes": 4580,
+      "sha256": "dedf7751895b0fbef3f16d691450e2eb2495eb1a38afb0e4270c6c68855157ec"
+    },
+    {
+      "path": "HamGNN_v_2_1/main.py",
+      "bytes": 20446,
+      "sha256": "1e914fbfe60ff71af09a203970a90231068533cdc5d78425d94990f6b262df94"
+    },
+    {
+      "path": "HamGNN_v_2_1/models/Model.py",
+      "bytes": 35231,
+      "sha256": "1d4d1cf0e9e599acf0677881ad548dc782a86a144cb2469b29e8f53868d40d1f"
+    },
+    {
+      "path": "HamGNN_v_2_1/models/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "HamGNN_v_2_1/models/base_model.py",
+      "bytes": 10693,
+      "sha256": "7b9e64ef77046f3fca0d76040b7c7e9bf0c5e893d4ae723da41440f0e0bb7726"
+    },
+    {
+      "path": "HamGNN_v_2_1/models/hamgnn_conv.py",
+      "bytes": 11071,
+      "sha256": "39f9968b3552aca8a40309dce897fec172c9ac4c6d45f69ebe4582001436b948"
+    },
+    {
+      "path": "HamGNN_v_2_1/models/hamgnn_output.py",
+      "bytes": 243709,
+      "sha256": "e6a62034dd688bcf2a3e36635c3388171b9ac6fcdd62b95b0320f266551d0952"
+    },
+    {
+      "path": "HamGNN_v_2_1/models/hamgnn_transformer.py",
+      "bytes": 8569,
+      "sha256": "2cfee9a563228b1d72bba6940ad47a54c1906c6a222c837789d35c35af36d68a"
+    },
+    {
+      "path": "HamGNN_v_2_1/models/joint_frequency_output.py",
+      "bytes": 5197,
+      "sha256": "efef2274d5b68b140c66403d9b0ed46d80440cf036af4071740e217685959166"
+    },
+    {
+      "path": "HamGNN_v_2_1/nn/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "HamGNN_v_2_1/nn/attention.py",
+      "bytes": 14028,
+      "sha256": "f364393a51db609e6002858053ae1a4803a12d5e369d4da703fd1190c59b3c0f"
+    },
+    {
+      "path": "HamGNN_v_2_1/nn/attention_utils.py",
+      "bytes": 4627,
+      "sha256": "8fd80da4f6a16765d3b0eda8c6a31a9ef7e39f631db9a955818c4849e88d12b7"
+    },
+    {
+      "path": "HamGNN_v_2_1/nn/convolution.py",
+      "bytes": 5354,
+      "sha256": "a01d4c07013b0666cab73d0cf0b797a50e5f0293acdc4bb0a2955ff34a7195c6"
+    },
+    {
+      "path": "HamGNN_v_2_1/nn/electron_configurations.py",
+      "bytes": 9122,
+      "sha256": "1e44346a71aeea521575d8677d99328798b434c4c74bb86481c833de16cb330d"
+    },
+    {
+      "path": "HamGNN_v_2_1/nn/embeddings.py",
+      "bytes": 16176,
+      "sha256": "f842142fbb2ceb2b5359e290c745b69881eeaa635ad594884786c618193f0edb"
+    },
+    {
+      "path": "HamGNN_v_2_1/nn/interaction_blocks.py",
+      "bytes": 12074,
+      "sha256": "668666a59d1f7fa5956e97f4d02a40fc5b7ff5d99b9d5e62e526265d87b5234d"
+    },
+    {
+      "path": "HamGNN_v_2_1/nn/message_passing.py",
+      "bytes": 15244,
+      "sha256": "ddfb1245d4cb845fcba3dd63fd27c7ab10a5e514d67598a35f264572aaf33af7"
+    },
+    {
+      "path": "HamGNN_v_2_1/nn/rescale.py",
+      "bytes": 14630,
+      "sha256": "e072f0ad1bd8b180016eac634f1a620bb556f2b46757e41c2fc457cf3e82be9d"
+    },
+    {
+      "path": "HamGNN_v_2_1/nn/tensor_decomposition.py",
+      "bytes": 37184,
+      "sha256": "5a4ac49eb012004cdc46ea271d54b6d2b0a0673fb75d2beb55fce032f23f5465"
+    },
+    {
+      "path": "HamGNN_v_2_1/nn/tensor_products.py",
+      "bytes": 14065,
+      "sha256": "0af389d0c37b1d4ed3a8afc60442ce5596be268268ad87b60a1ab76995fe43e7"
+    },
+    {
+      "path": "HamGNN_v_2_1/physics/Clebsch_Gordan_coefficients.py",
+      "bytes": 1381,
+      "sha256": "d5ca318dd4b158dc08ed6fffcc5523e60ea117b0aea5abe5ddf4cf7a6a8221a3"
+    },
+    {
+      "path": "HamGNN_v_2_1/physics/__init__.py",
+      "bytes": 1,
+      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+    },
+    {
+      "path": "HamGNN_v_2_1/physics/kpoints.py",
+      "bytes": 8761,
+      "sha256": "54fdced89d3b6040998db1a7d414d4555be250ad43e0e52e4d0d4367ce848310"
+    },
+    {
+      "path": "HamGNN_v_2_1/physics/matrix_operations.py",
+      "bytes": 15125,
+      "sha256": "89a86d6c0c9744d29e4e55db681561b5eb6d6db49c90d33072bc3ce06d8f4333"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/allegro/__init__.py",
+      "bytes": 86,
+      "sha256": "e15c9cf735708370e1ad6d070bd09bf19d680eba3566ee5dc8808677a514a3ed"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/allegro/_keys.py",
+      "bytes": 358,
+      "sha256": "aa8315ec75e54a6609fc15e9349a1bde22ea8a14461b03fc799a1288027e76b2"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/allegro/_version.py",
+      "bytes": 154,
+      "sha256": "6dfa16ff9aa288e2a078befa7f537ba2816405d2e6de63b963cea760576db96e"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/allegro/model/__init__.py",
+      "bytes": 51,
+      "sha256": "b1fea4bc9945a5dc6837db0c20cefbcddde9699d06c30fc0a2ef9b08f29c49a1"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/allegro/model/_allegro.py",
+      "bytes": 3144,
+      "sha256": "ace2ea7bde5f9938fc48ec854428ee5ff43be3d9c93f97537e455ee3b101d308"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/allegro/nn/__init__.py",
+      "bytes": 319,
+      "sha256": "eb76cd3b7c81f1b08263121cd418091febded014413d651c928b54414f9baf2d"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/allegro/nn/_allegro.py",
+      "bytes": 26181,
+      "sha256": "20cfacd1e5bb81fea34cda7090eba0af5521fb1c7bd74092ef1afd4c0c5d91fa"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/allegro/nn/_edgewise.py",
+      "bytes": 3797,
+      "sha256": "856fc2cb2c3d53c9ad217d224920cbc07491e9d9f724621f4db3f4015b4fe666"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/allegro/nn/_fc.py",
+      "bytes": 5838,
+      "sha256": "f08141dd459b3845cdc61a2c21a8183331e5f133af96d29f834a8bff370ee30d"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/allegro/nn/_norm_basis.py",
+      "bytes": 1895,
+      "sha256": "e618a4b09a9e846cea2c91eac6f6bedbccb4589aae7178b7c867ec40a17d80ed"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/allegro/nn/_strided/__init__.py",
+      "bytes": 160,
+      "sha256": "4a87506dddf7d1c06fb5af29698517df6d0cd393580908eb0da4ecebd1f87918"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/allegro/nn/_strided/_channels.py",
+      "bytes": 1710,
+      "sha256": "8a9efaaabf11610ad50a2bad4b2f3a42494ac685d9381d35d01c51c5db887bf1"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/allegro/nn/_strided/_contract.py",
+      "bytes": 15390,
+      "sha256": "ba58fea704eb62d432e6a65b8a353027372e288007908fa60cebe9ddc7f37e75"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/allegro/nn/_strided/_layout.py",
+      "bytes": 2758,
+      "sha256": "bb3e46bf04aaa64c4bc7b330764ce77b3bdb8b521e168d5aa0267a882d9fe954"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/allegro/nn/_strided/_linear.py",
+      "bytes": 8288,
+      "sha256": "92c57c2c9c7f2703fa0e6a5456b83b93c0b2648f6689b422d221cee92574de20"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/allegro/nn/_strided/_spmm.py",
+      "bytes": 5357,
+      "sha256": "92d3440c9f5db6f7d1ca3d55592ad3a7d4bff51186a26b57cb1d4b55fbe59fa7"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/allegro/nn/cutoffs.py",
+      "bytes": 1247,
+      "sha256": "61921a62d6c1e311e8e7f8eefcdcb8807329af874d37f016a7bf9ec5293bc3e3"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/efficient_kan/__init__.py",
+      "bytes": 64,
+      "sha256": "e81e3412890b8f96accb33fac42babf4a39b97c4ed2bc5f074f4377658d87835"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/efficient_kan/kan.py",
+      "bytes": 10213,
+      "sha256": "c2b984359fe483640fcc2313570bbbd2128eede99bdbf0fa586ec8e0e1a1ecb7"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/fastkan/__init__.py",
+      "bytes": 666,
+      "sha256": "5da40281a7ef80cea10863eac487305bf71214a9ab50c4058adfc5b1a47469c3"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/fastkan/fastkan.py",
+      "bytes": 7133,
+      "sha256": "3f2080b7baea947ea123be5d009fc4ce4267729e32a5d63ea2eed887ec3f3405"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/kan/KANLayer.py",
+      "bytes": 12785,
+      "sha256": "56a0af5e84dbc8c0ba3c47ece82dc81b186eee204897ec7ea38fe101347bdae8"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/kan/LBFGS.py",
+      "bytes": 17643,
+      "sha256": "536e273fa037aed68050628744021f3baaf167fdeba94ba7904257b259576bae"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/kan/MLP.py",
+      "bytes": 12804,
+      "sha256": "af22f34ae06bb069521d12f09d0642363f91bbd0705c96281cd900c17d7837ae"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/kan/MultKAN.py",
+      "bytes": 109803,
+      "sha256": "137237106b711974055893a80b70e18d707b5730796c805985a1f0f00ae09616"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/kan/Symbolic_KANLayer.py",
+      "bytes": 9897,
+      "sha256": "5a12730b920c2295c8fcaeda61a98ead64caeee724c5576c33d378a0b64c3b72"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/kan/__init__.py",
+      "bytes": 85,
+      "sha256": "94f8cc7d2bf7270e9f452704310903719d5080ddb4423a969ac2cc3caf5d3115"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/kan/assets/img/mult_symbol.png",
+      "bytes": 6392,
+      "sha256": "d9fe3150a77079fb7ea946c78c523987dfac9a712d734156abc84d61984f0176"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/kan/assets/img/sum_symbol.png",
+      "bytes": 6210,
+      "sha256": "f78424314ce6123942abfc9fd789cc11099eb6d6aaf3a1669467dd976d9be171"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/kan/compiler.py",
+      "bytes": 18616,
+      "sha256": "83863df7f79e53615689a366a7bb3afae01359907180d1d185d8dc7c9f6ec6c6"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/kan/experiment.py",
+      "bytes": 1706,
+      "sha256": "a88692e8afb8a0e9f88ba357ee3c38757d4e0feee02f7a5166aa7c96a08d10fc"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/kan/experiments/experiment1.ipynb",
+      "bytes": 238994,
+      "sha256": "c5eafd3b3edf4bc199b30d80713e5f1f9afbec3dc69485be0b46f38a8781bf31"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/kan/feynman.py",
+      "bytes": 33687,
+      "sha256": "122b1febd2b8f6ce02e9494f122e4b9cd2bfa794d42502c12b1329fac5b46bdc"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/kan/hypothesis.py",
+      "bytes": 23122,
+      "sha256": "e202e44d20b6be32634105181047fe065e1dcef00f942b1a6e6062d41a348dbf"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/kan/spline.py",
+      "bytes": 4144,
+      "sha256": "79501f82d3790821f27d293af951be83bb38f4969660eb300b15a873c0261c2b"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/kan/utils.py",
+      "bytes": 21838,
+      "sha256": "37adfac3f1d6d87fedf8b3a689c8c7cc3e199d782fd72b87f85787ac8d8a22c9"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/mace/__init__.py",
+      "bytes": 37,
+      "sha256": "7b74b411c0c6265588a7685d752163bedeb7de37de6785bb57201e2e97d35953"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/mace/__version__.py",
+      "bytes": 22,
+      "sha256": "f0a7026135c7f7d0b6fa008bb8f20b26fb53f587ed45626c6abb48c7a4d0d996"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/mace/calculators/__init__.py",
+      "bytes": 237,
+      "sha256": "b8b0e86047e81228a0a4248973b607e6aa595925c728779f8e89b0f9267a1d0e"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/mace/calculators/foundations_models.py",
+      "bytes": 9751,
+      "sha256": "a72f3eb3f2dcad7f9de26a41a6f0c52f656f5e7fe5e73a39177cec1d176a1ac5"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/mace/calculators/lammps_mace.py",
+      "bytes": 3461,
+      "sha256": "55939c63fee237ac21da86ad3cc47d4f3f41e9d8f61f63b2dcd78a52fd21223a"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/mace/calculators/mace.py",
+      "bytes": 13588,
+      "sha256": "4ae040fa8eae7d717650c6477b114d199db48c29f08e92e139fc4036caf5683b"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/mace/cli/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/mace/cli/active_learning_md.py",
+      "bytes": 5841,
+      "sha256": "a8221f93fb268c8097321bea01c3bdf148e9042bd3241a20fabff69e86dbd689"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/mace/cli/create_lammps_model.py",
+      "bytes": 640,
+      "sha256": "f3e53c5f23a4bec8956595a4869e98528894be83ee74a4a2c5a66542ed05cc79"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/mace/cli/eval_configs.py",
+      "bytes": 4742,
+      "sha256": "c3441f9edfe8570140c67da62c68a09172bd7a007b9df0ccdea72c95202d3778"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/mace/cli/plot_train.py",
+      "bytes": 4608,
+      "sha256": "3751a591e29de0375098bbf1143385c314b45cd7498b36f94f2ffe33824e8888"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/mace/cli/run_train.py",
+      "bytes": 20777,
+      "sha256": "474b7a9e4aad1aa57a6b18cb679907d303b58cc555bd1f4f8506642aae6e8a61"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/mace/data/__init__.py",
+      "bytes": 549,
+      "sha256": "43d9677d67a8dce5ee8422eb9b13ba5cdfb566a6a9d535266191c74297671345"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/mace/data/atomic_data.py",
+      "bytes": 7794,
+      "sha256": "573fd13085a0c437be66a1ed78c9599121acbaa93b7aa518d71845cdc7014c40"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/mace/data/neighborhood.py",
+      "bytes": 2310,
+      "sha256": "315e28411f0d38e692481b937c0b619949bf7cc4501b3ec0adf0faa0ed6aade1"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/mace/data/utils.py",
+      "bytes": 8813,
+      "sha256": "a8494cd3cb60384b3e79da6d7450b5231daaa99336ed424eb110945342b1e7af"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/mace/modules/__init__.py",
+      "bytes": 3120,
+      "sha256": "1b8a3c8dbb47121ad8242317d4ea81823ecef5e7ae7d69cc40dbf14bed43bdd0"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/mace/modules/blocks.py",
+      "bytes": 24953,
+      "sha256": "c4f9531d1f0629e16d8bc4723bf8219e318967cd8b334012a9b48dbf6c408810"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/mace/modules/irreps_tools.py",
+      "bytes": 2960,
+      "sha256": "ae2153607deb36928e3c498224c278b2baa13c0abdc782a342529cad8b27bf91"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/mace/modules/loss.py",
+      "bytes": 9836,
+      "sha256": "7895d2b678cad434114f778e72b057d11ddaa44f1429a3d6f8f4478b564ef4c7"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/mace/modules/models.py",
+      "bytes": 37388,
+      "sha256": "63318a89ae3228f41874d5250b267494181bb8d7d4ebd36acf6f2da08146ca7d"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/mace/modules/radial.py",
+      "bytes": 3703,
+      "sha256": "f1e3d13b6b46d8b822207a5dc25eada5e309abb671e2846b7a582e62aab61805"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/mace/modules/symmetric_contraction.py",
+      "bytes": 9138,
+      "sha256": "69c55758f905c01b97188ef6d982b2ef8638906838e760cf2dc63a4736050411"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/mace/modules/utils.py",
+      "bytes": 9021,
+      "sha256": "6e9165eec693c872da29e2a345f3d75ba6bc194e83c72c3b0ab47a779b9b3344"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/mace/tools/__init__.py",
+      "bytes": 1458,
+      "sha256": "3d12087058d059e3b5893ec0a0e8fd2602823eea838caa6b3f9a156c269ded9b"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/mace/tools/arg_parser.py",
+      "bytes": 14420,
+      "sha256": "fade5d5cbbbb9d3cf231bddb5f5d77762da7620b3d4d9f741c854f181f83a433"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/mace/tools/cg.py",
+      "bytes": 4262,
+      "sha256": "3b66509d7bd34050208973df9ad41ad9c37d0a25b08dd2352c8c344700326077"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/mace/tools/checkpoint.py",
+      "bytes": 7393,
+      "sha256": "288dca326afa08b4db958c6bd182e2ed93f0897d9b24de7b81469a99eb97cc62"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/mace/tools/scatter.py",
+      "bytes": 3314,
+      "sha256": "c9613ed28d1939ab75ce867b053abaacb6371ab7cf1787f68a2ca2eb2bdc7db6"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/mace/tools/scripts_utils.py",
+      "bytes": 10564,
+      "sha256": "bc01e2b933bd6798ecde1afdffc28f36f468bc0a654ea19308544a967e22e0c6"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/mace/tools/torch_geometric/README.md",
+      "bytes": 909,
+      "sha256": "af071345658ed0586153d5e5cbb33e75108a2afdf45b7cf9078ded6d16ba6616"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/mace/tools/torch_geometric/__init__.py",
+      "bytes": 166,
+      "sha256": "5cf343de32ffd4368a9ca1b71b9ce59efbc15d21a1ff41a0d52730a03693dab4"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/mace/tools/torch_geometric/batch.py",
+      "bytes": 9903,
+      "sha256": "9b46e1f48b9d6d89d6c60a4f2a30625ab628f7f370038a300d83f5708a9c5b8f"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/mace/tools/torch_geometric/data.py",
+      "bytes": 16569,
+      "sha256": "3aa772752b59fdcde668a50a5a563d8424aad358e6f15b9fbfff6055fe7c6d21"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/mace/tools/torch_geometric/dataloader.py",
+      "bytes": 3102,
+      "sha256": "5729d20b7d9101bba6e6fb9b5d7d2be27612a2473d09abb2ae79290e866b8129"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/mace/tools/torch_geometric/dataset.py",
+      "bytes": 9957,
+      "sha256": "5a07e987b3237269eae4c9b591a3ba9aeaed9b2cc7c5e828e1ddf9ec0518dd05"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/mace/tools/torch_geometric/utils.py",
+      "bytes": 1313,
+      "sha256": "7b2c3f529777faf1346bccfbedd8b8decbca9f0c8561772c6be0630a9e6fa726"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/mace/tools/torch_tools.py",
+      "bytes": 3927,
+      "sha256": "3af74721116479976c0f1e982dad6c023f548f59bda2b41534fc277203570659"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/mace/tools/train.py",
+      "bytes": 15282,
+      "sha256": "12de41643ca9020c86bb68d9b095762f3edb434ee9bad22179698b0e3c3838f7"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/mace/tools/utils.py",
+      "bytes": 4327,
+      "sha256": "fc326a85036b1c99e2f2d342dd1e6ce0bc1ef5ed3f719cfe7ba1ca42b5c16445"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/nequip/__init__.py",
+      "bytes": 48,
+      "sha256": "dba59d83d477fc3c1d7bb46ec81b2b5ef40b46e58b02f79e9cbbd8c96688a2ae"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/nequip/_version.py",
+      "bytes": 153,
+      "sha256": "eb7264f3db7a0153f5c4c2d7c9abaf4e78ab032410b731daf7c3dcdbb6d50f9d"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/nequip/ase/__init__.py",
+      "bytes": 125,
+      "sha256": "812b39c130cdf501248e41154b06deb64909a66774ea6d8ec4ed7bf8d6edc0bc"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/nequip/ase/nequip_calculator.py",
+      "bytes": 4927,
+      "sha256": "a5bc53dbf78819b29ed650651b624a4ea516077e8243ba8528a0408d6968a03e"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/nequip/ase/nosehoover.py",
+      "bytes": 3130,
+      "sha256": "62f74fb2759e1b3b209dcf765cc1b396391e741d15923044ab2944439a219945"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/nequip/data/AtomicData.py",
+      "bytes": 30910,
+      "sha256": "4b6aab249961bdfe570049a810c6e5e93f90e75a599fc8ed67dc4c7c63cf24ca"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/nequip/data/AtomicDataDict.py",
+      "bytes": 4266,
+      "sha256": "a323203295ee8300cba461d5380795d8c66d552df346c1aa9c4c7d97c1e51fc2"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/nequip/data/__init__.py",
+      "bytes": 591,
+      "sha256": "4cc90fc04435d7ef9ce7dbe181fc3445914bd97f60c681c066a5baa7695503aa"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/nequip/data/_build.py",
+      "bytes": 2832,
+      "sha256": "ce98df3d163d929b3cedd1f376c41d58cf8f9050d126d0a52bedf46cd4974444"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/nequip/data/_keys.py",
+      "bytes": 2804,
+      "sha256": "67a61a47d04c07581d6cf4cadae6918e878948a28da247572605252a6e2716e1"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/nequip/data/_util.py",
+      "bytes": 132,
+      "sha256": "8e65a17f9d21909303ed57073b4c633294ae72d6db769814700e3f37d7468deb"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/nequip/data/dataloader.py",
+      "bytes": 2691,
+      "sha256": "870b5f22959131443846762073d75721b580541e8fa1b4407546c59f3f3ea00e"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/nequip/data/dataset.py",
+      "bytes": 34023,
+      "sha256": "946cbf126bd7baa2924583362083633a1d5b283f630aa09f59eb7bff3fac2f78"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/nequip/data/transforms.py",
+      "bytes": 6656,
+      "sha256": "d0d0860db1f7835c3159711ba9cc611bf6ecf9cbf11153ac9e1773e09d34a34d"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/nequip/model/__init__.py",
+      "bytes": 596,
+      "sha256": "23e039725a697ac72dda7135c4c71685a8752f774678fe171a0f64dd80956066"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/nequip/model/_build.py",
+      "bytes": 3485,
+      "sha256": "09e81babb1c925cbb99a91e7062b7469c836f6b0addf4999073a9cd7459c87a1"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/nequip/model/_eng.py",
+      "bytes": 4505,
+      "sha256": "534b1b6c2f6198d1eab33ce4cdf0a8c7dbb632981fdf67208da824e62ef53d82"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/nequip/model/_grads.py",
+      "bytes": 1397,
+      "sha256": "ae6846dc2cfadfbb26655bcddb43134e56024ac6797eefe51efd9d1ca7e64abc"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/nequip/model/_scaling.py",
+      "bytes": 12157,
+      "sha256": "645a98d31b9907ddcff9b1e49293b21a618b9441e37405d1aabc634d41e037ae"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/nequip/model/_weight_init.py",
+      "bytes": 2868,
+      "sha256": "881d0119100d6c02bd693614a43b35bbc2b22d3f160b7f1a1e59382c659243de"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/nequip/model/builder_utils.py",
+      "bytes": 1445,
+      "sha256": "1910534edb516993127911944dc546fe5f7b93be057282abf440e22656ca53af"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/nequip/nn/__init__.py",
+      "bytes": 556,
+      "sha256": "99d00af7dfd1a09e009981e01972c143b57bd9c4eb926419e28f2b23888c8e60"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/nequip/nn/_atomwise.py",
+      "bytes": 7516,
+      "sha256": "3ad2ab7d1130f0cc5eb92984822e4f271a3dde4060d457d275995a0d250496be"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/nequip/nn/_concat.py",
+      "bytes": 809,
+      "sha256": "0db0a0884dc6e48b6d2413ccfa3f44655c87b10cea43d659b209e9987f51f453"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/nequip/nn/_convnetlayer.py",
+      "bytes": 5456,
+      "sha256": "92998834214696fbb73bf163f061102ac82c2fb9c256478efd2dc7d20546dbe0"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/nequip/nn/_grad_output.py",
+      "bytes": 6240,
+      "sha256": "c20454fcdb0b8627af38cab8af8781d62c28de459bf80776b8c840dcee84213b"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/nequip/nn/_graph_mixin.py",
+      "bytes": 14299,
+      "sha256": "a297fd9c687081999330fe48e2eb63e73bc7378ad23006bb87b9523875afc1ac"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/nequip/nn/_interaction_block.py",
+      "bytes": 6568,
+      "sha256": "391dd93eb233e3085aef628f7209a3854ac4c96462dedbe30c8b3e420612485f"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/nequip/nn/_rescale.py",
+      "bytes": 8348,
+      "sha256": "328c7a74a7042f33ad18cc7a6c0535921027c295396ecbd12e09eaf30ba1f2b9"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/nequip/nn/_util.py",
+      "bytes": 916,
+      "sha256": "0c9c679b61e742fa88907c437576b6f2e29fb9bee1ba430c62741db9f4440cbc"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/nequip/nn/cutoffs.py",
+      "bytes": 1020,
+      "sha256": "122c813a9ae4e9700be7bc508ad631eb539ac7dd502f4f159615910f642e4782"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/nequip/nn/embedding/__init__.py",
+      "bytes": 261,
+      "sha256": "de3d2a253bebb1e6467d8a89169bd2f2902e60bd8af5ac5c8726eb21dd31d1ed"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/nequip/nn/embedding/_edge.py",
+      "bytes": 4271,
+      "sha256": "87f2447a6efd421b25e3a35e54d3a64bb654bd95f7d493f408673e96237e68f6"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/nequip/nn/embedding/_embedding_block.py",
+      "bytes": 1580,
+      "sha256": "e0655aea0a5cbf4aa8173e0a28c5a07a518cb630a45f55d8a2bf1d6485a4a627"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/nequip/nn/embedding/_one_hot.py",
+      "bytes": 1452,
+      "sha256": "b334f68ef11a9e25e5a9d639edfd0b141e96ab7a86d81f0f7dce1b387f5273dc"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/nequip/nn/nonlinearities.py",
+      "bytes": 111,
+      "sha256": "c9559a26a464e05dd5b7c76558c63a1e3c6a268dbf678d14fbaa0c54c4bd351d"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/nequip/nn/radial_basis.py",
+      "bytes": 3223,
+      "sha256": "99e1fc8581a04d6230dc68cf7f90aad7dc9143a2b737d120afd483d9232270cc"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/nequip/scripts/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/nequip/scripts/_logger.py",
+      "bytes": 663,
+      "sha256": "8a160aca10a4781e4923718d9f0c17d202e823a95445c6d15a66be750076659a"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/nequip/scripts/benchmark.py",
+      "bytes": 6061,
+      "sha256": "fcab37a7ad14f0f86f9c25505fa7349456c552f8b287527927cbd3fa58952cdd"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/nequip/scripts/deploy.py",
+      "bytes": 9898,
+      "sha256": "b47ca063fe2d72d221c9cd2729c391ed3d0b8eadd029dc49d60a3e82efbc063c"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/nequip/scripts/evaluate.py",
+      "bytes": 17088,
+      "sha256": "1679a2297942762cb7b1c2ec6bf83476997efe6f84ce5c5224687d2f3091c11f"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/nequip/scripts/run_md.py",
+      "bytes": 5301,
+      "sha256": "2361cc52eaa66aa841fe69be88e49dcf85fe55dbac6cbbd74293c3f8b9fd74ed"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/nequip/scripts/train.py",
+      "bytes": 10779,
+      "sha256": "4bea9f46b58da242906d3db21cdd0e085713b00c0da46c2bf63c95bf07b9e387"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/nequip/train/__init__.py",
+      "bytes": 117,
+      "sha256": "ec0df9b0e20d8283ae97f1822404354b33fb69a1f379bbb45605b603051ef6c0"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/nequip/train/_key.py",
+      "bytes": 397,
+      "sha256": "0866c6fb528d95137de73becf95ca84fffeb0739e9a55c373de969062ff6e509"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/nequip/train/_loss.py",
+      "bytes": 5649,
+      "sha256": "073b3fdb31a915113044d14ba579a828737b7cb542df7b156bf43b56e74392bf"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/nequip/train/early_stopping.py",
+      "bytes": 3674,
+      "sha256": "157d5b8d460ad89db2824e0a968fc78bdc2d1459ea72241e0232f25825be1415"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/nequip/train/loss.py",
+      "bytes": 6006,
+      "sha256": "da635b476b9218c1772897e89deeb2e5cbd4d42c4454b9f06791e777f0c64287"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/nequip/train/metrics.py",
+      "bytes": 8438,
+      "sha256": "45bd2b225debf903abe31e103ee3868531078cab2022217058466f5b5df9f3bd"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/nequip/train/trainer.py",
+      "bytes": 44953,
+      "sha256": "0ff3c9fe09642ef7e1afbcc7f919d4bc556bd67d4ec7f0182a841e5516752fcd"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/nequip/train/trainer_wandb.py",
+      "bytes": 616,
+      "sha256": "6b5e1f66878291a9b58ee6fc2b79298c7e9eb8f08d7eb380d96691b46aa55ae0"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/nequip/utils/__init__.py",
+      "bytes": 626,
+      "sha256": "54d54427af76354a801d241232af6bcf18e3631bbd3c4f560b4acb400799de44"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/nequip/utils/auto_init.py",
+      "bytes": 11172,
+      "sha256": "05a4e8772d0112b8de040d31961046c6250334f636601de62fc00048caf128f6"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/nequip/utils/batch_ops.py",
+      "bytes": 870,
+      "sha256": "1c3a180dc15c8d21fee21829996522deb1028749bfe2179c45e4467e44f99006"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/nequip/utils/config.py",
+      "bytes": 9726,
+      "sha256": "e22a26f2e8caf99c405862e68140fe4fcd875783f0d29615cd888cd4fe508ba4"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/nequip/utils/git.py",
+      "bytes": 549,
+      "sha256": "4f22ebe065818055b82f486bae8d2c75ab7c269212754ac704e2e3620f4f81bc"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/nequip/utils/misc.py",
+      "bytes": 132,
+      "sha256": "9ec13f47abcd4c9fb99537809975aa1cb551d2705ea7c607e644625d480bd217"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/nequip/utils/modules.py",
+      "bytes": 401,
+      "sha256": "74509f13125d84bbe88b2684e7ab7caad7ceeca733c4fe46a64837a0344ac4a4"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/nequip/utils/output.py",
+      "bytes": 5344,
+      "sha256": "723ec83e92caaf890b8351ee16f3734954a3514e5c126e0298787be8b22e7d07"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/nequip/utils/regressor.py",
+      "bytes": 6031,
+      "sha256": "87deaede58bd6dacd37aa5933301a97e71924fe79b2cca1027fd4c9ba396b6d9"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/nequip/utils/savenload.py",
+      "bytes": 10778,
+      "sha256": "e176d66a56838a5cf81515849665fcbc40c8979aa3685824869312d08cd1a026"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/nequip/utils/test.py",
+      "bytes": 14140,
+      "sha256": "c681d2c18be616ed054e7439f20e8f683f6fa7d2639273c8d26bc2eb21e39892"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/nequip/utils/torch_geometric/README.md",
+      "bytes": 835,
+      "sha256": "a58e32f9582f7246dde0e05cf6db80af5f75868caefedcea056123e7dd457e95"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/nequip/utils/torch_geometric/__init__.py",
+      "bytes": 117,
+      "sha256": "ec157dd7f532f355fb69bd39e4be14cb2f48f92e41a0a4e6a5b78ecac9cbc94e"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/nequip/utils/torch_geometric/batch.py",
+      "bytes": 9904,
+      "sha256": "6127565c297d448eb4aa2a66b593ebd487459eae4945fce370ecd14be7b43aa2"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/nequip/utils/torch_geometric/data.py",
+      "bytes": 16569,
+      "sha256": "b32e27fbfd609b135400b90e3bd191b54b3ca9b1fd1c1ad0d471a9dbc7b6686b"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/nequip/utils/torch_geometric/dataset.py",
+      "bytes": 9959,
+      "sha256": "0574d90cf604e84a9f6d216ff52b63e458759a780d737b18374b75cd9bbdd528"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/nequip/utils/torch_geometric/utils.py",
+      "bytes": 1313,
+      "sha256": "c43eb6b75e56dfe01cf9b501fda33387cd094a1088acce5adf3cfdd6db696a58"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/nequip/utils/tp_utils.py",
+      "bytes": 350,
+      "sha256": "7c9a2bd3d03d2904d4d5556a0a98244dd3fba1a6deecc4ce7bc98a0483fde9d4"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/nequip/utils/versions.py",
+      "bytes": 2690,
+      "sha256": "4a1e9c429ce4ed33d1e4027cd14a788e4ab3e9dab83ca81220086e9b243542b4"
+    },
+    {
+      "path": "HamGNN_v_2_1/toolbox/nequip/utils/wandb.py",
+      "bytes": 1519,
+      "sha256": "7610bafad50c354cb833bca3718c55fad85059ad501510c5dbfc47d7e9503179"
+    },
+    {
+      "path": "HamGNN_v_2_1/utils/__init__.py",
+      "bytes": 1,
+      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+    },
+    {
+      "path": "HamGNN_v_2_1/utils/activation.py",
+      "bytes": 5157,
+      "sha256": "62b1a38e943b1097272a7c40f619e16ab703f260da5d7957df1a8b4912bd1903"
+    },
+    {
+      "path": "HamGNN_v_2_1/utils/basis_functions.py",
+      "bytes": 9507,
+      "sha256": "4776eb923e57b4360b7b8d7ac5202fd4693fe386d7f75f85950fdeae1b8b652c"
+    },
+    {
+      "path": "HamGNN_v_2_1/utils/constants.py",
+      "bytes": 22,
+      "sha256": "efa689b6f7d45ee479be1c58bea635d52468cab30ab382920bd1c6d81d8b52fc"
+    },
+    {
+      "path": "HamGNN_v_2_1/utils/cutoff_functions.py",
+      "bytes": 3443,
+      "sha256": "d6123b453fd52e70e901c8bcd016e718a5b212633eba291177131a97d9b68494"
+    },
+    {
+      "path": "HamGNN_v_2_1/utils/frequency_basis.py",
+      "bytes": 8224,
+      "sha256": "ac64ebd3d5e349f376228445d1055280918fb8d29b5d78e914c9315907623614"
+    },
+    {
+      "path": "HamGNN_v_2_1/utils/hparam.py",
+      "bytes": 1980,
+      "sha256": "819ebcde6f389b0af315eacdf2a0aa5c1d9821fa43efb13631f57482e4fbbd67"
+    },
+    {
+      "path": "HamGNN_v_2_1/utils/irreps_utils.py",
+      "bytes": 4304,
+      "sha256": "e3769c9590e26acdde2b6c35d93d3d17d4a171786215734298e932cbfe0a19be"
+    },
+    {
+      "path": "HamGNN_v_2_1/utils/losses.py",
+      "bytes": 52536,
+      "sha256": "10e774bdf4ac48c04e729ca41307dfe1036ffbbc327b04548146247b1a23270d"
+    },
+    {
+      "path": "HamGNN_v_2_1/utils/macro.py",
+      "bytes": 35,
+      "sha256": "db3321d8752aac8f900dd8b0cb95f1e709c398edaaa8cad864a215f38e62ad0c"
+    },
+    {
+      "path": "HamGNN_v_2_1/utils/math_utils.py",
+      "bytes": 5318,
+      "sha256": "533cbe6b74a8203288b0ff1051c0c0d379b22bdcf77390d9cd0dc604849eb019"
+    },
+    {
+      "path": "HamGNN_v_2_1/utils/mlp.py",
+      "bytes": 3487,
+      "sha256": "494b7894cd929803238776cf5cbb1b6bdd5c177f0584ec56dde8228447bc8e87"
+    },
+    {
+      "path": "HamGNN_v_2_1/utils/regression_layers.py",
+      "bytes": 1676,
+      "sha256": "ce824b57d12a72b231ba87ddb865f1557c59f2aecb0255c8ac6ae97b75efe0a0"
+    },
+    {
+      "path": "HamGNN_v_2_1/utils/triplets.py",
+      "bytes": 1294,
+      "sha256": "5a57a7a75c987b107e8cb92a73ed37d141fc248f1ec806e423d5dca481f34e8b"
+    },
+    {
+      "path": "HamGNN_v_2_1/utils/visualization.py",
+      "bytes": 639,
+      "sha256": "20782d3f113e5e84a43c03141604e340b5610bee445eb2ac3692cc6e131ebb55"
+    },
+    {
+      "path": "HamGNN_v_2_1/version.py",
+      "bytes": 4700,
+      "sha256": "239cb227cabd535ee5e1d5b69e0df3768b79709cf3c9a74dbefc37736e355747"
+    },
+    {
+      "path": "LICENSE",
+      "bytes": 35149,
+      "sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986"
+    },
+    {
+      "path": "LICENSES_AND_ATTRIBUTION.md",
+      "bytes": 1191,
+      "sha256": "ab0799a9581d808f350a79993fa9896fe8708e0169c41eb49d4b19b03316d317"
+    },
+    {
+      "path": "MANIFEST.in",
+      "bytes": 409,
+      "sha256": "6a7e9b001ec85a96d0824d23282f26d63a7f8d6d866edc74107bcc22164a40fe"
+    },
+    {
+      "path": "README.md",
+      "bytes": 37849,
+      "sha256": "b963cfd78cbc28f34f9b6f2ba41d43c9dab928c93ef87c8c5c190ee671c59210"
+    },
+    {
+      "path": "README_joint_frequency_basis.md",
+      "bytes": 7497,
+      "sha256": "9739d13a0fca0ec7a1842242c3737894e2a2c5ec7ea086556aff94ef80451466"
+    },
+    {
+      "path": "README_loss_combo_freq_weight.md",
+      "bytes": 45015,
+      "sha256": "15910249109a5d81ac82349b271ee3b5b424d424c310e76446c6c038a3a3d1a0"
+    },
+    {
+      "path": "README_rescale_norm.md",
+      "bytes": 50665,
+      "sha256": "1752e10cbfb19e06b46b2e56b3875b08d983048cf809145ecd0db84c37854554"
+    },
+    {
+      "path": "THIRD_PARTY_NOTICES.md",
+      "bytes": 7537,
+      "sha256": "7f8dd715b0960eac40b13ef3a7573de1c0a15d0de1f3263072b40a93b37ad6d5"
+    },
+    {
+      "path": "Uni-HamGNN/Input.yaml",
+      "bytes": 468,
+      "sha256": "d07a482019cab53c41d066bb444eb6aa1a108f67c6781662b77b74c8dffd2415"
+    },
+    {
+      "path": "Uni-HamGNN/Uni-HamiltonianPredictor.py",
+      "bytes": 15257,
+      "sha256": "4b2f30aeadaac20f9884d026d5695eee1dc8ec93cec61ac296c2ffa7020e3c6e"
+    },
+    {
+      "path": "Uni-HamGNN/readme.md",
+      "bytes": 13687,
+      "sha256": "1f3cb21e250c8be045fb65a1eafd3a1a2e0a46c38fdace2215759a060c5e4093"
+    },
+    {
+      "path": "band_cal_parallel/README.md",
+      "bytes": 414,
+      "sha256": "ebb3ee34140cdb7562c6d9ff7c69fe2ec4116e9aff2b5c833941eec76cee8182"
+    },
+    {
+      "path": "band_cal_parallel/band_cal_parallel-0.1.15-py3-none-any.whl",
+      "bytes": 13988,
+      "sha256": "1a9c654dd7b3d7056f3dc5f38dbb922ac3a1addab1500d4c3cc10502a3622aab"
+    },
+    {
+      "path": "band_cal_parallel/band_cal_parallel.yaml",
+      "bytes": 603,
+      "sha256": "d293920257187c849038e744683185772bd4a37383d3ea48c7b5a018fce01cba"
+    },
+    {
+      "path": "band_cal_parallel/mpitool-0.0.1-cp39-cp39-manylinux1_x86_64.whl",
+      "bytes": 11715,
+      "sha256": "0c60f3c9db63d8c8381cd8f69590f86b826d32d29d31fd1e2ad4bd031f1ec5ca"
+    },
+    {
+      "path": "change.md",
+      "bytes": 8861,
+      "sha256": "bf2d42235557af46bebc0dd60ce2080b572d3c865544d37638a73e181218f4fb"
+    },
+    {
+      "path": "config_examples/V1.0/config_w_f_electrons.yaml",
+      "bytes": 4650,
+      "sha256": "8622d22e7b239108972cd746f40acd991579aff6cc83962a20beaf46204b4ae1"
+    },
+    {
+      "path": "config_examples/V1.0/config_wo_f_electrons.yaml",
+      "bytes": 3230,
+      "sha256": "9866988e707171ee851b6ce518fec8be09078644d71e6b66fc205dac1e93c6d8"
+    },
+    {
+      "path": "config_examples/V2.x/config.yaml",
+      "bytes": 4074,
+      "sha256": "e30daaa035f029bd910dbb18cc448d2866dcdc7e601d9297f5ead23dbd736302"
+    },
+    {
+      "path": "config_examples/benchmarks/README.md",
+      "bytes": 1931,
+      "sha256": "a22464c21374d14c65880728794016611203634fec16e55cc5c0d7c1f3f26f78"
+    },
+    {
+      "path": "config_examples/benchmarks/c60.yaml",
+      "bytes": 2007,
+      "sha256": "feddc79e2124a9a06a8071eaf86aaf6af20d84a205a7ec7757908a7b73207b64"
+    },
+    {
+      "path": "config_examples/benchmarks/c60_original_split.npz",
+      "bytes": 27970,
+      "sha256": "cf8584244891b962e6803c3d322ee7c14acef593a2381a0d40deb6e72e1c7356"
+    },
+    {
+      "path": "config_examples/benchmarks/c60_structure_split.csv",
+      "bytes": 2306,
+      "sha256": "27347dafca731420ae67ca362b9f86a6b77ecbe25e086e98e231e3bbb1ff071b"
+    },
+    {
+      "path": "config_examples/benchmarks/provenance.json",
+      "bytes": 891,
+      "sha256": "d2691afed7f36eb8ac19ed9f5fa3066218c717440b475f5b9b35c445ed2a5411"
+    },
+    {
+      "path": "config_examples/benchmarks/qm9_basis48.yaml",
+      "bytes": 3413,
+      "sha256": "a50770e8b5d54b411953cc4a80dd15f57e41257c0bb4fbd5c2a1d1dede757d73"
+    },
+    {
+      "path": "config_examples/benchmarks/water.yaml",
+      "bytes": 2011,
+      "sha256": "731ac5413503a29ee1ace8217c3c33ecb242a033817f3c193b6fabe4fd7334b0"
+    },
+    {
+      "path": "config_examples/frequency_basis/config_qm9_joint_freqbasis_48_auto.yaml",
+      "bytes": 3530,
+      "sha256": "2286cf6ce44a8430e98bb877bf78d992bdc763a1a5a9d53fcde64d3970229d9d"
+    },
+    {
+      "path": "config_examples/frequency_basis/config_qm9_joint_freqbasis_48_auto_20epoch.yaml",
+      "bytes": 3536,
+      "sha256": "1a83201ab88dbbbccdcf11d2caf263abf39fc108198a6253274ddf3fcef20990"
+    },
+    {
+      "path": "config_examples/frequency_basis/config_qm9_joint_freqbasis_48_auto_continue80.yaml",
+      "bytes": 3584,
+      "sha256": "c1dbd70c04afcd67cfd4cdd38eee3c4f5608b5919a4a68632aa6a62aae463cd4"
+    },
+    {
+      "path": "config_examples/frequency_basis/config_qm9_real_freqbasis_48_auto.yaml",
+      "bytes": 3240,
+      "sha256": "35340873a7db233155cf197a26f7b3ab7df181e47100079c7388d1662327fc08"
+    },
+    {
+      "path": "config_examples/frequency_basis/config_self_energy_interface.yaml",
+      "bytes": 865,
+      "sha256": "45bbe885a2fa256a9e120df503bae347f5f27eba22bf6f1386935ac6323af755"
+    },
+    {
+      "path": "config_examples/frequency_basis/qm9_imaginary_frequency_points.json",
+      "bytes": 455,
+      "sha256": "3ba6871e16975830d618b792068b9234a5f719e4d03a073948064d4e3d279452"
+    },
+    {
+      "path": "config_examples/frequency_basis/run_qm9_joint_basis48_auto.sbatch",
+      "bytes": 565,
+      "sha256": "b68bd064248ce121600afbed593076ba69c7fc3a65477354c36442b67316128b"
+    },
+    {
+      "path": "config_examples/frequency_basis/run_qm9_joint_basis48_auto_20epoch.sbatch",
+      "bytes": 573,
+      "sha256": "46008860c045f4320df336e08eda8a3ccfc4cbf46fa18613c181d1e536c7c164"
+    },
+    {
+      "path": "config_examples/frequency_basis/run_qm9_joint_basis48_auto_continue80.sbatch",
+      "bytes": 581,
+      "sha256": "ad147ff9be88d84afa10eed25b8fe8d5bd0fc008765a3a78aa0dc51e0d655831"
+    },
+    {
+      "path": "datasets/H2O_w/README.md",
+      "bytes": 1811,
+      "sha256": "42b0e58577da52ede3e356605dc058b4c2df22a1509689b5bec493398e971a5b"
+    },
+    {
+      "path": "datasets/H2O_w/change_graph_w.py",
+      "bytes": 8226,
+      "sha256": "f5b7a18f26a25c9e9f7d247504e7390cc32074715b085765334691358992c3fe"
+    },
+    {
+      "path": "datasets/H2O_w/check_c_orthonormal.py",
+      "bytes": 1858,
+      "sha256": "6d9e63bc8d7c064e85038972dc9dd048a7120449ec4acb3ff69dc9e099e7b8a0"
+    },
+    {
+      "path": "datasets/H2O_w/config_hamiltonian.yaml",
+      "bytes": 4146,
+      "sha256": "f4fd30dc02d1ca79b4f4b93dbdd6349a43a81272faf609af23715d25db3db920"
+    },
+    {
+      "path": "datasets/H2O_w/gen_data.sh",
+      "bytes": 306,
+      "sha256": "5bb096bb1fc47b3b63d11a90c773bad8d37dfd77a81ef951a060fd78a9bd7dce"
+    },
+    {
+      "path": "datasets/H2O_w/generate_graph_data_parallel.py",
+      "bytes": 10763,
+      "sha256": "ca188e39763ce818e6e288fa59ad24f5e41839f5768cdefdcd5d16791d23df6a"
+    },
+    {
+      "path": "datasets/H2O_w/graph_data_gen_fhi_aims.yaml",
+      "bytes": 274,
+      "sha256": "f822e722534b7c103977d93cb11a1a216ba3f1fa591bd0a08600788b6ea35ff2"
+    },
+    {
+      "path": "datasets/H2O_w/graph_data_se_w_joint_keys_v3.pairing.json",
+      "bytes": 56622,
+      "sha256": "361ca7ab68a721ec46d13c01adbce2f3b09fcf61f23a46f7b2c179d38bc06d36"
+    },
+    {
+      "path": "datasets/H2O_w/inspect_ks_batch.py",
+      "bytes": 823,
+      "sha256": "e8780247b075b1b0e4bb3b84e6be946eb62a2ec176afa855c5e50fed8dca7b98"
+    },
+    {
+      "path": "datasets/H2O_w/migrate_graph_keys.py",
+      "bytes": 2025,
+      "sha256": "4b76b6c76f472f71eb29869dc175b3c83713c606a0a136319277c67041ebc6d2"
+    },
+    {
+      "path": "datasets/H2O_w/prepare_h2o_smoke.sbatch",
+      "bytes": 2631,
+      "sha256": "10acef9fc619e5a5934348a93d72584ba61df3a61a79e93ad1cec6e1738f3b0e"
+    },
+    {
+      "path": "datasets/H2O_w/run_regen_graphs_eigenvectors.sbatch",
+      "bytes": 2040,
+      "sha256": "c28f9a0e51162f971bf7bc90e09a7f76d70c434c14176ae12d85459647b64d95"
+    },
+    {
+      "path": "datasets/H2O_w/sanitize_h2o_archives.py",
+      "bytes": 2353,
+      "sha256": "2195ba4ffe1ce7c37b340d310c98e3cbd5625f80456806902b79501e127928dd"
+    },
+    {
+      "path": "datasets/H2O_w/sanitize_h2o_archives.sbatch",
+      "bytes": 764,
+      "sha256": "2ebbaa1b5b51f1f4e7a5dc6d5d804017cc04b905fcfd0d39f1e2a8314a0c53a5"
+    },
+    {
+      "path": "datasets/H2O_w/test_se_w.py",
+      "bytes": 31671,
+      "sha256": "a354d48d9d6c325a9738beb08270b0e8ebfbb314cf5b02be3100d3a4164b3e31"
+    },
+    {
+      "path": "datasets/H2O_w/utils.py",
+      "bytes": 43468,
+      "sha256": "c6d084f0577572c184ffb45fefcd21185bf75f7f9ba9779365065f843941bfd4"
+    },
+    {
+      "path": "datasets/H2O_w/utilsaims.py",
+      "bytes": 23705,
+      "sha256": "e2d929afa6ecb108c74df80baa8217dd4000b1bc8b6d9ad0792c9788e2ffafba"
+    },
+    {
+      "path": "datasets/H2O_w/validate_v3_training.sbatch",
+      "bytes": 767,
+      "sha256": "e056231650356a5c9351cb9e447d713fe17da0ecd230801f183e333ed221ec89"
+    },
+    {
+      "path": "docs/INSTALLATION.md",
+      "bytes": 1497,
+      "sha256": "babe9af1f159343a186c2d0ec4827d8d52822a04f34c1f7aee91f8b370943ad2"
+    },
+    {
+      "path": "docs/Makefile",
+      "bytes": 640,
+      "sha256": "81d16c4d59220655587ef2736f9b2dfa0726e88c665867ba97c724943228c11e"
+    },
+    {
+      "path": "docs/RELEASE_CHECKLIST.md",
+      "bytes": 1887,
+      "sha256": "93e3475c27f98a44d7eed5e964e2135b0edb30ceaadf23681086469e5a41cb50"
+    },
+    {
+      "path": "docs/REPRODUCIBILITY.md",
+      "bytes": 2884,
+      "sha256": "06f1b875892a1045b8b870eb727e6fb73422bbfd462c0ad4b072c6924522a720"
+    },
+    {
+      "path": "docs/environment.yml",
+      "bytes": 840,
+      "sha256": "1e4bb2937d2cae05e870542bb16af4d9218c27d9c421cea97582afcc53a7f8df"
+    },
+    {
+      "path": "docs/figures/README.md",
+      "bytes": 2267,
+      "sha256": "8d290b88d247b388df190406803366dca686d78110324755b9b9a3ed0bcefe9b"
+    },
+    {
+      "path": "docs/source/_static/custom.css",
+      "bytes": 5143,
+      "sha256": "3d9e148f11d8e6ceaaa3439e0bfc18f4cf55d40fda2c47ab041f760c04249868"
+    },
+    {
+      "path": "docs/source/_static/logo.png",
+      "bytes": 1061334,
+      "sha256": "56891086a3e2042800302b006c4d69982f57c963b9d2029d11a208a8fdf78ff4"
+    },
+    {
+      "path": "docs/source/_templates/versions.html",
+      "bytes": 2782,
+      "sha256": "5cd8d7970b3a1a9a34692163ecec94feb5396dd7a52b8f33487360d16cd5ffb2"
+    },
+    {
+      "path": "docs/source/api/configuration.rst",
+      "bytes": 164,
+      "sha256": "8001abc6a36f86f82314d6c3eb3d81aa45ec112ab654787a1eed93e2d3723fa3"
+    },
+    {
+      "path": "docs/source/api/data_processing.rst",
+      "bytes": 154,
+      "sha256": "15324576cade25bda277e3c0e4058f22a7ffc03eca75c201efb6c10972791855"
+    },
+    {
+      "path": "docs/source/api/gnn_core.rst",
+      "bytes": 296,
+      "sha256": "e432bd7982c50e4f017840bdb7f360f94470def14e25df9aad24a8503f9bf8c7"
+    },
+    {
+      "path": "docs/source/api/gnn_core/attention.rst",
+      "bytes": 317,
+      "sha256": "8e5c65c71edc9336256dfb0032ff168c29113756622fd723c4298ea4dab0e940"
+    },
+    {
+      "path": "docs/source/api/gnn_core/convolution.rst",
+      "bytes": 195,
+      "sha256": "b7279d3d0b66b0aeca917418bc93c7b0b348a20907f6e6e550accc5ee90bae20"
+    },
+    {
+      "path": "docs/source/api/gnn_core/interaction_blocks.rst",
+      "bytes": 221,
+      "sha256": "c69f4e385b178911e3860109ea4562e068db5ebaeb3827455c49c56380010e93"
+    },
+    {
+      "path": "docs/source/api/gnn_core/message_passing.rst",
+      "bytes": 175,
+      "sha256": "f36c369fd887156ba7d3a36e1e233577f1b4bffe421a2e787a44195b4e01e831"
+    },
+    {
+      "path": "docs/source/api/gnn_core/physics_tools.rst",
+      "bytes": 470,
+      "sha256": "1f026656b67cb247ca58331073b2ab446269fc53797c06b1766882c310988d76"
+    },
+    {
+      "path": "docs/source/api/gnn_core/tensor_operations.rst",
+      "bytes": 172,
+      "sha256": "15016e51aee85a7cc90bed96040b648875c1f3b75a52d3f6adaf22dab1656b00"
+    },
+    {
+      "path": "docs/source/api/main_entry.rst",
+      "bytes": 280,
+      "sha256": "5739c9466d7e68bc034dce8390cc920d30b18497633ff0ae7758cdb254db381c"
+    },
+    {
+      "path": "docs/source/api/model_components.rst",
+      "bytes": 1251,
+      "sha256": "83e7c1e8a0a1718850643b0cf760f922f819b6427b33a1b2d3b292be3e740246"
+    },
+    {
+      "path": "docs/source/api/model_structure.rst",
+      "bytes": 741,
+      "sha256": "0d7b4762d97b4ece6d89e15ef4213ab105cf98ed0ebd39879228fd828efa68ed"
+    },
+    {
+      "path": "docs/source/api/utilities.rst",
+      "bytes": 710,
+      "sha256": "7d0e58721a859a464d46c68ecbe5a096c3c29ad96386475011ae0cdc7158ad48"
+    },
+    {
+      "path": "docs/source/conf.py",
+      "bytes": 15779,
+      "sha256": "6dc15f50fdf9b73b4aeb79b295a3c6351aa687a624ce27b2cc13cae90ea7bb23"
+    },
+    {
+      "path": "docs/source/index.rst",
+      "bytes": 1123,
+      "sha256": "3d59ec4fded457a5423ec11018656761ffbe644e0682033d61596548f1d56afa"
+    },
+    {
+      "path": "docs/source/user_guide/band_calculation.rst",
+      "bytes": 2112,
+      "sha256": "0e252813c1576286a5432a89f54d591fe7dab08e28234ae74beef7dc95af1f24"
+    },
+    {
+      "path": "docs/source/user_guide/data_preparation.rst",
+      "bytes": 4349,
+      "sha256": "f21c167ce386f183d583448644f0d67f4590361ad359f36b9ef3807577ad8c4f"
+    },
+    {
+      "path": "docs/source/user_guide/index.rst",
+      "bytes": 460,
+      "sha256": "c5ae52fdba07cc95d7ef088b5e4e35a9f39e109ad506c9a7c97070fc803e3a8d"
+    },
+    {
+      "path": "docs/source/user_guide/installation.rst",
+      "bytes": 4366,
+      "sha256": "075e042a7c541a61ca1f057e35f10f06f24fc765c84888fa4bd282adc4ff451d"
+    },
+    {
+      "path": "docs/source/user_guide/introduction.rst",
+      "bytes": 2099,
+      "sha256": "b5c7c0488289de15ba1da4e70ac14db754a87d5872e63d34173d9b6720d92765"
+    },
+    {
+      "path": "docs/source/user_guide/parameters.rst",
+      "bytes": 10968,
+      "sha256": "a5e06883d0a3ef04134793066a0d981f9a24ef9ae55f01d3b0607a005db736b9"
+    },
+    {
+      "path": "docs/source/user_guide/prediction.rst",
+      "bytes": 2076,
+      "sha256": "ad3d865084b3c256998d1cb10e8954b600d08228250ad1b9e5f24ff5cb8ce7f9"
+    },
+    {
+      "path": "docs/source/user_guide/training.rst",
+      "bytes": 5336,
+      "sha256": "a25fb8332bf7fe6ea1dbe2ec0f6afbf49eafc952a8e11ef185d04195e8dd9228"
+    },
+    {
+      "path": "docs/source/user_guide/uni_hamgnn.rst",
+      "bytes": 2285,
+      "sha256": "ac948b515856b56dce6a823cfcb964c9d15ebefd37866e5b70c6279728116509"
+    },
+    {
+      "path": "logo/logo.png",
+      "bytes": 1061334,
+      "sha256": "56891086a3e2042800302b006c4d69982f57c963b9d2029d11a208a8fdf78ff4"
+    },
+    {
+      "path": "paper_postprocess/README.md",
+      "bytes": 1593,
+      "sha256": "d543d4fc4f382a3e0da7a50b4e6619ae74fa08176f53cf0848d2736beaf3ec27"
+    },
+    {
+      "path": "paper_postprocess/c60/layout.json",
+      "bytes": 170,
+      "sha256": "778453f7b52950546e15d21a1602bc010d4dd3936d878a3686e360eab88b2eaf"
+    },
+    {
+      "path": "paper_postprocess/c60/metadata.json",
+      "bytes": 604,
+      "sha256": "54bd8ff36a7fb9a93dcb8f2646651e27b4db882f2fce0cd44bdbed36f6d925b9"
+    },
+    {
+      "path": "paper_postprocess/c60/plot_fig10.py",
+      "bytes": 1177,
+      "sha256": "c6068306a9c3e2e5a004fa86d6eab9f294811eb34e85b05cdd70fa8bcb17bc76"
+    },
+    {
+      "path": "paper_postprocess/c60/plot_fig11.py",
+      "bytes": 5634,
+      "sha256": "f12565a51daf96745487611e580b8d4c8e0758eb9ef2e6f9900d77ac0930a7fe"
+    },
+    {
+      "path": "paper_postprocess/c60/plot_tables/qp_errors_per_structure.csv",
+      "bytes": 4457,
+      "sha256": "30bad0fb0bc40609492424557896bd29698e64b2764348d80dec7083172ff4b9"
+    },
+    {
+      "path": "paper_postprocess/c60/plot_tables/structure091_spectra_absolute_minus30_50.csv",
+      "bytes": 611114,
+      "sha256": "b6a68da5547f604273a93a06870cd3141de201ba50bf73b7a4201debac44e01b"
+    },
+    {
+      "path": "paper_postprocess/c60/reference_statistics.json",
+      "bytes": 2042,
+      "sha256": "e80dfc8e50a32eab73899369ec2408db32feb900a6e873fd4720018e501a9ad9"
+    },
+    {
+      "path": "paper_postprocess/common/causal_spectral_continuation.py",
+      "bytes": 6403,
+      "sha256": "17be8f40eab4d95d47c3316d0cadc65de4971ca38e5d1cb5e80f74a6cf84e231"
+    },
+    {
+      "path": "paper_postprocess/common/plot_style.py",
+      "bytes": 1550,
+      "sha256": "f0d6151657d31f1ea8db14d840404caae35ccbd44e6013790570636aa2972329"
+    },
+    {
+      "path": "paper_postprocess/continuation.py",
+      "bytes": 4515,
+      "sha256": "16a97a90effb0c7781ebc1338a9bf65eeb60a0efcd8473d775ebd10add14f5ac"
+    },
+    {
+      "path": "paper_postprocess/fig02_training_loss/scripts/plot_fig02_final.py",
+      "bytes": 3319,
+      "sha256": "be28760e161177ee4cdc50bb0597cc4381cf670e04d58e66abf2a27da41a73d8"
+    },
+    {
+      "path": "paper_postprocess/fig03_h2o_spectra/preview_deltaE0p1_poles_m500_p800/compare_alpha10_full.py",
+      "bytes": 5852,
+      "sha256": "d1bdb4ceb3a453072e5a41ed1aa1d0ff6c3e9e062d83bf4bdb96ae58adadb9b3"
+    },
+    {
+      "path": "paper_postprocess/fig03_h2o_spectra/preview_deltaE0p1_poles_m500_p800/diagnose_right_peak.py",
+      "bytes": 6695,
+      "sha256": "260ad04ecee22895bb1bd97328136d206a8422f1b1565970ef24e5f0058183de"
+    },
+    {
+      "path": "paper_postprocess/fig03_h2o_spectra/preview_deltaE0p1_poles_m500_p800/efficient_continuation.py",
+      "bytes": 10897,
+      "sha256": "4d40d276743c39eb3abc09aefb201c2766eaf517e5b7118cff1652297040afc3"
+    },
+    {
+      "path": "paper_postprocess/fig03_h2o_spectra/preview_deltaE0p1_poles_m500_p800/generate_fig03_preview.py",
+      "bytes": 6896,
+      "sha256": "d913205c81d9b589522a3823b6631a9118b0f13d2ee3f13a4cda16d732833fdc"
+    },
+    {
+      "path": "paper_postprocess/fig03_h2o_spectra/preview_deltaE0p1_poles_m500_p800/interior_continuation.py",
+      "bytes": 2432,
+      "sha256": "b5961517aa109f4df5a213418431db7fb5ef9be6a9d4df9223e7197a566eee9f"
+    },
+    {
+      "path": "paper_postprocess/fig03_h2o_spectra/preview_deltaE0p1_poles_m500_p800/precompute_prediction.py",
+      "bytes": 732,
+      "sha256": "583c03c6e59ae4d4785d15ed1e992b0b35ab970755bd9ae3bf2ba7f4bce6b323"
+    },
+    {
+      "path": "paper_postprocess/fig03_h2o_spectra/preview_deltaE0p1_poles_m500_p800/robust_batched.py",
+      "bytes": 3649,
+      "sha256": "10d27b81b87c63e859f8d8345074527c0c6f3680cf4bc81d79e01886c4ba7809"
+    },
+    {
+      "path": "paper_postprocess/fig03_h2o_spectra/preview_deltaE0p1_poles_m500_p800/robust_nnls.py",
+      "bytes": 2671,
+      "sha256": "862af4eb48787bdf96a78c6ef34008c8a7eb21d48eef13e803d900e3e957c137"
+    },
+    {
+      "path": "paper_postprocess/fig03_h2o_spectra/preview_deltaE0p1_poles_m500_p800/test_batched.py",
+      "bytes": 1036,
+      "sha256": "3bd42338a90056ff4edd87d1c4f274f06d1a31df6bb8aa65abada9b32273f554"
+    },
+    {
+      "path": "paper_postprocess/fig03_h2o_spectra/preview_deltaE0p1_poles_m500_p800/test_interior.py",
+      "bytes": 1814,
+      "sha256": "388e702268fe46ef1ed4704e90c3398c3d738516ea074c0b763b6269b2847518"
+    },
+    {
+      "path": "paper_postprocess/fig03_h2o_spectra/preview_deltaE0p1_poles_m500_p800/test_osqp.py",
+      "bytes": 1755,
+      "sha256": "1eb1651a4bcdf00202ded3a427ad21ab50194369b7f0f22e326975cfe56229e0"
+    },
+    {
+      "path": "paper_postprocess/fig03_h2o_spectra/preview_deltaE0p1_poles_m500_p800/verify_preview.py",
+      "bytes": 2803,
+      "sha256": "7a207b0effa4618faa2e4f5259e1d34cd6fc7264a5d2bc749b154b161b5e712b"
+    },
+    {
+      "path": "paper_postprocess/fig03_h2o_spectra/preview_support_m365_p300_current_parameters_20261207/generate_preview.py",
+      "bytes": 5262,
+      "sha256": "09acd7f0272fbc0cb1d05202295beeb5c7dc9b38f537dc60a0958e924371a6dd"
+    },
+    {
+      "path": "paper_postprocess/fig03_h2o_spectra/preview_support_m365_p300_current_parameters_20261207/run_manifest.json",
+      "bytes": 1715,
+      "sha256": "c871c6d7508b63157dd0448db8fc5ef89440f6e618944c514222fa8ea249c945"
+    },
+    {
+      "path": "paper_postprocess/fig03_h2o_spectra/scripts/build_fig03_source_from_oriental.py",
+      "bytes": 539,
+      "sha256": "34383d8db147fc3f83deb3bdd2be17d46c715c413f9f4255a4c7b5fe7c210f6e"
+    },
+    {
+      "path": "paper_postprocess/fig03_h2o_spectra/scripts/check_delta_e_convergence.py",
+      "bytes": 4574,
+      "sha256": "9f4cc9b1cbdb0be27882c176b4386ae48c919e6ab677fcfd500373b2c9a0df21"
+    },
+    {
+      "path": "paper_postprocess/fig03_h2o_spectra/scripts/plot_fig03_final.py",
+      "bytes": 4777,
+      "sha256": "04ace9eb3dddd6bcc8c1ea7afcd3e567a3db9f4bb10962ea4b332f0d6f24400d"
+    },
+    {
+      "path": "paper_postprocess/fig03_h2o_spectra/scripts/plot_fig03_paper_font.py",
+      "bytes": 9264,
+      "sha256": "abca7e7cb11cea0e398364cd7c8116afa50b21d0f27caf1ddf08a4fb5e460956"
+    },
+    {
+      "path": "paper_postprocess/fig03_h2o_spectra/scripts/rebuild_fig03_source.py",
+      "bytes": 2757,
+      "sha256": "b3b0bdd93beded396fab54695e954e74008828e37a416928941360e1b1a0f4eb"
+    },
+    {
+      "path": "paper_postprocess/fig04_h2o_trace/build_combined_real_imag_trace20.py",
+      "bytes": 4577,
+      "sha256": "d3b179a1f9e31fac5721a0b90c52d5f1281e50d6974e86162a06b2d8f147062b"
+    },
+    {
+      "path": "paper_postprocess/fig05_h2o_mix_spectrum_structure04/delta_e_regularization_scan/full_state_scan/plot_fig05_alpha1e-3_preview.py",
+      "bytes": 7683,
+      "sha256": "77040e7e6146964ed6233923ff146f80690c86c73e92318a0af3d9c7328caae6"
+    },
+    {
+      "path": "paper_postprocess/fig05_h2o_mix_spectrum_structure04/delta_e_regularization_scan/full_state_scan/scan_full_state_fig05.py",
+      "bytes": 6112,
+      "sha256": "c2b1c81ef5209375e9066804bba8e95e934b938572c35784afe64aacf3de1d54"
+    },
+    {
+      "path": "paper_postprocess/fig05_h2o_mix_spectrum_structure04/delta_e_regularization_scan/grid_scaled_continuation.py",
+      "bytes": 4271,
+      "sha256": "f90ebf4eb3775b83591337f3e16161fcae39b9d6c3b62fd188ad4eb1b6f3d0b6"
+    },
+    {
+      "path": "paper_postprocess/fig05_h2o_mix_spectrum_structure04/delta_e_regularization_scan/plot_selected_scan_spectra.py",
+      "bytes": 1272,
+      "sha256": "7f99396b9b1fcc8d4790986b79fe7cf9179dfee5e429c283165c56c898108776"
+    },
+    {
+      "path": "paper_postprocess/fig05_h2o_mix_spectrum_structure04/delta_e_regularization_scan/qp_energy_validation/validate_qp_energy.py",
+      "bytes": 11880,
+      "sha256": "95a5db51140ef5527697502f1515522bcd1612f3d8a69579cee435a69e9366b1"
+    },
+    {
+      "path": "paper_postprocess/fig05_h2o_mix_spectrum_structure04/delta_e_regularization_scan/scan_fig05_regularization.py",
+      "bytes": 7212,
+      "sha256": "67fd8ea5bc80bdcf0299812582a50b36b6515e9299a41b6481c7a66bc26f7380"
+    },
+    {
+      "path": "paper_postprocess/fig05_h2o_mix_spectrum_structure04/delta_e_regularization_scan/spectral_error_validation/validate_joint_metrics.py",
+      "bytes": 7771,
+      "sha256": "b029f86550501442fed88c044fa8c06f851c716986468960c04adc1ca77fdd9d"
+    },
+    {
+      "path": "paper_postprocess/fig05_h2o_mix_spectrum_structure04/preview_support_m365_p300_current_parameters_20261207/efficient_continuation.py",
+      "bytes": 10221,
+      "sha256": "99450dbd21c41b574b961ae0785b3b6feea300d8dbae3f38400ae14229897337"
+    },
+    {
+      "path": "paper_postprocess/fig05_h2o_mix_spectrum_structure04/preview_support_m365_p300_current_parameters_20261207/generate_fig05_deltaE0p1.py",
+      "bytes": 13712,
+      "sha256": "9bab7f49436d3e1482d1e7e53d314d4ea15ee50361ae7ed8a9c2470d5d615fb2"
+    },
+    {
+      "path": "paper_postprocess/fig05_h2o_mix_spectrum_structure04/preview_support_m365_p300_current_parameters_20261207/interior_continuation.py",
+      "bytes": 2432,
+      "sha256": "b5961517aa109f4df5a213418431db7fb5ef9be6a9d4df9223e7197a566eee9f"
+    },
+    {
+      "path": "paper_postprocess/fig05_h2o_mix_spectrum_structure04/preview_support_m365_p300_current_parameters_20261207/precompute_predictions.py",
+      "bytes": 794,
+      "sha256": "a3721ea77cb4f177b096fb15cc0aedce5baa2a7466ab931377a6b74174e01e67"
+    },
+    {
+      "path": "paper_postprocess/fig05_h2o_mix_spectrum_structure04/preview_support_m365_p300_current_parameters_20261207/run_manifest.json",
+      "bytes": 1715,
+      "sha256": "c871c6d7508b63157dd0448db8fc5ef89440f6e618944c514222fa8ea249c945"
+    },
+    {
+      "path": "paper_postprocess/fig05_h2o_mix_spectrum_structure04/scripts/causal_spectral_continuation.py",
+      "bytes": 6402,
+      "sha256": "8dc38413d3f631f70e28f8d9093dc801fa878777ffc5f70e72aaeae01d13e305"
+    },
+    {
+      "path": "paper_postprocess/fig05_h2o_mix_spectrum_structure04/scripts/generate_fig05_delta_e2_preview.py",
+      "bytes": 10605,
+      "sha256": "ca186c2742b8884331630813a9e3a6295b5de5b09559d8320ad1c677b936ede8"
+    },
+    {
+      "path": "paper_postprocess/fig05_h2o_mix_spectrum_structure04/scripts/generate_fig05_spectrum.py",
+      "bytes": 11545,
+      "sha256": "a52f612ff4c9020a9467d4c8ac9c9d4837ef2635f47f21cc363a33308c77c491"
+    },
+    {
+      "path": "paper_postprocess/fig05_h2o_mix_spectrum_structure04/scripts/plot_style.py",
+      "bytes": 1550,
+      "sha256": "f0d6151657d31f1ea8db14d840404caae35ccbd44e6013790570636aa2972329"
+    },
+    {
+      "path": "paper_postprocess/fig05_h2o_mix_structure04/scripts/generate_fig05_variant.py",
+      "bytes": 17296,
+      "sha256": "46040f762de0644167e540fa5f4c7134dab260123c6694c1bd080126adf78f1f"
+    },
+    {
+      "path": "paper_postprocess/fig05_h2o_mix_structure04/scripts/vendor/compare_n4_spectrum_lambda_1e8.py",
+      "bytes": 11633,
+      "sha256": "bc8942019ed39da9b127b34a502223bfc4f6cd256e08db24bd3a5eca45b1eca0"
+    },
+    {
+      "path": "paper_postprocess/fig05_h2o_mix_structure04/scripts/vendor/plot_style.py",
+      "bytes": 1550,
+      "sha256": "f0d6151657d31f1ea8db14d840404caae35ccbd44e6013790570636aa2972329"
+    },
+    {
+      "path": "paper_postprocess/fig05_h2o_mix_structure04/scripts/vendor/rebuild_same_source_ac.py",
+      "bytes": 23236,
+      "sha256": "9464e68cde20b0df530c153bb2c7d411a2f3e2481491a8baaac317c90d6771a8"
+    },
+    {
+      "path": "paper_postprocess/fig05_h2o_mix_structure04/scripts/vendor/utils.py",
+      "bytes": 45764,
+      "sha256": "24c660ac20af807b8ce05b6fa30f0dfdb5a1bb4d7ddeedfb70d724ac78717383"
+    },
+    {
+      "path": "paper_postprocess/fig05_h2o_mix_structure04/scripts/vendor/utils_min.py",
+      "bytes": 242,
+      "sha256": "13f5f86c68e65e547aa65911d2d0cd63ee0583a7ab78b683738801e7ff48a83b"
+    },
+    {
+      "path": "paper_postprocess/fig05_h2o_mix_structure04/scripts/vendor/utilsaims.py",
+      "bytes": 23705,
+      "sha256": "e2d929afa6ecb108c74df80baa8217dd4000b1bc8b6d9ad0792c9788e2ffafba"
+    },
+    {
+      "path": "paper_postprocess/fig06_qm9_ridge_spectra/recompute_d0p1_support_m365_p300/recompute_frontier.py",
+      "bytes": 13537,
+      "sha256": "029b28ea784678089530d22ce4627e840b588fdb7993586be369c1920124fed3"
+    },
+    {
+      "path": "paper_postprocess/fig06_qm9_ridge_spectra/recompute_uniform15_d0p1_support_m365_p300_20261207/README.md",
+      "bytes": 498,
+      "sha256": "bc60f0ec943496b080957446c23f1fe8a1dbd41d94836a625eefdb20fc03cce3"
+    },
+    {
+      "path": "paper_postprocess/fig06_qm9_ridge_spectra/recompute_uniform15_d0p1_support_m365_p300_20261207/recompute_uniform15.py",
+      "bytes": 13934,
+      "sha256": "e9f8730adec33f972365aaff20f79336fea48fd49588f331b3bc8fba69847b90"
+    },
+    {
+      "path": "paper_postprocess/fig06_qm9_ridge_spectra/recompute_uniform15_d0p1_support_m365_p300_20261207/validation.json",
+      "bytes": 1299,
+      "sha256": "1a247ba990b2608155b285bc5ef04b22a726bbea20020167d31a58e35ca05bb5"
+    },
+    {
+      "path": "paper_postprocess/fig06_qm9_ridge_spectra/scripts/plot_figure6_causal_frontier_with_a2.py",
+      "bytes": 17942,
+      "sha256": "14702b5757a3433131040d4cdb5d0a59d2795193ce6965a4d45fbe9eebbc1b9d"
+    },
+    {
+      "path": "paper_postprocess/fig06_qm9_ridge_spectra/scripts/plot_figure6_optimal_params_preview.py",
+      "bytes": 19021,
+      "sha256": "c5071f9460b4d351ef23d66c8e5d64db06a906470477cdbc90786295adb9644d"
+    },
+    {
+      "path": "paper_postprocess/fig06_qm9_ridge_spectra/scripts/utilsaims.py",
+      "bytes": 23705,
+      "sha256": "e2d929afa6ecb108c74df80baa8217dd4000b1bc8b6d9ad0792c9788e2ffafba"
+    },
+    {
+      "path": "paper_postprocess/fig07_qm9_structural_formula_spectra/alpha_scan_d0p1_poles_m365_p300/analyze_target_stability.py",
+      "bytes": 10135,
+      "sha256": "0dbb3c9a621f21c39669fb5a4c7b3893c8f16e7e8dc80d456e7da30c3297cc85"
+    },
+    {
+      "path": "paper_postprocess/fig07_qm9_structural_formula_spectra/alpha_scan_d0p1_poles_m365_p300/test_larger_alpha.py",
+      "bytes": 11962,
+      "sha256": "c722ced3f11a02cdfe9dafd6ab86b9e338c4c8336baa0b99c04bb741d944fc2c"
+    },
+    {
+      "path": "paper_postprocess/fig07_qm9_structural_formula_spectra/final_deltaE0p1_alpha1000_poles_m365_p300/plot_final.py",
+      "bytes": 3173,
+      "sha256": "c76d0ff4c142dd962dfde689b567310fec2d506b9f7a02aac1b8f517648db304"
+    },
+    {
+      "path": "paper_postprocess/fig07_qm9_structural_formula_spectra/preview_deltaE0p1_alpha10_poles_m365_p300/generate_fig07_alpha10_preview.py",
+      "bytes": 8977,
+      "sha256": "b7f3ae34c71c7e2f86d2e80ba37264de84a0ba299aae63c3406455ce00f78b71"
+    },
+    {
+      "path": "paper_postprocess/fig07_qm9_structural_formula_spectra/scripts/causal_nonnegative.py",
+      "bytes": 31887,
+      "sha256": "8d0c4835830e9527e58ccdde95a42d44ec6fecc0af293afaf5a0f5c0d4773c1f"
+    },
+    {
+      "path": "paper_postprocess/fig07_qm9_structural_formula_spectra/scripts/diagnose_lambda_scan.py",
+      "bytes": 10546,
+      "sha256": "3a8ec1bf94e48150e4299c9dfa576c51ff6a5c2020daf0d5694c2fc99603a97d"
+    },
+    {
+      "path": "paper_postprocess/fig07_qm9_structural_formula_spectra/scripts/plot_figure7_causal_with_a2.py",
+      "bytes": 12553,
+      "sha256": "569b22bea16fb9906b16e156e1c255b3d9891b96b1be295b967e40733ad52b92"
+    },
+    {
+      "path": "paper_postprocess/fig07_qm9_structural_formula_spectra/scripts/static_reader.py",
+      "bytes": 21054,
+      "sha256": "89b226d4c17d0f934f6d22d964e8e532f6aa29ed063ceff29f77b8cda31c4f5b"
+    },
+    {
+      "path": "paper_postprocess/fig08_qm9_frequency_error/scripts/plot_fig08_a2_vs_fixed.py",
+      "bytes": 15891,
+      "sha256": "899fd856342e41d16fca8fbb62bf10d31d55e40613f973ae32f6100f58f7e228"
+    },
+    {
+      "path": "paper_postprocess/fig09_qm9_error_heatmap/scripts/plot_fig09_a2_vs_fixed.py",
+      "bytes": 5014,
+      "sha256": "1adea562bdac6249254098346e0df77c00d7f6718ea0f40b88f72d08de3f2d6a"
+    },
+    {
+      "path": "paper_postprocess/figure_entries.json",
+      "bytes": 772,
+      "sha256": "9090bf3760e1cb75df77f0acfa18dc0632f6b184c6b8d60b2bf6cc45d21e607c"
+    },
+    {
+      "path": "paper_postprocess/source_manifest.json",
+      "bytes": 11490,
+      "sha256": "a21aee3c3ba881cddd737dd18f008e59f33d4ca46ce8e59f4c51583ef727db12"
+    },
+    {
+      "path": "pyproject.toml",
+      "bytes": 94,
+      "sha256": "7f4d920bc75d4e2c9f5e73f3215b4a4bcc3f52f4f641de3a2a28d8b6b3d03b9f"
+    },
+    {
+      "path": "requirements/postprocess.txt",
+      "bytes": 71,
+      "sha256": "dff071cb60b9d9073cf1574d791b037d7686d215903a5d81aa09f8cc94d97a7e"
+    },
+    {
+      "path": "requirements/research.txt",
+      "bytes": 327,
+      "sha256": "0d9cd58d2d41706f5b937e6befbe5ee972cc68d885e4723fa48913cc16a8ce9a"
+    },
+    {
+      "path": "requirements/tested-core.txt",
+      "bytes": 243,
+      "sha256": "ee38f9229cb336dd6912218759183742efc5a7028b5e3fd5e8ab4541b0c4f072"
+    },
+    {
+      "path": "scripts/continue_spectrum.py",
+      "bytes": 2385,
+      "sha256": "eda4f0d73526a95a8bdc6d0d2846d8b6efe46bcbd1541eb17220de2943a2d093"
+    },
+    {
+      "path": "scripts/create_smoke_fixture.py",
+      "bytes": 1059,
+      "sha256": "7e0d975afffbbea860fb201b066401a16ef60cea6ff04d22eb0bd19c37db229e"
+    },
+    {
+      "path": "scripts/export_release.py",
+      "bytes": 3002,
+      "sha256": "0df1682155f459bd3c1a7bc029535cc143d62e25e9be75530b48ce297c40ce75"
+    },
+    {
+      "path": "scripts/make_structure_split.py",
+      "bytes": 2209,
+      "sha256": "dca6e004c359513cd3333b9fab33b6a2d46953928d6f749f733493011f17a380"
+    },
+    {
+      "path": "scripts/run_paper_figure.py",
+      "bytes": 1636,
+      "sha256": "8616e3b62904544f7023577e08adbe51ec89391032456b999ec1e2127cecffc7"
+    },
+    {
+      "path": "scripts/smoke_training_targets.py",
+      "bytes": 6192,
+      "sha256": "028806e7c0f7fc93994de982311ffe5a5ab155b1f5c43323f3b1c7b073a50097"
+    },
+    {
+      "path": "scripts/test_continuation.py",
+      "bytes": 1413,
+      "sha256": "83620033fd11be0866c17af6ce23b2ae19ec1b60fb915b3e8d9661fa70e20af9"
+    },
+    {
+      "path": "scripts/test_joint_frequency_basis.py",
+      "bytes": 15384,
+      "sha256": "fd2ab0e65bcdf0890bc35fd62bb73efeab2350a8722ed61b90b7143ab87b5ff8"
+    },
+    {
+      "path": "scripts/test_tensor_component_roundtrip.py",
+      "bytes": 3283,
+      "sha256": "951beb3870829d0f264f17ebcf4898bd17d0de726e9bbce69f3b2d6144c58bc8"
+    },
+    {
+      "path": "setup.py",
+      "bytes": 1409,
+      "sha256": "857ed617360c2c35adbce47ee1a15bd2d8e84a7e9c703805d367e6ad6b4b0244"
+    },
+    {
+      "path": "third_party/evidence/HamGNN_upstream_setup.py.txt",
+      "bytes": 1064,
+      "sha256": "5889aa912edc1e6598fc2f810673e693f98598eb1117b4248f0a57013f5d5aba"
+    },
+    {
+      "path": "third_party/evidence/fastkan_tree.json",
+      "bytes": 5065,
+      "sha256": "a0d80affbec3978ed926ec333b350385825872bcb4cf9f04007a602cd589bdba"
+    },
+    {
+      "path": "third_party/evidence/retrieval_20261210.json",
+      "bytes": 2556,
+      "sha256": "149e639dbbbb43b2de4b53b05c1eb58911b5c3579def120252bafc63630261f1"
+    },
+    {
+      "path": "third_party/evidence/torch_optim_tree.json",
+      "bytes": 12540,
+      "sha256": "e0274ae78d9c9ccf9de94bdc18e3bc8e1401ea70158045445bcf74501e1e11cf"
+    },
+    {
+      "path": "third_party/hamgnn_file_comparison.json",
+      "bytes": 56052,
+      "sha256": "f731eda623af5898d6498f510d170e1f9a31b76eb3921a768c509fbae838d190"
+    },
+    {
+      "path": "third_party/licenses/allegro.txt",
+      "bytes": 1101,
+      "sha256": "434411f4476372721547fa0f312c30b68944f0737a3af7086d74429cd62b0fac"
+    },
+    {
+      "path": "third_party/licenses/efficient_kan.txt",
+      "bytes": 1067,
+      "sha256": "09c34a5fa51d62153d52c2870d0a4491a1d84b980000863a8b9d055adf7e45fc"
+    },
+    {
+      "path": "third_party/licenses/fastkan.txt",
+      "bytes": 11348,
+      "sha256": "08ce1889b970514210c3df087c7b1464fc19f0d4680873a6bfbcdbe26fb5bad6"
+    },
+    {
+      "path": "third_party/licenses/kan.txt",
+      "bytes": 1067,
+      "sha256": "0495c35b21781aba2ab67a781a2f69b87e1a2e0ec0d880b73291e60be712c707"
+    },
+    {
+      "path": "third_party/licenses/mace.txt",
+      "bytes": 607,
+      "sha256": "42137790f854ae2b9d29a0a72a4da3f6fb9a21d820b3f276f23b0575af72e86e"
+    },
+    {
+      "path": "third_party/licenses/nequip.txt",
+      "bytes": 1101,
+      "sha256": "a2dc1aec975a32a0125b383959dffc595ba623e95572a90004edcfd833d21d7e"
+    },
+    {
+      "path": "third_party/licenses/pytorch.txt",
+      "bytes": 3384,
+      "sha256": "47a26beb94e3f6b333a3677fc85d546f1fdfd2f0b3686c26d2fb5b10e0134165"
+    },
+    {
+      "path": "third_party/licenses/pytorch_runstats.txt",
+      "bytes": 1068,
+      "sha256": "9a222ecf5351b8648e0f5db83265b28191544079cd8ef9807d174210f5a5f655"
+    },
+    {
+      "path": "third_party/licenses/torch_geometric.txt",
+      "bytes": 1124,
+      "sha256": "40a12f3a43b9f04a2355fcecef90cacb3f91c5c9897793ba0dd9c29404053249"
+    },
+    {
+      "path": "third_party/licenses/torch_optim.txt",
+      "bytes": 1953,
+      "sha256": "4759a2d155d7831b4a33f13932cc93a4859228061bf2d93201fbdb6d245a0777"
+    },
+    {
+      "path": "third_party/licenses/torch_scatter.txt",
+      "bytes": 1086,
+      "sha256": "7cbd1d9075b9cb3daa771f52d10e1a6b9c4577851f055d002449932fee4d7486"
+    },
+    {
+      "path": "third_party/provenance.json",
+      "bytes": 8280,
+      "sha256": "8d9533e4d2ea24ae861694f254a68844fa0f15f69903b11a486360e2bc243a53"
+    },
+    {
+      "path": "utils_abacus/build_graph_from_coordinates.py",
+      "bytes": 14538,
+      "sha256": "42138d9c6b5f8aa6efd9dfda0b8b20bb575f37d7b629bd6b88d576d671cf3e05"
+    },
+    {
+      "path": "utils_abacus/graph_data_gen_abacus.py",
+      "bytes": 22732,
+      "sha256": "db54cc5eeb28300bb158e300b5e9ee8000fd4e8b608b4c5edc3f255de145b4f7"
+    },
+    {
+      "path": "utils_abacus/poscar2abacus.py",
+      "bytes": 7751,
+      "sha256": "fa0e0845b1f87526af45888d66a37a0ffba0a65e732f44674b8cb6fb56be795f"
+    },
+    {
+      "path": "utils_abacus/read_abacus.py",
+      "bytes": 26829,
+      "sha256": "4ba9c684a80e97a287bd070863590c516217af66a741e06d527652480eae4175"
+    },
+    {
+      "path": "utils_abacus/utils.py",
+      "bytes": 18412,
+      "sha256": "be07fa7e9859a8047ac586e88492ec9e8496ef653d806751ceca84c5388a2f14"
+    },
+    {
+      "path": "utils_openmx/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "utils_openmx/band_cal.py",
+      "bytes": 27456,
+      "sha256": "9ce68a5b25fc4d33312bb8770f205e010b5b0781336cb60ba6a5974e298b2434"
+    },
+    {
+      "path": "utils_openmx/band_cal.yaml",
+      "bytes": 709,
+      "sha256": "69457eb2970a03febaf5f4102bd5ba619e61257b9aa928cea614fdbd7c7e5075"
+    },
+    {
+      "path": "utils_openmx/graph_data_gen.py",
+      "bytes": 18729,
+      "sha256": "4df3dbd876b5abed6ca286ee2a2a8dd5f348bbfa665e773b1d4e5eca12754fdc"
+    },
+    {
+      "path": "utils_openmx/graph_data_gen.yaml",
+      "bytes": 793,
+      "sha256": "f2959ced1f4acfd5367cad826d0f9d76ee3d44febcf67e981ff4cf2d1c44cf1a"
+    },
+    {
+      "path": "utils_openmx/poscar2openmx.py",
+      "bytes": 1576,
+      "sha256": "b89267545446756adcd471d19a469e06f033fcc4c06aa11613814fcc68ac296b"
+    },
+    {
+      "path": "utils_openmx/poscar2openmx.yaml",
+      "bytes": 2350,
+      "sha256": "52828770c0dd2586fefc65c27e2365b30cec90282c0f3718c5369326d9dbb31a"
+    },
+    {
+      "path": "utils_openmx/utils.py",
+      "bytes": 39925,
+      "sha256": "3dc559a61f312ff78256527cf749a544a1c0ac532d837f851afa2213e0bade8f"
+    },
+    {
+      "path": "utils_siesta/graph_data_gen_siesta.py",
+      "bytes": 7950,
+      "sha256": "10698c1907ad7f51cc15866409526d0aeca6b0fe93129123e933a6a0b2c5d3c3"
+    },
+    {
+      "path": "utils_siesta/poscar2siesta.py",
+      "bytes": 5260,
+      "sha256": "45c391def0864b763eb389e6cee91ae4786f54df1eae3887229732feaf4b567d"
+    },
+    {
+      "path": "utils_siesta/predict_data_gen_siesta.py",
+      "bytes": 6139,
+      "sha256": "0a524be916d235a38735da617222bcecb0217ffa60e0a7c9a4f51333e64a7fde"
+    },
+    {
+      "path": "utils_siesta/read_siesta.py",
+      "bytes": 20884,
+      "sha256": "1f5cd8612e4656f684d00c373da2861c66f242ed861bb5c42729aa6efc445069"
+    },
+    {
+      "path": "utils_siesta/utils.py",
+      "bytes": 12771,
+      "sha256": "8e603e6bdf42ec3b62f58134aeb0e65a00bf9455525902953b42a5864b68f9b6"
+    },
+    {
+      "path": "validation/continuation_report.json",
+      "bytes": 789,
+      "sha256": "abe0264dbfd9a7f708ea7f61f5e428396ea4aecccdfe5aec2a4140483b488e6d"
+    },
+    {
+      "path": "validation/environment_report.json",
+      "bytes": 1131,
+      "sha256": "0b102ce3015356bfa34b8ae733ae00108587419b91ff3fac599d1673f885a4b0"
+    },
+    {
+      "path": "validation/fixtures/water_joint_smoke.npz",
+      "bytes": 25084,
+      "sha256": "08c53d32eab8c05a68548c916d6cdb5a2304b790d2287676cdca2a50a9f6057d"
+    },
+    {
+      "path": "validation/release_checks.json",
+      "bytes": 787,
+      "sha256": "fb5d9664d7cce91b45f9641b3bbfbb9ff294c4f7f2297273ea0167967a3b0952"
+    },
+    {
+      "path": "validation/smoke_report.json",
+      "bytes": 931,
+      "sha256": "73475bf2a8cf131b691bb96e80e036a803f20599241cc1d7911b60223896ba0f"
+    }
+  ]
+}

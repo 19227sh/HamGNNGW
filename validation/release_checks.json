@@ -1,0 +1,14 @@
+{
+  "status": "PASS",
+  "python_files_parsed": 287,
+  "structure_split": "20 structures x 3 frequencies, disjoint 16/2/2 structure split",
+  "continuation": "SciPy NNLS vs sparse QP objective/coefficient agreement, nonnegative spectrum, causal imaginary part",
+  "continuation_cli": "numeric-only NPZ input/output integration passed on a small synthetic grid",
+  "c60_plotting": "Figure 10 and 11 rendered from bundled saved result tables; independent reference-statistics checks passed",
+  "wheel_build": "HamGNN 2.1.0 wheel built locally without installing or changing the research-server environment",
+  "not_validated": [
+    "clean environment installation",
+    "full manuscript figure 2-9 regeneration from raw matrices",
+    "production accuracy/convergence"
+  ]
+}

@@ -1,0 +1,86 @@
+# Portable template adapted from a saved research config; not an exact production restart.
+dataset_params:
+  batch_size: 16
+  split_file: data/water/split_by_structure.npz
+  test_ratio: 0.1
+  train_ratio: 0.8
+  val_ratio: 0.1
+  graph_data_path: data/water/graph_data.npz
+  num_workers: 0
+losses_metrics:
+  losses:
+  - loss_weight: 27.211
+    metric: mae
+    prediction: self_energy
+    target: self_energy
+  metrics:
+  - metric: mae
+    prediction: self_energy
+    target: self_energy
+optim_params:
+  lr: 0.01
+  lr_decay: 0.5
+  lr_patience: 5
+  gradient_clip_val: 0.0
+  max_epochs: 150
+  min_epochs: 150
+  stop_patience: 30
+output_nets:
+  output_module: HamGNN_out
+  HamGNN_out:
+    ham_only: true
+    ham_type: openmx
+    nao_max: 14
+    add_H0: false
+    symmetrize: false
+    calculate_band_energy: false
+    num_k: 1
+    band_num_control: 8
+    k_path: null
+    soc_switch: false
+    nonlinearity_type: gate
+    spin_constrained: false
+    collinear_spin: false
+    minMagneticMoment: 0.5
+    zero_point_shift: false
+profiler_params:
+  progress_bar_refresh_rat: 1
+  train_dir: runs/water
+representation_nets:
+  HamGNN_pre:
+    omega_basis: log
+    omega_min: 0.0006849716301076114
+    omega_max: 364.9786071777344
+    omega_log_margin: 0.02
+    cutoff: 26
+    cutoff_func: cos
+    edge_sh_normalization: component
+    edge_sh_normalize: true
+    irreps_edge_sh: 0e + 1o + 2e + 3o + 4e + 5o
+    irreps_node_features: 64x0e+64x0o+32x1o+16x1e+12x2o+25x2e+18x3o+9x3e+4x4o+9x4e+4x5o+4x5e+2x6e
+    num_layers: 3
+    num_radial: 64
+    num_types: 96
+    rbf_func: bessel
+    set_features: true
+    radial_MLP:
+    - 64
+    - 64
+    use_corr_prod: false
+    correlation: 2
+    num_hidden_features: 16
+    use_kan: false
+    radius_scale: 1.01
+    build_internal_graph: false
+setup:
+  GNN_Net: HamGNNpre
+  accelerator: null
+  ignore_warnings: true
+  checkpoint_path: null
+  load_from_checkpoint: false
+  resume: false
+  num_gpus: 0
+  precision: 32
+  property: hamiltonian
+  stage: fit
+  training_target: self_energy

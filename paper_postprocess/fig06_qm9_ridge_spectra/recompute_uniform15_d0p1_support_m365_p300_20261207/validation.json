@@ -1,0 +1,41 @@
+{
+  "new_fixed_frontier_fit_count": 20,
+  "total_verified_frontier_fit_count": 90,
+  "reused_identical_fit_count": 70,
+  "all_qp_converged": true,
+  "maximum_verified_kkt": 2.5807888270022727e-12,
+  "maximum_original_protocol_qp_difference_ev": 2.715781572959486e-07,
+  "maximum_original10_restored_target_difference_ha": 0.0,
+  "target_and_conditioned_qp_exactly_unchanged": true,
+  "existing_five_fixed_errors_exactly_unchanged": true,
+  "figure_format_comparison": [
+    {
+      "path": "C:\\Users\\19227\\Desktop\\abacus_H0_overleaf_main_clean\\figure_sources_new\\article_new_figures\\figure6_causal_frontier_errors.pdf",
+      "page_count": 1,
+      "page_dimensions_pt": [
+        0.0,
+        0.0,
+        518.4000244140625,
+        194.39999389648438
+      ],
+      "font_sizes_pt": [
+        7.5,
+        8.5
+      ]
+    },
+    {
+      "path": "C:\\Users\\19227\\Desktop\\abacus_H0_overleaf_main_clean\\figure_sources_new\\fig06_qm9_ridge_spectra\\recompute_uniform15_d0p1_support_m365_p300_20261207\\figure6_causal_frontier_errors.pdf",
+      "page_count": 1,
+      "page_dimensions_pt": [
+        0.0,
+        0.0,
+        518.4000244140625,
+        194.39999389648438
+      ],
+      "font_sizes_pt": [
+        7.5,
+        8.5
+      ]
+    }
+  ]
+}

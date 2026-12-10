@@ -1,0 +1,11 @@
+
+graph_data_save_path: "./"
+fhi_aims_out_path: "./test_100/*"  # 可以使用通配符
+aims_out_name: "aims.out"
+geometry_in_name: "geometry.in"
+basis_indices_name: "basis-indices.out"
+nao_max: 14
+soc_switch: false
+max_SCF_skip: 100
+doping_charge: 0.0
+matrix_threshold: 1e-8
