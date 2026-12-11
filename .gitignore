@@ -64,3 +64,7 @@ dist/
 /paper_postprocess/**/*.png
 /validation/release_audit.json
 /release_export/
+
+# Paper production data are downloaded from Release assets, outside Git history.
+/datasets/paper_graphs/*
+!/datasets/paper_graphs/README.md

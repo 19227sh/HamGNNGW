@@ -4,12 +4,16 @@ This repository provides the network implementation, training code, H2O graph
 conversion scripts, example configurations, a two-graph smoke fixture, and a
 map of the paper's figure-generation sources.
 
-It does not include production graph archives, `real_tot`/`imag_tot`, dense
-training self-energy matrices, model checkpoints, FHI-aims source code, or FHI-aims
-basis files. The figure-source map is in `docs/figures/README.md`; its required
+Production graph data, including training labels, are distributed separately
+in the `graph-data-v1` GitHub Release; see [DATASETS.md](DATASETS.md). They are
+not stored in Git history. Original `real_tot`/`imag_tot` directories, raw dense
+calculation outputs, model checkpoints, FHI-aims source code and FHI-aims
+basis files are not included in that release. The figure-source map is in
+`docs/figures/README.md`; its required
 large inputs must be obtained from the separate research-data archive or
 regenerated from licensed software outputs using the documented calculation
-settings. The full training matrices are not included in this code release.
+settings. The graph release is not a complete inference/reproduction bundle:
+production checkpoints and a direct C60 array-to-loader adapter are not included.
 
 ## Training targets and graph fields
 
@@ -29,7 +33,8 @@ implement a full-matrix KS auxiliary loss.
 
 The portable starting files are under `datasets/H2O_w/`. The graph converter
 reads user-provided FHI-aims outputs and writes large generated NPZ archives;
-those archives are excluded from Git. FHI-aims executables/source and basis
+those archives are excluded from Git history and selected production datasets
+are supplied as Release assets. FHI-aims executables/source and basis
 files are not redistributed here. Review paths and Slurm settings in the
 sample server scripts before running them on another system.
 

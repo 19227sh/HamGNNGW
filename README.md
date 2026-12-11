@@ -30,9 +30,55 @@ Existing KS auxiliary losses operate on diagonal quantities.
 
 ## Data and paper figures
 
-Large graph archives, `real_tot`/`imag_tot`, dense training matrices,
-checkpoints, FHI-aims source code, and basis files are excluded. Water graph
-conversion scripts operate on user-provided FHI-aims outputs. Continuation/NNLS, spectrum reconstruction and paper plotting scripts are in
+The paper graph datasets are distributed as separate assets of the
+[graph-data-v1 release](https://github.com/19227sh/HamGNNGW/releases/tag/graph-data-v1),
+outside the Git source history. They contain **100 C60 structures, 150 QM9
+structures, and 300 water-cluster structures** (100 each of monomers, dimers
+and trimers), with real/imaginary self-energy data at 32 frequencies per structure.
+These are numerical graph datasets, rather than rendered article figures.
+
+### Paper data directories and their contents
+
+Extract the release under **`datasets/paper_graphs/`**. The original dataset
+directory names are preserved inside that directory:
+
+| Directory after extraction | Contents | Origin |
+| --- | --- | --- |
+| `datasets/paper_graphs/test_C60_w/ml_dataset_v1/` | C60: 100 structure folders containing `real.npy`, `imag.npy`, `geometry.npz`, `COMPLETE.json`; shared graph layout, frequency grid, seed-42 split and provenance metadata | This paper's research data |
+| `datasets/paper_graphs/test_QM9_640/` | QM9: `graph_data_se_w_real.npz` and `graph_data_se_w_imag.npz`, covering 150 structures | This paper's research data |
+| `datasets/paper_graphs/test_H2O_mix_w/mixed_train/data/` | Water monomers/dimers/trimers: `graph_data_real.npz`, `graph_data_imag.npz`, `mix_manifest.csv`, split file and `summary.json`, covering 300 structures | This paper's research data |
+| `datasets/H2O_w/` | Water graph generation and H/SE key migration scripts; separate from the downloaded production data | HamGNNGW research utilities |
+| `validation/fixtures/` | Small CPU smoke-test inputs | HamGNNGW validation only |
+
+The data archive contains 412 data/metadata files (27,514,127,208 bytes before
+tar framing), plus `MANIFEST.json` and `README.txt`. Download **all 52 numbered
+volumes** and the three checksum/inventory assets from the release, then run:
+
+```bash
+python scripts/extract_paper_graphs.py --parts /path/to/downloaded-assets
+```
+
+See [`docs/DATASETS.md`](docs/DATASETS.md) for verification, exact file layouts,
+split provenance, and the legacy graph-key conversion required by the current
+H/SE interface. The C60 data use a per-structure array layout; they are not a
+single `graph_data.npz` accepted directly by the current benchmark template.
+
+### Relationship to upstream HamGNN
+
+`datasets/paper_graphs/`, the H/SE interfaces, `datasets/H2O_w/`, `scripts/`,
+`config_examples/`, and `paper_postprocess/` document this research extension.
+The implementation under `HamGNN_v_2_1/` is derived from upstream HamGNN and
+includes our modifications. Directories such as `Uni-HamGNN/`,
+`band_cal_parallel/`, `utils_abacus/`, `utils_openmx/`, `utils_siesta/`, and
+the longer documentation below retain upstream workflows and are not the
+paper-data download location. Component provenance is recorded in
+[`THIRD_PARTY_NOTICES.md`](THIRD_PARTY_NOTICES.md).
+
+Raw `real_tot`/`imag_tot` directories, original dense calculation outputs,
+model checkpoints, FHI-aims source code and basis files are not part of this
+graph-data release. The graph datasets themselves do include self-energy
+training labels. Water graph conversion scripts operate on user-provided
+FHI-aims outputs. Continuation/NNLS, spectrum reconstruction and paper plotting scripts are in
 `paper_postprocess/`. Portable benchmark templates are under
 `config_examples/benchmarks/`. The source map and external inputs are described in
 [`docs/figures/README.md`](docs/figures/README.md).
@@ -60,11 +106,12 @@ This preparation retains the original LICENSE and records the discrepancy in
 [`LICENSES_AND_ATTRIBUTION.md`](LICENSES_AND_ATTRIBUTION.md).
 Third-party components retain their own applicable terms.
 Review [`docs/RELEASE_CHECKLIST.md`](docs/RELEASE_CHECKLIST.md) before publishing.
-This preparation does not create a GitHub release or a Zenodo archive.
+The graph-data release is separate from a tagged software v1.0 release.
+A Zenodo archive/DOI has not been created by this upload.
 
 The longer upstream HamGNN documentation below describes additional backends
 and workflows; check the concise branch-specific notes above for the H/SE graph
-schema and current data exclusions.
+schema and dataset distribution.
 
 ---
 
