@@ -1,19 +1,27 @@
 # Data and reproduction boundary
 
-This repository provides the network implementation, training code, H2O graph
-conversion scripts, example configurations, a two-graph smoke fixture, and a
-map of the paper's figure-generation sources.
+This repository documents the modified research workflow described in
+[`PROJECT_STRUCTURE.md`](PROJECT_STRUCTURE.md): the H/SE training package,
+FHI-aims graph conversion scripts, example configurations, a two-graph smoke
+fixture, and the paper's continuation and figure-generation sources.
 
 Production graph data, including training labels, are distributed separately
 in the `graph-data-v1` GitHub Release; see [DATASETS.md](DATASETS.md). They are
 not stored in Git history. Original `real_tot`/`imag_tot` directories, raw dense
 calculation outputs, model checkpoints, FHI-aims source code and FHI-aims
 basis files are not included in that release. The figure-source map is in
-`docs/figures/README.md`; its required
-large inputs must be obtained from the separate research-data archive or
-regenerated from licensed software outputs using the documented calculation
-settings. The graph release is not a complete inference/reproduction bundle:
+[`figures/README.md`](figures/README.md) and the script/data mapping is in
+[`paper_postprocess/README.md`](../paper_postprocess/README.md). Production
+prediction outputs and some figure-specific inputs/caches are not included in
+the graph release; they must be supplied from the research results or
+regenerated with the required model and electronic-structure inputs.
+The graph release is not a complete inference/reproduction bundle:
 production checkpoints and a direct C60 array-to-loader adapter are not included.
+
+The source package, paper graph archives, and upstream-retained directories are
+separate by design. The package and post-processing scripts are versioned in
+Git; the selected C60, QM9, and water graph archives are downloaded from the
+`graph-data-v1` release and extracted under `datasets/paper_graphs/`.
 
 ## Training targets and graph fields
 
@@ -24,14 +32,17 @@ Select the supervised object with `setup.training_target`:
   `Hoff` retain the static Hamiltonian values, and `w` carries the imaginary
   frequency.
 
-`Hon0` and `Hoff0` are obsolete fields. The self-energy example is
-`config_examples/frequency_basis/config_self_energy_interface.yaml`. Current
+`Hon0` and `Hoff0` are obsolete fields. The self-energy example at
+`config_examples/frequency_basis/config_self_energy_interface.yaml` is a
+configuration fragment to merge into a full model/training configuration. Current
 KS auxiliary losses operate on KS-diagonal quantities; this scope does not
 implement a full-matrix KS auxiliary loss.
 
 ## Water graph generation
 
-The portable starting files are under `datasets/H2O_w/`. The graph converter
+The starting files are under `datasets/H2O_w/`; the input filenames, generation
+command, KS-to-NAO rotation, units and graph serialization are described in
+[`DATA_PIPELINE.md`](DATA_PIPELINE.md). The graph converter
 reads user-provided FHI-aims outputs and writes large generated NPZ archives;
 those archives are excluded from Git history and selected production datasets
 are supplied as Release assets. FHI-aims executables/source and basis

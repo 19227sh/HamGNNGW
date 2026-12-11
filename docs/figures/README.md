@@ -3,7 +3,11 @@
 The source code is under `paper_postprocess/`; `figure_entries.json` selects
 the latest Figure 2–11 entries. `source_manifest.json` retains original source
 hashes before portability edits. Small final C60 plotted tables are included;
-large numeric inputs for the other figures remain in the separate data package.
+large numeric inputs for the other figures must be supplied from the research
+results or regenerated with the required model and calculation inputs. The
+graph-data Release contains training/evaluation graphs, not all figure inputs.
+See the [figure-to-script table](../../paper_postprocess/README.md#figures-scripts-and-input-data)
+and [data pipeline](../DATA_PIPELINE.md#from-trained-self-energy-to-spectra).
 
 List entries with `python scripts/run_paper_figure.py --list`. Execute an entry
 against an appropriately curated data tree in a fresh work directory:

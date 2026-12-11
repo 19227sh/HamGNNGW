@@ -5,6 +5,12 @@ contains the numerical graph data selected for this paper. It is separate
 from the Git code checkout and from the examples inherited from HamGNN.
 Original research filenames and stored values have been preserved.
 
+For the separation of source code and downloaded data, see
+[PROJECT_STRUCTURE.md](PROJECT_STRUCTURE.md). The current FHI-aims water-data
+interface and H/SE graph schema are described in [DATA_PIPELINE.md](DATA_PIPELINE.md);
+[the post-processing guide](../paper_postprocess/README.md) maps data and results
+to the figure scripts.
+
 ## Download and verify
 
 Download these Release assets to one directory:
