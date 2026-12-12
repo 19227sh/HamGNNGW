@@ -84,7 +84,7 @@ Use [`scripts/run_paper_figure.py`](scripts/run_paper_figure.py) to list or exec
 The repository is deliberately split into three layers:
 
 - **Research code package:** `HamGNN_v_2_1/`, `config_examples/`, `datasets/H2O_w/`, `paper_postprocess/`, `scripts/`, and `validation/`.
-- **Paper graph data:** distributed through the separate [`graph-data-v1` GitHub Release](https://github.com/19227sh/HamGNNGW/releases/tag/graph-data-v1), then extracted under `datasets/paper_graphs/`. It contains the selected C60, QM9, and water-cluster graph archives plus manifests and checksums; it is not committed to Git.
+- **Paper graph data:** distributed through the separate [`graph-data-v1` GitHub Release](https://github.com/19227sh/HamGNNGW/releases/tag/graph-data-v1), then extracted under `datasets/paper_graphs/`. It contains the selected C60, QM9, water-cluster graph archives, and the separate `water_tetramer_ood_v1.tar.gz` asset for the held-out tetramer test, plus manifests and checksums; it is not committed to Git.
 - **Upstream-retained material:** `Uni-HamGNN/`, `band_cal_parallel/`, `utils_abacus/`, `utils_openmx/`, and `utils_siesta/`. These directories are retained for provenance and compatibility and are not the location of the paper graph release.
 
 The following paths are relative to `datasets/paper_graphs/` **after extraction**:
@@ -94,6 +94,7 @@ The following paths are relative to `datasets/paper_graphs/` **after extraction*
 | C60 | 100 / 32 each | `test_C60_w/ml_dataset_v1/`: per-structure `real.npy`, `imag.npy`, `geometry.npz`; shared layout, frequency grids, split and provenance | Array-to-graph adapter required for the current training loader; `paper_postprocess/c60/` plots Figures 10--11 from bundled result tables |
 | QM9 | 150 / 32 each | `test_QM9_640/`: real/imaginary NPZ graph archives | `datasets/H2O_w/migrate_graph_keys.py` converts stored keys; `paper_postprocess/fig06_*` through `fig09_*` contain the spectrum and error-analysis workflows |
 | Water clusters | 300 / 32 each; 100 structures per cluster size | `test_H2O_mix_w/mixed_train/data/`: monomer/dimer/trimer real/imaginary graph archives, mixture inventory and structure split | `datasets/H2O_w/` generates and migrates water graphs; `paper_postprocess/fig03_*` through `fig05_*` cover spectra/trace analysis |
+| Water tetramer OOD | 20 / 32 each | `water_tetramer_ood_v1.tar.gz`: per-structure Hamiltonian and real/imaginary self-energy graph archives | Held out from training and validation; use for the out-of-distribution evaluation |
 
 Download all 52 numbered volumes plus `SHA256SUMS`, `MANIFEST.json`, and `FILE_CHECKSUMS.json` from the release, then verify and extract them:
 
@@ -148,4 +149,4 @@ The smoke test uses a tiny fixture and checks that both Hamiltonian and self-ene
 
 This project is derived from [HamGNN](https://github.com/QuantumLab-ZY/HamGNN). For the underlying equivariant Hamiltonian-learning method, cite [*Transferable equivariant graph neural networks for the Hamiltonians of molecules and solids*](https://doi.org/10.1038/s41524-023-01130-4). For this self-energy extension, see the associated article in [`CITATION.cff`](CITATION.cff). The upstream [documentation](https://hamgnn.readthedocs.io/en/latest/) describes its general Hamiltonian workflows.
 
-Modification and third-party provenance are recorded in [`THIRD_PARTY_NOTICES.md`](THIRD_PARTY_NOTICES.md) and [`LICENSES_AND_ATTRIBUTION.md`](LICENSES_AND_ATTRIBUTION.md). The root [`LICENSE`](LICENSE) contains the inherited GPLv3 text; the upstream grant discrepancy remains recorded in those notices. This documentation update does not assign a new license. The graph-data release is separate from a tagged software release; no Zenodo DOI has been assigned by this upload.
+Modification and third-party provenance are recorded in [`THIRD_PARTY_NOTICES.md`](THIRD_PARTY_NOTICES.md) and [`LICENSES_AND_ATTRIBUTION.md`](LICENSES_AND_ATTRIBUTION.md). The root [`LICENSE`](LICENSE) contains the inherited GPLv3 text, and the upstream maintainers have confirmed the applicable grant as GPL-3.0-or-later. The graph-data release is separate from a tagged software release; no Zenodo DOI has been assigned by this upload.

@@ -31,7 +31,7 @@ setup(
         ]
     },
     install_requires=['numpy<2', 'torch>=2.1,<2.6', 'torch-geometric>=2.3,<3', 'torch-scatter>=2.1', 'torch-sparse>=0.6', 'e3nn>=0.5,<0.6', 'pymatgen', 'tqdm', 'tensorboard', 'natsort', 'numba', 'pytorch-lightning==1.5.10', 'torchmetrics', 'easydict', 'PyYAML', 'scipy', 'pandas', 'matplotlib', 'ase', 'lmdb', 'opt-einsum', 'sympy', 'h5py'],
-    license="GPLv3 text included; upstream grant scope pending confirmation (see LICENSES_AND_ATTRIBUTION.md)",
+    license="GPL-3.0-or-later",
     license_files=["LICENSE", "THIRD_PARTY_NOTICES.md", "LICENSES_AND_ATTRIBUTION.md", "third_party/licenses/*"],
     zip_safe=False,
 )

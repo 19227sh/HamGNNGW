@@ -5,7 +5,7 @@ title: HamGNN H and self-energy research code
 version: 2.1.0
 type: software
 repository-code: https://github.com/19227sh/HamGNNGW
-license: GPL-3.0-only
+license: GPL-3.0-or-later
 authors:
 - family-names: Shen
   given-names: Wudong

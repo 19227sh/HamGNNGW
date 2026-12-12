@@ -2,7 +2,9 @@
 
 The [graph-data-v1 release](https://github.com/19227sh/HamGNNGW/releases/tag/graph-data-v1)
 contains the numerical graph data selected for this paper. It is separate
-from the Git code checkout and from the examples inherited from HamGNN.
+from the Git code checkout and from the examples inherited from HamGNN. The
+release also includes the separate `water_tetramer_ood_v1.tar.gz` asset for
+the held-out water-tetramer test.
 Original research filenames and stored values have been preserved.
 
 For the separation of source code and downloaded data, see
@@ -21,6 +23,8 @@ Download these Release assets to one directory:
 - `FILE_CHECKSUMS.json`: SHA-256 checksums of all 414 regular archive members,
   the complete tar stream, and the concatenated gzip stream; also records the
   comparison with 300 original C60 checksums.
+- `water_tetramer_ood_v1.tar.gz`: 20 held-out water-tetramer structures with
+  per-structure Hamiltonian and real/imaginary self-energy graph archives.
 
 From the code repository root:
 
@@ -93,6 +97,7 @@ archive-level metadata files. The uncompressed tar is 27,514,531,840 bytes.
 | C60 | 100 | 32 | 3,200 | 405 | 18,064,506,872 |
 | QM9 | 150 | 32 | 4,800 | 2 | 6,114,735,914 |
 | Water clusters | 300 | 32 | 9,600 | 5 | 3,334,884,422 |
+| Water tetramer OOD | 20 | 32 | 640 | 60 graph files | 1,042,228,820 |
 
 ## C60
 
@@ -139,7 +144,13 @@ components (9,600 frequency-labelled samples per component), each occupying
 1,667,399,217 bytes. `mix_manifest.csv` records the mixture inventory;
 `summary.json` describes counts. `split_seed20260929_80_10_10.npz` records
 80/10/10 structures per cluster size: 240/30/30 structures overall.
-The selected archive contains no tetramer dataset and no reduced 50-structure copy.
+
+The separate `water_tetramer_ood_v1.tar.gz` asset contains structures 0--19
+of the held-out `(H2O)4` out-of-distribution test. Each structure has
+`graph_data.npz`, `graph_data_se_w_real.npz`, and
+`graph_data_se_w_imag.npz`, with 32 imaginary-frequency samples. These
+structures were not used for training or validation. Extract it independently
+from the main 52-volume archive and verify `MANIFEST.json` and `SHA256SUMS`.
 
 ## Graph-key compatibility
 

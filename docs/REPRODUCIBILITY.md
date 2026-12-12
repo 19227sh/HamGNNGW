@@ -5,8 +5,9 @@ This repository documents the modified research workflow described in
 FHI-aims graph conversion scripts, example configurations, a two-graph smoke
 fixture, and the paper's continuation and figure-generation sources.
 
-Production graph data, including training labels, are distributed separately
-in the `graph-data-v1` GitHub Release; see [DATASETS.md](DATASETS.md). They are
+Production graph data, including training labels and the held-out water-tetramer
+OOD graph data, are distributed separately in the `graph-data-v1` GitHub Release;
+see [DATASETS.md](DATASETS.md). They are
 not stored in Git history. Original `real_tot`/`imag_tot` directories, raw dense
 calculation outputs, model checkpoints, FHI-aims source code and FHI-aims
 basis files are not included in that release. The figure-source map is in
@@ -20,8 +21,9 @@ production checkpoints and a direct C60 array-to-loader adapter are not included
 
 The source package, paper graph archives, and upstream-retained directories are
 separate by design. The package and post-processing scripts are versioned in
-Git; the selected C60, QM9, and water graph archives are downloaded from the
-`graph-data-v1` release and extracted under `datasets/paper_graphs/`.
+Git; the selected C60, QM9, water-cluster, and water-tetramer graph archives are
+downloaded from the `graph-data-v1` release and extracted under
+`datasets/paper_graphs/` or the tetramer asset's own directory.
 
 ## Training targets and graph fields
 

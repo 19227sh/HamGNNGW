@@ -3,8 +3,8 @@
 Completed in this preparation:
 
 - Corrected repository URL and added software/article citation metadata.
-- Preserved the root GPLv3 text; documented the conflicting upstream MIT
-  metadata without asserting a definitive GPL version grant.
+- Preserved the root GPLv3 text; recorded the upstream confirmation of the
+  GPL-3.0-or-later grant and the historical MIT metadata discrepancy.
 - Added third-party notices, file comparison and modification notices; collected
   direct and nested component license texts with paths, sources and hashes.
 - Declared missing runtime dependencies and recorded reference-environment
@@ -17,8 +17,6 @@ Completed in this preparation:
 
 Publication inputs still required:
 
-- Confirm the intended HamGNN grant with the upstream rights holder (GPL text
-  versus MIT metadata, and version scope).
 - Verify historical vendored revisions, nested source terms and any applicable
   historical NOTICE obligations; see THIRD_PARTY_NOTICES.md.
 - Validate a clean environment installation; the existing-environment runtime

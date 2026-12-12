@@ -57,7 +57,7 @@ HamGNNGW/
 
 `paper_postprocess/` contains code for the post-training research workflow. It is separate from the model package so that continuation, NNLS, spectral reconstruction, and plotting can be inspected or rerun independently.
 
-`datasets/paper_graphs/` is a local extraction target. The production C60, QM9, and water graph archives are downloaded from the [`graph-data-v1` release](https://github.com/19227sh/HamGNNGW/releases/tag/graph-data-v1), not stored in Git. The release also contains manifests and checksums.
+`datasets/paper_graphs/` is a local extraction target. The production C60, QM9, and water graph archives are downloaded from the [`graph-data-v1` release](https://github.com/19227sh/HamGNNGW/releases/tag/graph-data-v1), not stored in Git. The release also contains manifests and checksums, including the separate `water_tetramer_ood_v1.tar.gz` asset for the held-out tetramer test.
 
 The upstream-retained directories are kept for attribution, compatibility, and historical workflows. They are not required to understand the new self-energy interface and are not a substitute for the research-specific documentation above.
 

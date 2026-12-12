@@ -21,18 +21,19 @@ these notices, nine existing core Python files differed and four were added.
 Modified files now carry a HamGNNGW modification notice; the recorded date is
 the notice date, not a claim that every historical edit was made on that date.
 
-### Upstream license discrepancy requiring confirmation
+### Upstream license discrepancy and resolution
 
 At the fixed HamGNN revision above, `LICENSE` contains the GNU GPL version 3
 text, while `setup.py` declares `MIT`. Both were verified against the public
 fixed-revision sources on 2026-12-10. The original LICENSE is retained byte
 for byte; the original setup.py is retained as evidence in
 `third_party/evidence/HamGNN_upstream_setup.py.txt`.
-This snapshot's package metadata follows the included GPLv3 text and records
-the unresolved scope; it does not assert that GPL-3.0-only versus
-GPL-3.0-or-later has been established. Confirm the intended grant with the
-upstream rights holder before the public frozen release. Neither this notice
-nor the permissive licenses of dependency packages resolves that discrepancy.
+The upstream maintainers have confirmed that the applicable grant is
+GPL-3.0-or-later. Accordingly, this release's package metadata and citation
+metadata use the SPDX identifier `GPL-3.0-or-later`. The historical MIT field
+in the upstream setup.py remains documented as provenance, while the current
+release follows the confirmed GPL grant. Neither this notice nor the permissive
+licenses of dependency packages changes that upstream licensing decision.
 
 ## Incorporated third-party components
 
@@ -101,7 +102,7 @@ Large training archives and research checkpoints are also distributed separately
 
 `third_party/provenance.json` maps included paths to retrieved license texts,
 URLs and SHA-256 hashes. `third_party/evidence/` records this review's retrieval
-results and inspected trees. Unresolved historical revisions, the HamGNN grant
-discrepancy and any missing historical copyright/NOTICE terms remain explicit
-release-review items. Collecting contemporary license texts is not proof that
-all historical obligations have been established.
+results and inspected trees. Unresolved historical revisions and any missing
+historical copyright/NOTICE terms remain explicit release-review items.
+Collecting contemporary license texts is not proof that all historical
+obligations have been established.
